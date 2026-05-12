@@ -1,0 +1,4 @@
+# Process mining (event log I/O and transforms)
+pm4py>=2.7,<3
+
+jupyter>=1.0.0
