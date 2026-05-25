@@ -1,0 +1,40 @@
+{
+  "input_xes": "../data/BPI17-noised.xes",
+  "output_xes": "../data/BPI17-cleaned.xes",
+  "traces_cleaned": 31509,
+  "events_cleaned": 1201231,
+  "distinct_activities_cleaned": 26,
+  "counts": {
+    "unanchored_events": {
+      "timestamps_imputed": 2443,
+      "events_dropped_no_anchor": 0,
+      "daymonth_swaps_recovered": 1257,
+      "source_offset_traces_flagged": 9802
+    },
+    "scattered_case": {
+      "fragments_detected": 300,
+      "traces_merged_into": 299,
+      "events_relocated": 1021
+    },
+    "collateral_events": {
+      "substep_events_dropped": 2717,
+      "duplicate_variants_dropped": 704
+    },
+    "synonymous_labels": {
+      "events_rewritten": 239518,
+      "aliases_seen": 24
+    },
+    "distorted_labels": {
+      "unique_labels_examined": 964,
+      "labels_rewritten": 964,
+      "events_rewritten": 1403,
+      "labels_unresolved": 0
+    },
+    "polluted_labels": {
+      "events_rewritten": 1516
+    },
+    "final_diagnostic": {
+      "traces_missing_canonical_start": 8
+    }
+  }
+}
