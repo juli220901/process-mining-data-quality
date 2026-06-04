@@ -1,0 +1,983 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="alpha_classic_net_1780560453.8922188" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>alpha_classic_net_1780560453.8922188</text>
+    </name>
+    <page id="n0">
+      <place id="({'O_Accepted', 'A_Complete', 'Offer accepted by customer', 'A_Accepted'}, {'A_Pending'})">
+        <name>
+          <text>({'O_Accepted', 'A_Complete', 'Offer accepted by customer', 'A_Accepted'}, {'A_Pending'})</text>
+        </name>
+      </place>
+      <place id="({'A_Incomplete', 'A_Concept'}, {'O_Accepted', 'A_Accepted'})">
+        <name>
+          <text>({'A_Incomplete', 'A_Concept'}, {'O_Accepted', 'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Start new application logged', 'A_Concept'}, {'Enter applicant details'})">
+        <name>
+          <text>({'Start new application logged', 'A_Concept'}, {'Enter applicant details'})</text>
+        </name>
+      </place>
+      <place id="({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})">
+        <name>
+          <text>({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})</text>
+        </name>
+      </place>
+      <place id="start">
+        <name>
+          <text>start</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="end">
+        <name>
+          <text>end</text>
+        </name>
+      </place>
+      <place id="({'A_Complete', 'A_Incomplete'}, {'A_Denied'})">
+        <name>
+          <text>({'A_Complete', 'A_Incomplete'}, {'A_Denied'})</text>
+        </name>
+      </place>
+      <place id="({'A_Complete', 'A_Concept'}, {'Attach supporting documents'})">
+        <name>
+          <text>({'A_Complete', 'A_Concept'}, {'Attach supporting documents'})</text>
+        </name>
+      </place>
+      <place id="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})">
+        <name>
+          <text>({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})</text>
+        </name>
+      </place>
+      <place id="({'Confirm terms', 'A_Concept', 'A_Incomplete'}, {'O_Accepted'})">
+        <name>
+          <text>({'Confirm terms', 'A_Concept', 'A_Incomplete'}, {'O_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Enter applicant details', 'A_Incomplete'}, {'A_Create Application', 'O_Accepted'})">
+        <name>
+          <text>({'Enter applicant details', 'A_Incomplete'}, {'A_Create Application', 'O_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'A_Accepted', 'Application accepted', 'Application under validation', 'Application finalized'}, {'Create loan offer'})">
+        <name>
+          <text>({'A_Accepted', 'Application accepted', 'Application under validation', 'Application finalized'}, {'Create loan offer'})</text>
+        </name>
+      </place>
+      <place id="({'Application under validation'}, {'Create loan offer', 'Offer accepted by customer'})">
+        <name>
+          <text>({'Application under validation'}, {'Create loan offer', 'Offer accepted by customer'})</text>
+        </name>
+      </place>
+      <place id="({'O_Accepted', 'Offer accepted by customer'}, {'Application pending review', 'A_Pending'})">
+        <name>
+          <text>({'O_Accepted', 'Offer accepted by customer'}, {'Application pending review', 'A_Pending'})</text>
+        </name>
+      </place>
+      <place id="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})">
+        <name>
+          <text>({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})</text>
+        </name>
+      </place>
+      <place id="({'Open new application'}, {'Application submitted', 'Application drafted', 'A_Concept', 'A_Submitted'})">
+        <name>
+          <text>({'Open new application'}, {'Application submitted', 'Application drafted', 'A_Concept', 'A_Submitted'})</text>
+        </name>
+      </place>
+      <place id="({'O_Accepted'}, {'Open offer form logged', 'Application pending review', 'A_Pending'})">
+        <name>
+          <text>({'O_Accepted'}, {'Open offer form logged', 'Application pending review', 'A_Pending'})</text>
+        </name>
+      </place>
+      <place id="({'A_Incomplete'}, {'Review validation result logged', 'O_Accepted', 'A_Accepted', 'A_Denied'})">
+        <name>
+          <text>({'A_Incomplete'}, {'Review validation result logged', 'O_Accepted', 'A_Accepted', 'A_Denied'})</text>
+        </name>
+      </place>
+      <place id="({'Attach supporting documents'}, {'O_Accepted', 'A_Accepted', 'Attach supporting documents logged'})">
+        <name>
+          <text>({'Attach supporting documents'}, {'O_Accepted', 'A_Accepted', 'Attach supporting documents logged'})</text>
+        </name>
+      </place>
+      <place id="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})">
+        <name>
+          <text>({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Incomplete application', 'Application under validation'}, {'Offer accepted by customer'})">
+        <name>
+          <text>({'Incomplete application', 'Application under validation'}, {'Offer accepted by customer'})</text>
+        </name>
+      </place>
+      <place id="({'Review submission checklist', 'Open new application'}, {'A_Submitted'})">
+        <name>
+          <text>({'Review submission checklist', 'Open new application'}, {'A_Submitted'})</text>
+        </name>
+      </place>
+      <place id="({'A_Create Application', 'Open new application'}, {'Application submitted', 'A_Submitted'})">
+        <name>
+          <text>({'A_Create Application', 'Open new application'}, {'Application submitted', 'A_Submitted'})</text>
+        </name>
+      </place>
+      <place id="({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})">
+        <name>
+          <text>({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})</text>
+        </name>
+      </place>
+      <place id="({'Application cancelled'}, {'Open new application'})">
+        <name>
+          <text>({'Application cancelled'}, {'Open new application'})</text>
+        </name>
+      </place>
+      <place id="({'Application accepted'}, {'Offer record created'})">
+        <name>
+          <text>({'Application accepted'}, {'Offer record created'})</text>
+        </name>
+      </place>
+      <place id="({'Calculate offer conditions'}, {'Save offer'})">
+        <name>
+          <text>({'Calculate offer conditions'}, {'Save offer'})</text>
+        </name>
+      </place>
+      <place id="({'Confirm terms logged'}, {'Confirm terms'})">
+        <name>
+          <text>({'Confirm terms logged'}, {'Confirm terms'})</text>
+        </name>
+      </place>
+      <place id="({'O_Accepted', 'A_Accepted'}, {'Open offer form logged', 'A_Pending'})">
+        <name>
+          <text>({'O_Accepted', 'A_Accepted'}, {'Open offer form logged', 'A_Pending'})</text>
+        </name>
+      </place>
+      <place id="({'A_Accepted'}, {'Create loan offer', 'Open offer form logged', 'Submit acceptance', 'A_Pending'})">
+        <name>
+          <text>({'A_Accepted'}, {'Create loan offer', 'Open offer form logged', 'Submit acceptance', 'A_Pending'})</text>
+        </name>
+      </place>
+      <place id="({'Application drafted', 'A_Concept'}, {'Application accepted', 'A_Accepted'})">
+        <name>
+          <text>({'Application drafted', 'A_Concept'}, {'Application accepted', 'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'A_Create Application'}, {'Application submitted', 'A_Accepted'})">
+        <name>
+          <text>({'A_Create Application'}, {'Application submitted', 'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Attach supporting documents', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted', 'A_Accepted'})">
+        <name>
+          <text>({'Attach supporting documents', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted', 'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Application finalized'}, {'Application cancelled', 'Create loan offer'})">
+        <name>
+          <text>({'Application finalized'}, {'Application cancelled', 'Create loan offer'})</text>
+        </name>
+      </place>
+      <place id="({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})">
+        <name>
+          <text>({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})">
+        <name>
+          <text>({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})</text>
+        </name>
+      </place>
+      <place id="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})">
+        <name>
+          <text>({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})">
+        <name>
+          <text>({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Start new application logged', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})">
+        <name>
+          <text>({'Start new application logged', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})</text>
+        </name>
+      </place>
+      <place id="({'Enter applicant details', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})">
+        <name>
+          <text>({'Enter applicant details', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})</text>
+        </name>
+      </place>
+      <place id="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})">
+        <name>
+          <text>({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})</text>
+        </name>
+      </place>
+      <place id="({'Offer record created', 'Application finalized'}, {'Application cancelled'})">
+        <name>
+          <text>({'Offer record created', 'Application finalized'}, {'Application cancelled'})</text>
+        </name>
+      </place>
+      <place id="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})">
+        <name>
+          <text>({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})</text>
+        </name>
+      </place>
+      <transition id="Save offer">
+        <name>
+          <text>Save offer</text>
+        </name>
+      </transition>
+      <transition id="Application under validation">
+        <name>
+          <text>Application under validation</text>
+        </name>
+      </transition>
+      <transition id="Document fraud assessment logged">
+        <name>
+          <text>Document fraud assessment logged</text>
+        </name>
+      </transition>
+      <transition id="Application pending review">
+        <name>
+          <text>Application pending review</text>
+        </name>
+      </transition>
+      <transition id="Load fraud indicators">
+        <name>
+          <text>Load fraud indicators</text>
+        </name>
+      </transition>
+      <transition id="Review submission checklist">
+        <name>
+          <text>Review submission checklist</text>
+        </name>
+      </transition>
+      <transition id="Log call outcome logged">
+        <name>
+          <text>Log call outcome logged</text>
+        </name>
+      </transition>
+      <transition id="Start new application">
+        <name>
+          <text>Start new application</text>
+        </name>
+      </transition>
+      <transition id="A_Incomplete">
+        <name>
+          <text>A_Incomplete</text>
+        </name>
+      </transition>
+      <transition id="O_Accepted">
+        <name>
+          <text>O_Accepted</text>
+        </name>
+      </transition>
+      <transition id="Phone call for missing documents">
+        <name>
+          <text>Phone call for missing documents</text>
+        </name>
+      </transition>
+      <transition id="Open application dossier">
+        <name>
+          <text>Open application dossier</text>
+        </name>
+      </transition>
+      <transition id="Open lead record">
+        <name>
+          <text>Open lead record</text>
+        </name>
+      </transition>
+      <transition id="Review validation result">
+        <name>
+          <text>Review validation result</text>
+        </name>
+      </transition>
+      <transition id="Incomplete application">
+        <name>
+          <text>Incomplete application</text>
+        </name>
+      </transition>
+      <transition id="Outbound follow-up call">
+        <name>
+          <text>Outbound follow-up call</text>
+        </name>
+      </transition>
+      <transition id="A_Submitted">
+        <name>
+          <text>A_Submitted</text>
+        </name>
+      </transition>
+      <transition id="Application submitted">
+        <name>
+          <text>Application submitted</text>
+        </name>
+      </transition>
+      <transition id="Check required fields">
+        <name>
+          <text>Check required fields</text>
+        </name>
+      </transition>
+      <transition id="Verify loan application">
+        <name>
+          <text>Verify loan application</text>
+        </name>
+      </transition>
+      <transition id="Application drafted">
+        <name>
+          <text>Application drafted</text>
+        </name>
+      </transition>
+      <transition id="Review validation result logged">
+        <name>
+          <text>Review validation result logged</text>
+        </name>
+      </transition>
+      <transition id="Run validation rules logged">
+        <name>
+          <text>Run validation rules logged</text>
+        </name>
+      </transition>
+      <transition id="Load fraud indicators logged">
+        <name>
+          <text>Load fraud indicators logged</text>
+        </name>
+      </transition>
+      <transition id="Confirm validation outcome">
+        <name>
+          <text>Confirm validation outcome</text>
+        </name>
+      </transition>
+      <transition id="Application cancelled">
+        <name>
+          <text>Application cancelled</text>
+        </name>
+      </transition>
+      <transition id="Confirm submission received logged">
+        <name>
+          <text>Confirm submission received logged</text>
+        </name>
+      </transition>
+      <transition id="Record callback notes logged">
+        <name>
+          <text>Record callback notes logged</text>
+        </name>
+      </transition>
+      <transition id="Discuss offer details logged">
+        <name>
+          <text>Discuss offer details logged</text>
+        </name>
+      </transition>
+      <transition id="Open lead record logged">
+        <name>
+          <text>Open lead record logged</text>
+        </name>
+      </transition>
+      <transition id="Open offer form logged">
+        <name>
+          <text>Open offer form logged</text>
+        </name>
+      </transition>
+      <transition id="W_Call after offers">
+        <name>
+          <text>W_Call after offers</text>
+        </name>
+      </transition>
+      <transition id="O_Refused">
+        <name>
+          <text>O_Refused</text>
+        </name>
+      </transition>
+      <transition id="Enter applicant details">
+        <name>
+          <text>Enter applicant details</text>
+        </name>
+      </transition>
+      <transition id="Mark application complete logged">
+        <name>
+          <text>Mark application complete logged</text>
+        </name>
+      </transition>
+      <transition id="Load application record logged">
+        <name>
+          <text>Load application record logged</text>
+        </name>
+      </transition>
+      <transition id="A_Concept">
+        <name>
+          <text>A_Concept</text>
+        </name>
+      </transition>
+      <transition id="A_Validating">
+        <name>
+          <text>A_Validating</text>
+        </name>
+      </transition>
+      <transition id="Offer accepted by customer">
+        <name>
+          <text>Offer accepted by customer</text>
+        </name>
+      </transition>
+      <transition id="A_Denied">
+        <name>
+          <text>A_Denied</text>
+        </name>
+      </transition>
+      <transition id="Identify missing documents logged">
+        <name>
+          <text>Identify missing documents logged</text>
+        </name>
+      </transition>
+      <transition id="A_Accepted">
+        <name>
+          <text>A_Accepted</text>
+        </name>
+      </transition>
+      <transition id="Identify missing documents">
+        <name>
+          <text>Identify missing documents</text>
+        </name>
+      </transition>
+      <transition id="O_Cancelled">
+        <name>
+          <text>O_Cancelled</text>
+        </name>
+      </transition>
+      <transition id="Qualify lead status">
+        <name>
+          <text>Qualify lead status</text>
+        </name>
+      </transition>
+      <transition id="A_Create Application">
+        <name>
+          <text>A_Create Application</text>
+        </name>
+      </transition>
+      <transition id="Confirm terms">
+        <name>
+          <text>Confirm terms</text>
+        </name>
+      </transition>
+      <transition id="W_Handle leads">
+        <name>
+          <text>W_Handle leads</text>
+        </name>
+      </transition>
+      <transition id="O_Returned">
+        <name>
+          <text>O_Returned</text>
+        </name>
+      </transition>
+      <transition id="W_Shortened completion ">
+        <name>
+          <text>W_Shortened completion </text>
+        </name>
+      </transition>
+      <transition id="Update lead information logged">
+        <name>
+          <text>Update lead information logged</text>
+        </name>
+      </transition>
+      <transition id="W_Call incomplete files">
+        <name>
+          <text>W_Call incomplete files</text>
+        </name>
+      </transition>
+      <transition id="Offer record created">
+        <name>
+          <text>Offer record created</text>
+        </name>
+      </transition>
+      <transition id="Open offer form">
+        <name>
+          <text>Open offer form</text>
+        </name>
+      </transition>
+      <transition id="A_Complete">
+        <name>
+          <text>A_Complete</text>
+        </name>
+      </transition>
+      <transition id="Offer returned by customer">
+        <name>
+          <text>Offer returned by customer</text>
+        </name>
+      </transition>
+      <transition id="Confirm terms logged">
+        <name>
+          <text>Confirm terms logged</text>
+        </name>
+      </transition>
+      <transition id="Call applicant">
+        <name>
+          <text>Call applicant</text>
+        </name>
+      </transition>
+      <transition id="Confirm validation outcome logged">
+        <name>
+          <text>Confirm validation outcome logged</text>
+        </name>
+      </transition>
+      <transition id="W_Validate application">
+        <name>
+          <text>W_Validate application</text>
+        </name>
+      </transition>
+      <transition id="Save application draft logged">
+        <name>
+          <text>Save application draft logged</text>
+        </name>
+      </transition>
+      <transition id="Calculate offer conditions">
+        <name>
+          <text>Calculate offer conditions</text>
+        </name>
+      </transition>
+      <transition id="Application finalized">
+        <name>
+          <text>Application finalized</text>
+        </name>
+      </transition>
+      <transition id="Offer dispatched (mail &amp; web)">
+        <name>
+          <text>Offer dispatched (mail &amp; web)</text>
+        </name>
+      </transition>
+      <transition id="Mark application complete">
+        <name>
+          <text>Mark application complete</text>
+        </name>
+      </transition>
+      <transition id="Process incoming lead">
+        <name>
+          <text>Process incoming lead</text>
+        </name>
+      </transition>
+      <transition id="Create loan offer">
+        <name>
+          <text>Create loan offer</text>
+        </name>
+      </transition>
+      <transition id="Finalize application file">
+        <name>
+          <text>Finalize application file</text>
+        </name>
+      </transition>
+      <transition id="O_Create Offer">
+        <name>
+          <text>O_Create Offer</text>
+        </name>
+      </transition>
+      <transition id="Fraud risk assessment">
+        <name>
+          <text>Fraud risk assessment</text>
+        </name>
+      </transition>
+      <transition id="Submit acceptance">
+        <name>
+          <text>Submit acceptance</text>
+        </name>
+      </transition>
+      <transition id="Enter offer terms logged">
+        <name>
+          <text>Enter offer terms logged</text>
+        </name>
+      </transition>
+      <transition id="Attach supporting documents">
+        <name>
+          <text>Attach supporting documents</text>
+        </name>
+      </transition>
+      <transition id="Offer declined">
+        <name>
+          <text>Offer declined</text>
+        </name>
+      </transition>
+      <transition id="Discuss offer details">
+        <name>
+          <text>Discuss offer details</text>
+        </name>
+      </transition>
+      <transition id="O_Sent (mail and online)">
+        <name>
+          <text>O_Sent (mail and online)</text>
+        </name>
+      </transition>
+      <transition id="Start new application logged">
+        <name>
+          <text>Start new application logged</text>
+        </name>
+      </transition>
+      <transition id="Submit acceptance logged">
+        <name>
+          <text>Submit acceptance logged</text>
+        </name>
+      </transition>
+      <transition id="Log call outcome">
+        <name>
+          <text>Log call outcome</text>
+        </name>
+      </transition>
+      <transition id="Dial customer number logged">
+        <name>
+          <text>Dial customer number logged</text>
+        </name>
+      </transition>
+      <transition id="O_Created">
+        <name>
+          <text>O_Created</text>
+        </name>
+      </transition>
+      <transition id="Check required fields logged">
+        <name>
+          <text>Check required fields logged</text>
+        </name>
+      </transition>
+      <transition id="Record callback notes">
+        <name>
+          <text>Record callback notes</text>
+        </name>
+      </transition>
+      <transition id="Open application dossier logged">
+        <name>
+          <text>Open application dossier logged</text>
+        </name>
+      </transition>
+      <transition id="Attach supporting documents logged">
+        <name>
+          <text>Attach supporting documents logged</text>
+        </name>
+      </transition>
+      <transition id="Enter offer terms">
+        <name>
+          <text>Enter offer terms</text>
+        </name>
+      </transition>
+      <transition id="Application accepted">
+        <name>
+          <text>Application accepted</text>
+        </name>
+      </transition>
+      <transition id="Update lead information">
+        <name>
+          <text>Update lead information</text>
+        </name>
+      </transition>
+      <transition id="Open acceptance screen logged">
+        <name>
+          <text>Open acceptance screen logged</text>
+        </name>
+      </transition>
+      <transition id="Application rejected">
+        <name>
+          <text>Application rejected</text>
+        </name>
+      </transition>
+      <transition id="A_Cancelled">
+        <name>
+          <text>A_Cancelled</text>
+        </name>
+      </transition>
+      <transition id="O_Sent (online only)">
+        <name>
+          <text>O_Sent (online only)</text>
+        </name>
+      </transition>
+      <transition id="Open new application">
+        <name>
+          <text>Open new application</text>
+        </name>
+      </transition>
+      <transition id="A_Pending">
+        <name>
+          <text>A_Pending</text>
+        </name>
+      </transition>
+      <transition id="Open acceptance screen">
+        <name>
+          <text>Open acceptance screen</text>
+        </name>
+      </transition>
+      <transition id="Offer withdrawn">
+        <name>
+          <text>Offer withdrawn</text>
+        </name>
+      </transition>
+      <transition id="W_Complete application">
+        <name>
+          <text>W_Complete application</text>
+        </name>
+      </transition>
+      <transition id="Save application draft">
+        <name>
+          <text>Save application draft</text>
+        </name>
+      </transition>
+      <transition id="W_Personal Loan collection">
+        <name>
+          <text>W_Personal Loan collection</text>
+        </name>
+      </transition>
+      <transition id="W_Assess potential fraud">
+        <name>
+          <text>W_Assess potential fraud</text>
+        </name>
+      </transition>
+      <arc id="16938268176" source="Record callback notes logged" target="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})"/>
+      <arc id="13461638736" source="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})" target="Application accepted"/>
+      <arc id="13461646672" source="A_Create Application" target="({'A_Create Application', 'Open new application'}, {'Application submitted', 'A_Submitted'})"/>
+      <arc id="13814906576" source="A_Complete" target="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})"/>
+      <arc id="13825431312" source="({'O_Accepted'}, {'Open offer form logged', 'Application pending review', 'A_Pending'})" target="Open offer form logged"/>
+      <arc id="13825437520" source="Offer accepted by customer" target="({'O_Accepted', 'A_Complete', 'Offer accepted by customer', 'A_Accepted'}, {'A_Pending'})"/>
+      <arc id="13446690320" source="A_Accepted" target="end"/>
+      <arc id="13603361296" source="start" target="W_Complete application"/>
+      <arc id="13258979344" source="start" target="A_Incomplete"/>
+      <arc id="14364985360" source="start" target="Review submission checklist"/>
+      <arc id="13491362320" source="A_Complete" target="end"/>
+      <arc id="13565583888" source="({'O_Accepted', 'A_Accepted'}, {'Open offer form logged', 'A_Pending'})" target="Open offer form logged"/>
+      <arc id="16302413840" source="A_Incomplete" target="({'A_Complete', 'A_Incomplete'}, {'A_Denied'})"/>
+      <arc id="13814893584" source="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})" target="Dial customer number logged"/>
+      <arc id="13814893072" source="Application drafted" target="({'Application drafted', 'A_Concept'}, {'Application accepted', 'A_Accepted'})"/>
+      <arc id="13814897680" source="A_Concept" target="({'A_Incomplete', 'A_Concept'}, {'O_Accepted', 'A_Accepted'})"/>
+      <arc id="13478443024" source="Application drafted" target="({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13552251216" source="Attach supporting documents" target="({'Attach supporting documents', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted', 'A_Accepted'})"/>
+      <arc id="13426970704" source="Application drafted" target="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})"/>
+      <arc id="13825427856" source="A_Complete" target="({'O_Accepted', 'A_Complete', 'Offer accepted by customer', 'A_Accepted'}, {'A_Pending'})"/>
+      <arc id="16938262800" source="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13567467984" source="A_Submitted" target="({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13426981392" source="Application drafted" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13825430096" source="A_Incomplete" target="({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="13461645968" source="A_Incomplete" target="({'Enter applicant details', 'A_Incomplete'}, {'A_Create Application', 'O_Accepted'})"/>
+      <arc id="16938265232" source="Save application draft logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13478441808" source="({'A_Incomplete'}, {'Review validation result logged', 'O_Accepted', 'A_Accepted', 'A_Denied'})" target="Review validation result logged"/>
+      <arc id="16938263504" source="A_Create Application" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13552243792" source="Enter applicant details" target="({'Enter applicant details', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})"/>
+      <arc id="13478429904" source="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})" target="O_Accepted"/>
+      <arc id="13426980176" source="Start new application logged" target="({'Start new application logged', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})"/>
+      <arc id="16938257808" source="Attach supporting documents" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13461650960" source="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})" target="Enter applicant details"/>
+      <arc id="13567475216" source="({'A_Accepted', 'Application accepted', 'Application under validation', 'Application finalized'}, {'Create loan offer'})" target="Create loan offer"/>
+      <arc id="13825437328" source="Enter applicant details" target="({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="13354616528" source="({'A_Incomplete', 'A_Concept'}, {'O_Accepted', 'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13354622736" source="({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})" target="A_Accepted"/>
+      <arc id="13552252752" source="Open application dossier logged" target="({'Enter applicant details', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})"/>
+      <arc id="13426980688" source="A_Submitted" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13461639056" source="Enter applicant details" target="({'Enter applicant details', 'A_Incomplete'}, {'A_Create Application', 'O_Accepted'})"/>
+      <arc id="13567469520" source="({'Application finalized'}, {'Application cancelled', 'Create loan offer'})" target="Application cancelled"/>
+      <arc id="13491363920" source="Phone call for missing documents" target="end"/>
+      <arc id="13491364944" source="A_Submitted" target="end"/>
+      <arc id="14364987984" source="start" target="Open application dossier logged"/>
+      <arc id="14364995152" source="start" target="A_Concept"/>
+      <arc id="13603359824" source="start" target="Open new application"/>
+      <arc id="13603360336" source="start" target="O_Create Offer"/>
+      <arc id="13603368528" source="start" target="W_Call after offers"/>
+      <arc id="14364997712" source="Offer withdrawn" target="end"/>
+      <arc id="13565581904" source="Confirm terms logged" target="({'Confirm terms logged'}, {'Confirm terms'})"/>
+      <arc id="14364994640" source="start" target="Open application dossier"/>
+      <arc id="16302409936" source="({'A_Complete', 'A_Incomplete'}, {'A_Denied'})" target="A_Denied"/>
+      <arc id="13461649744" source="({'Enter applicant details', 'A_Incomplete'}, {'A_Create Application', 'O_Accepted'})" target="A_Create Application"/>
+      <arc id="13825427664" source="Confirm terms" target="({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="13567463824" source="A_Accepted" target="({'A_Accepted', 'Application accepted', 'Application under validation', 'Application finalized'}, {'Create loan offer'})"/>
+      <arc id="13567467536" source="Application under validation" target="({'A_Accepted', 'Application accepted', 'Application under validation', 'Application finalized'}, {'Create loan offer'})"/>
+      <arc id="13478439376" source="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})" target="Record callback notes"/>
+      <arc id="13426971024" source="A_Incomplete" target="({'Start new application logged', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})"/>
+      <arc id="13354615312" source="({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})" target="O_Accepted"/>
+      <arc id="16938269008" source="Application drafted" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="16938261072" source="Record callback notes logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13814903440" source="A_Concept" target="({'Start new application logged', 'A_Concept'}, {'Enter applicant details'})"/>
+      <arc id="13354617552" source="({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})" target="Open application dossier logged"/>
+      <arc id="13461644048" source="A_Incomplete" target="({'Confirm terms', 'A_Concept', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="13426981712" source="Open new application" target="({'Open new application'}, {'Application submitted', 'Application drafted', 'A_Concept', 'A_Submitted'})"/>
+      <arc id="16302412688" source="({'A_Accepted'}, {'Create loan offer', 'Open offer form logged', 'Submit acceptance', 'A_Pending'})" target="Open offer form logged"/>
+      <arc id="13491362896" source="O_Refused" target="end"/>
+      <arc id="16938261584" source="Record callback notes logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="16302417168" source="({'A_Accepted'}, {'Create loan offer', 'Open offer form logged', 'Submit acceptance', 'A_Pending'})" target="Submit acceptance"/>
+      <arc id="13461644560" source="A_Concept" target="({'Confirm terms', 'A_Concept', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="13552250320" source="Incomplete application" target="({'Incomplete application', 'Application under validation'}, {'Offer accepted by customer'})"/>
+      <arc id="16302415440" source="A_Complete" target="({'A_Complete', 'A_Incomplete'}, {'A_Denied'})"/>
+      <arc id="13825433168" source="O_Accepted" target="({'O_Accepted', 'Offer accepted by customer'}, {'Application pending review', 'A_Pending'})"/>
+      <arc id="13814900496" source="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})" target="Attach supporting documents"/>
+      <arc id="13426976528" source="Review submission checklist" target="({'Review submission checklist', 'Open new application'}, {'A_Submitted'})"/>
+      <arc id="13354627024" source="({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})" target="A_Accepted"/>
+      <arc id="13446690448" source="O_Returned" target="end"/>
+      <arc id="13258981008" source="start" target="Outbound follow-up call"/>
+      <arc id="13603368080" source="start" target="A_Validating"/>
+      <arc id="13446678672" source="O_Create Offer" target="end"/>
+      <arc id="14364994192" source="start" target="Process incoming lead"/>
+      <arc id="13565582480" source="Application accepted" target="({'Application accepted'}, {'Offer record created'})"/>
+      <arc id="13565579408" source="A_Accepted" target="({'A_Accepted'}, {'Create loan offer', 'Open offer form logged', 'Submit acceptance', 'A_Pending'})"/>
+      <arc id="16302417040" source="({'A_Accepted'}, {'Create loan offer', 'Open offer form logged', 'Submit acceptance', 'A_Pending'})" target="A_Pending"/>
+      <arc id="16302415952" source="({'A_Complete', 'A_Concept'}, {'Attach supporting documents'})" target="Attach supporting documents"/>
+      <arc id="13814906512" source="Start new application logged" target="({'Start new application logged', 'A_Concept'}, {'Enter applicant details'})"/>
+      <arc id="13567473808" source="({'Offer record created', 'Application finalized'}, {'Application cancelled'})" target="Application cancelled"/>
+      <arc id="13552246864" source="({'Application under validation'}, {'Create loan offer', 'Offer accepted by customer'})" target="Create loan offer"/>
+      <arc id="13825425744" source="({'O_Accepted'}, {'Open offer form logged', 'Application pending review', 'A_Pending'})" target="Application pending review"/>
+      <arc id="13565581712" source="({'A_Accepted'}, {'Create loan offer', 'Open offer form logged', 'Submit acceptance', 'A_Pending'})" target="Create loan offer"/>
+      <arc id="16302414224" source="A_Complete" target="({'A_Complete', 'A_Concept'}, {'Attach supporting documents'})"/>
+      <arc id="13426975312" source="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13814905488" source="A_Incomplete" target="({'A_Incomplete', 'A_Concept'}, {'O_Accepted', 'A_Accepted'})"/>
+      <arc id="13354615632" source="({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})" target="Application accepted"/>
+      <arc id="13825426256" source="({'O_Accepted'}, {'Open offer form logged', 'Application pending review', 'A_Pending'})" target="A_Pending"/>
+      <arc id="13461642128" source="Open new application" target="({'A_Create Application', 'Open new application'}, {'Application submitted', 'A_Submitted'})"/>
+      <arc id="13478435728" source="Open acceptance screen logged" target="({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13825438672" source="({'O_Accepted', 'Offer accepted by customer'}, {'Application pending review', 'A_Pending'})" target="Application pending review"/>
+      <arc id="13552246160" source="({'Attach supporting documents'}, {'O_Accepted', 'A_Accepted', 'Attach supporting documents logged'})" target="O_Accepted"/>
+      <arc id="13461638672" source="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})" target="Save application draft"/>
+      <arc id="13567475344" source="({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13354616656" source="({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})" target="Application accepted"/>
+      <arc id="13565587152" source="Application cancelled" target="({'Application cancelled'}, {'Open new application'})"/>
+      <arc id="13565583568" source="({'O_Accepted', 'A_Accepted'}, {'Open offer form logged', 'A_Pending'})" target="A_Pending"/>
+      <arc id="13491364048" source="A_Cancelled" target="end"/>
+      <arc id="13446688976" source="Confirm validation outcome logged" target="end"/>
+      <arc id="13446681296" source="A_Create Application" target="end"/>
+      <arc id="13565576400" source="({'Application cancelled'}, {'Open new application'})" target="Open new application"/>
+      <arc id="13491365584" source="W_Shortened completion " target="end"/>
+      <arc id="14364996304" source="start" target="Start new application logged"/>
+      <arc id="13446687440" source="O_Sent (online only)" target="end"/>
+      <arc id="13491367120" source="W_Handle leads" target="end"/>
+      <arc id="13354618896" source="A_Concept" target="({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})"/>
+      <arc id="13461637456" source="A_Create Application" target="({'A_Create Application'}, {'Application submitted', 'A_Accepted'})"/>
+      <arc id="13825425552" source="Offer accepted by customer" target="({'O_Accepted', 'Offer accepted by customer'}, {'Application pending review', 'A_Pending'})"/>
+      <arc id="13426975120" source="Open acceptance screen logged" target="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})"/>
+      <arc id="13426971152" source="Save application draft logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13354625616" source="A_Concept" target="({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})"/>
+      <arc id="13825436240" source="O_Accepted" target="({'O_Accepted', 'A_Complete', 'Offer accepted by customer', 'A_Accepted'}, {'A_Pending'})"/>
+      <arc id="13354621648" source="({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})" target="Open application dossier logged"/>
+      <arc id="16938261200" source="Attach supporting documents" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13814903568" source="({'Application drafted', 'A_Concept'}, {'Application accepted', 'A_Accepted'})" target="Application accepted"/>
+      <arc id="16938262544" source="A_Submitted" target="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})"/>
+      <arc id="13825427536" source="O_Accepted" target="({'O_Accepted'}, {'Open offer form logged', 'Application pending review', 'A_Pending'})"/>
+      <arc id="16302419024" source="A_Concept" target="({'A_Complete', 'A_Concept'}, {'Attach supporting documents'})"/>
+      <arc id="13552245968" source="({'Attach supporting documents'}, {'O_Accepted', 'A_Accepted', 'Attach supporting documents logged'})" target="A_Accepted"/>
+      <arc id="13478442256" source="A_Concept" target="({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13552242000" source="Save application draft logged" target="({'Attach supporting documents', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted', 'A_Accepted'})"/>
+      <arc id="13567468944" source="Offer record created" target="({'Offer record created', 'Application finalized'}, {'Application cancelled'})"/>
+      <arc id="13825435024" source="({'O_Accepted', 'A_Complete', 'Offer accepted by customer', 'A_Accepted'}, {'A_Pending'})" target="A_Pending"/>
+      <arc id="13552254416" source="Application under validation" target="({'Incomplete application', 'Application under validation'}, {'Offer accepted by customer'})"/>
+      <arc id="13478434320" source="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})" target="Record callback notes logged"/>
+      <arc id="13426972176" source="Record callback notes" target="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})"/>
+      <arc id="13567471184" source="A_Incomplete" target="({'Open acceptance screen logged', 'Application drafted', 'A_Concept', 'A_Submitted', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13478430352" source="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})" target="Review validation result logged"/>
+      <arc id="13552240272" source="({'Attach supporting documents', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted', 'A_Accepted'})" target="O_Accepted"/>
+      <arc id="16938258256" source="A_Submitted" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13354624912" source="A_Concept" target="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})"/>
+      <arc id="14364997392" source="W_Call after offers" target="end"/>
+      <arc id="14364984080" source="start" target="O_Sent (mail and online)"/>
+      <arc id="13603362064" source="start" target="Start new application"/>
+      <arc id="13603357456" source="start" target="W_Call incomplete files"/>
+      <arc id="13446691088" source="Create loan offer" target="end"/>
+      <arc id="13565585680" source="O_Accepted" target="({'O_Accepted', 'A_Accepted'}, {'Open offer form logged', 'A_Pending'})"/>
+      <arc id="14364986128" source="Verify loan application" target="end"/>
+      <arc id="13446691600" source="Log call outcome" target="end"/>
+      <arc id="14364994832" source="start" target="Application under validation"/>
+      <arc id="13446677264" source="W_Personal Loan collection" target="end"/>
+      <arc id="13814905104" source="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})" target="A_Pending"/>
+      <arc id="13825429840" source="({'O_Accepted', 'Offer accepted by customer'}, {'Application pending review', 'A_Pending'})" target="A_Pending"/>
+      <arc id="13461637776" source="({'Confirm terms', 'A_Concept', 'A_Incomplete'}, {'O_Accepted'})" target="O_Accepted"/>
+      <arc id="13567462032" source="Application accepted" target="({'A_Accepted', 'Application accepted', 'Application under validation', 'Application finalized'}, {'Create loan offer'})"/>
+      <arc id="13552241296" source="A_Incomplete" target="({'Attach supporting documents', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted', 'A_Accepted'})"/>
+      <arc id="16938257040" source="Save application draft logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13478433616" source="A_Incomplete" target="({'A_Incomplete'}, {'Review validation result logged', 'O_Accepted', 'A_Accepted', 'A_Denied'})"/>
+      <arc id="13478429648" source="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})" target="A_Create Application"/>
+      <arc id="13552251984" source="A_Incomplete" target="({'Enter applicant details', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})"/>
+      <arc id="13567462544" source="Application finalized" target="({'Application finalized'}, {'Application cancelled', 'Create loan offer'})"/>
+      <arc id="13825434832" source="A_Accepted" target="({'O_Accepted', 'A_Complete', 'Offer accepted by customer', 'A_Accepted'}, {'A_Pending'})"/>
+      <arc id="13478434128" source="A_Incomplete" target="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})"/>
+      <arc id="16938262032" source="Record callback notes" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13491371856" source="Fraud risk assessment" target="end"/>
+      <arc id="13565587792" source="({'Confirm terms logged'}, {'Confirm terms'})" target="Confirm terms"/>
+      <arc id="13446677328" source="A_Validating" target="end"/>
+      <arc id="13491369296" source="O_Sent (mail and online)" target="end"/>
+      <arc id="13565584720" source="({'Application accepted'}, {'Offer record created'})" target="Offer record created"/>
+      <arc id="13603366736" source="start" target="A_Submitted"/>
+      <arc id="14364993872" source="start" target="O_Created"/>
+      <arc id="14364985680" source="W_Assess potential fraud" target="end"/>
+      <arc id="13491359056" source="A_Incomplete" target="end"/>
+      <arc id="13491371344" source="Finalize application file" target="end"/>
+      <arc id="13814900944" source="({'Start new application logged', 'A_Concept'}, {'Enter applicant details'})" target="Enter applicant details"/>
+      <arc id="13825431888" source="({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})" target="O_Accepted"/>
+      <arc id="13426979216" source="({'Review submission checklist', 'Open new application'}, {'A_Submitted'})" target="A_Submitted"/>
+      <arc id="13354623504" source="({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})" target="Save application draft"/>
+      <arc id="13461643792" source="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})" target="Save application draft logged"/>
+      <arc id="13461639824" source="({'A_Create Application', 'Open new application'}, {'Application submitted', 'A_Submitted'})" target="A_Submitted"/>
+      <arc id="13426977488" source="Open new application" target="({'Review submission checklist', 'Open new application'}, {'A_Submitted'})"/>
+      <arc id="16938257360" source="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13461644304" source="({'A_Create Application'}, {'Application submitted', 'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13478433936" source="({'A_Incomplete'}, {'Review validation result logged', 'O_Accepted', 'A_Accepted', 'A_Denied'})" target="O_Accepted"/>
+      <arc id="13552250064" source="({'Enter applicant details', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})" target="A_Create Application"/>
+      <arc id="14364997008" source="start" target="Application cancelled"/>
+      <arc id="13814904208" source="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})" target="A_Denied"/>
+      <arc id="13461644816" source="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})" target="Attach supporting documents"/>
+      <arc id="13825437392" source="Open acceptance screen logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13814904720" source="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})" target="Log call outcome"/>
+      <arc id="13552252816" source="Attach supporting documents" target="({'Attach supporting documents'}, {'O_Accepted', 'A_Accepted', 'Attach supporting documents logged'})"/>
+      <arc id="13446686608" source="O_Accepted" target="end"/>
+      <arc id="13603372432" source="start" target="A_Create Application"/>
+      <arc id="13603362704" source="start" target="W_Handle leads"/>
+      <arc id="14364991888" source="start" target="Verify loan application"/>
+      <arc id="13446683024" source="A_Concept" target="end"/>
+      <arc id="13565579152" source="Calculate offer conditions" target="({'Calculate offer conditions'}, {'Save offer'})"/>
+      <arc id="13491360144" source="A_Pending" target="end"/>
+      <arc id="13446689168" source="O_Created" target="end"/>
+      <arc id="14364984208" source="W_Validate application" target="end"/>
+      <arc id="14364992400" source="W_Complete application" target="end"/>
+      <arc id="13461635152" source="({'A_Concept'}, {'Attach supporting documents', 'Open application dossier logged', 'Save application draft', 'Enter applicant details', 'Application accepted', 'Save application draft logged'})" target="Open application dossier logged"/>
+      <arc id="13814899024" source="A_Concept" target="({'Application drafted', 'A_Concept'}, {'Application accepted', 'A_Accepted'})"/>
+      <arc id="13354623312" source="({'A_Concept'}, {'Save application draft', 'O_Accepted', 'Application accepted', 'A_Accepted', 'Open application dossier logged'})" target="Save application draft"/>
+      <arc id="13552240912" source="({'Application under validation'}, {'Create loan offer', 'Offer accepted by customer'})" target="Offer accepted by customer"/>
+      <arc id="13426972816" source="({'Open new application'}, {'Application submitted', 'Application drafted', 'A_Concept', 'A_Submitted'})" target="Application submitted"/>
+      <arc id="16938266832" source="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13825436176" source="Save application draft logged" target="({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="13426973328" source="({'Start new application logged', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})" target="A_Create Application"/>
+      <arc id="13552247632" source="({'Attach supporting documents', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted', 'A_Accepted'})" target="A_Accepted"/>
+      <arc id="13552253840" source="({'Incomplete application', 'Application under validation'}, {'Offer accepted by customer'})" target="Offer accepted by customer"/>
+      <arc id="13426981776" source="Open application dossier logged" target="({'Start new application logged', 'Open application dossier logged', 'A_Incomplete'}, {'A_Create Application'})"/>
+      <arc id="13814895568" source="({'Application drafted', 'A_Concept'}, {'Application accepted', 'A_Accepted'})" target="A_Accepted"/>
+      <arc id="16938269584" source="A_Concept" target="({'Open acceptance screen logged', 'Record callback notes', 'Application drafted', 'A_Concept', 'A_Submitted', 'Record callback notes logged'}, {'A_Accepted'})"/>
+      <arc id="13426973840" source="({'Open new application'}, {'Application submitted', 'Application drafted', 'A_Concept', 'A_Submitted'})" target="Application drafted"/>
+      <arc id="13814904016" source="({'A_Complete'}, {'Log call outcome', 'Attach supporting documents', 'Dial customer number logged', 'A_Pending', 'Log call outcome logged', 'A_Denied'})" target="Log call outcome logged"/>
+      <arc id="13552241936" source="Application under validation" target="({'Application under validation'}, {'Create loan offer', 'Offer accepted by customer'})"/>
+      <arc id="13461650832" source="({'Enter applicant details', 'A_Incomplete'}, {'A_Create Application', 'O_Accepted'})" target="O_Accepted"/>
+      <arc id="13461640656" source="({'A_Create Application'}, {'Application submitted', 'A_Accepted'})" target="Application submitted"/>
+      <arc id="13426972112" source="({'Open new application'}, {'Application submitted', 'Application drafted', 'A_Concept', 'A_Submitted'})" target="A_Concept"/>
+      <arc id="13461636688" source="Confirm terms" target="({'Confirm terms', 'A_Concept', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="16938255952" source="Record callback notes" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13478436496" source="({'A_Incomplete'}, {'Review validation result logged', 'O_Accepted', 'A_Accepted', 'A_Denied'})" target="A_Accepted"/>
+      <arc id="13354618640" source="({'A_Concept'}, {'Save application draft', 'Application accepted', 'A_Accepted', 'Enter applicant details', 'Open application dossier logged'})" target="Enter applicant details"/>
+      <arc id="13426970384" source="A_Incomplete" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13567469392" source="Application finalized" target="({'A_Accepted', 'Application accepted', 'Application under validation', 'Application finalized'}, {'Create loan offer'})"/>
+      <arc id="13446676944" source="Application finalized" target="end"/>
+      <arc id="14364988368" source="W_Call incomplete files" target="end"/>
+      <arc id="13446677456" source="Offer record created" target="end"/>
+      <arc id="13446682064" source="Offer dispatched (mail &amp; web)" target="end"/>
+      <arc id="13565588944" source="({'Calculate offer conditions'}, {'Save offer'})" target="Save offer"/>
+      <arc id="13565585360" source="A_Accepted" target="({'O_Accepted', 'A_Accepted'}, {'Open offer form logged', 'A_Pending'})"/>
+      <arc id="13258973136" source="start" target="W_Validate application"/>
+      <arc id="14364995024" source="start" target="Application submitted"/>
+      <arc id="14364998096" source="O_Cancelled" target="end"/>
+      <arc id="13491370960" source="A_Denied" target="end"/>
+      <arc id="13478440976" source="({'A_Incomplete'}, {'Review validation result logged', 'O_Accepted', 'A_Accepted', 'A_Denied'})" target="A_Denied"/>
+      <arc id="13461645648" source="({'A_Create Application', 'Open new application'}, {'Application submitted', 'A_Submitted'})" target="Application submitted"/>
+      <arc id="13552242960" source="({'Attach supporting documents'}, {'O_Accepted', 'A_Accepted', 'Attach supporting documents logged'})" target="Attach supporting documents logged"/>
+      <arc id="16938262672" source="Open acceptance screen logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'A_Create Application', 'Application drafted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="16938254736" source="Open acceptance screen logged" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+      <arc id="13354621392" source="({'A_Incomplete', 'A_Concept'}, {'O_Accepted', 'A_Accepted'})" target="O_Accepted"/>
+      <arc id="13478441488" source="({'A_Incomplete'}, {'Review validation result logged', 'Record callback notes', 'A_Create Application', 'O_Accepted', 'Record callback notes logged', 'A_Denied'})" target="A_Denied"/>
+      <arc id="13825428048" source="Attach supporting documents" target="({'Attach supporting documents', 'Confirm terms', 'Enter applicant details', 'Save application draft logged', 'A_Incomplete'}, {'O_Accepted'})"/>
+      <arc id="13825434256" source="Attach supporting documents" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Application drafted', 'A_Submitted', 'Save application draft logged', 'A_Incomplete'}, {'A_Accepted'})"/>
+      <arc id="13567470416" source="Application finalized" target="({'Offer record created', 'Application finalized'}, {'Application cancelled'})"/>
+      <arc id="13567460240" source="({'Application finalized'}, {'Application cancelled', 'Create loan offer'})" target="Create loan offer"/>
+      <arc id="13446683600" source="Application pending review" target="end"/>
+      <arc id="13426982096" source="({'Open new application'}, {'Application submitted', 'Application drafted', 'A_Concept', 'A_Submitted'})" target="A_Submitted"/>
+      <arc id="13491367248" source="Outbound follow-up call" target="end"/>
+      <arc id="16938261968" source="Application drafted" target="({'Open acceptance screen logged', 'Attach supporting documents', 'Record callback notes', 'Application drafted', 'A_Submitted', 'Record callback notes logged', 'Save application draft logged'}, {'A_Accepted'})"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="end">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
