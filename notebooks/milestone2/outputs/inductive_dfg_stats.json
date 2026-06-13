@@ -1,0 +1,16 @@
+{
+  "clean": {
+    "n_activities": 26,
+    "n_edges": 178,
+    "sum_edge_frequencies": 1170758,
+    "n_start_activities": 1,
+    "n_end_activities": 12
+  },
+  "cleaned": {
+    "n_activities": 100,
+    "n_edges": 787,
+    "sum_edge_frequencies": 1169028,
+    "n_start_activities": 25,
+    "n_end_activities": 39
+  }
+}

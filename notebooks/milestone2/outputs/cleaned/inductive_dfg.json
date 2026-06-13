@@ -1,0 +1,4007 @@
+{
+  "start_activities": {
+    "A_Create Application": 29187,
+    "Open new application": 2196,
+    "W_Complete application": 28,
+    "A_Submitted": 19,
+    "W_Call incomplete files": 15,
+    "Start new application": 12,
+    "W_Validate application": 12,
+    "W_Call after offers": 6,
+    "A_Concept": 6,
+    "O_Create Offer": 5,
+    "A_Validating": 3,
+    "W_Handle leads": 2,
+    "Outbound follow-up call": 2,
+    "A_Incomplete": 2,
+    "Open application dossier logged": 2,
+    "Start new application logged": 2,
+    "Review submission checklist": 2,
+    "Verify loan application": 1,
+    "O_Sent (mail and online)": 1,
+    "O_Created": 1,
+    "Application submitted": 1,
+    "Open application dossier": 1,
+    "Application under validation": 1,
+    "Process incoming lead": 1,
+    "Application cancelled": 1
+  },
+  "end_activities": {
+    "W_Validate application": 11706,
+    "W_Call after offers": 9596,
+    "O_Cancelled": 4080,
+    "W_Call incomplete files": 3493,
+    "Verify loan application": 883,
+    "Outbound follow-up call": 663,
+    "Phone call for missing documents": 336,
+    "Offer withdrawn": 292,
+    "W_Complete application": 166,
+    "W_Assess potential fraud": 97,
+    "O_Sent (mail and online)": 24,
+    "A_Pending": 18,
+    "Finalize application file": 13,
+    "O_Create Offer": 12,
+    "W_Handle leads": 11,
+    "A_Validating": 11,
+    "A_Complete": 10,
+    "A_Accepted": 10,
+    "O_Created": 8,
+    "A_Submitted": 7,
+    "A_Create Application": 7,
+    "A_Concept": 7,
+    "A_Incomplete": 6,
+    "Confirm validation outcome logged": 6,
+    "Fraud risk assessment": 5,
+    "O_Refused": 5,
+    "W_Shortened completion ": 5,
+    "O_Sent (online only)": 5,
+    "O_Returned": 5,
+    "O_Accepted": 4,
+    "Offer dispatched (mail & web)": 3,
+    "Application pending review": 3,
+    "A_Cancelled": 2,
+    "A_Denied": 2,
+    "Offer record created": 2,
+    "Application finalized": 2,
+    "W_Personal Loan collection": 2,
+    "Create loan offer": 1,
+    "Log call outcome": 1
+  },
+  "edges": [
+    [
+      "W_Validate application",
+      "W_Validate application",
+      107379
+    ],
+    [
+      "W_Call incomplete files",
+      "W_Call incomplete files",
+      99301
+    ],
+    [
+      "W_Call after offers",
+      "W_Call after offers",
+      86878
+    ],
+    [
+      "W_Complete application",
+      "W_Complete application",
+      59976
+    ],
+    [
+      "O_Create Offer",
+      "O_Created",
+      39869
+    ],
+    [
+      "W_Validate application",
+      "A_Validating",
+      36012
+    ],
+    [
+      "O_Created",
+      "O_Sent (mail and online)",
+      33460
+    ],
+    [
+      "O_Sent (mail and online)",
+      "W_Complete application",
+      28568
+    ],
+    [
+      "W_Complete application",
+      "A_Concept",
+      26069
+    ],
+    [
+      "W_Handle leads",
+      "W_Handle leads",
+      24871
+    ],
+    [
+      "W_Call after offers",
+      "A_Complete",
+      24025
+    ],
+    [
+      "W_Complete application",
+      "W_Call after offers",
+      24014
+    ],
+    [
+      "A_Accepted",
+      "O_Create Offer",
+      23979
+    ],
+    [
+      "A_Complete",
+      "W_Call after offers",
+      23303
+    ],
+    [
+      "A_Concept",
+      "W_Complete application",
+      20633
+    ],
+    [
+      "O_Returned",
+      "W_Validate application",
+      19690
+    ],
+    [
+      "A_Validating",
+      "O_Returned",
+      19169
+    ],
+    [
+      "W_Handle leads",
+      "W_Complete application",
+      18954
+    ],
+    [
+      "A_Submitted",
+      "W_Handle leads",
+      18944
+    ],
+    [
+      "A_Create Application",
+      "A_Submitted",
+      18928
+    ],
+    [
+      "W_Call incomplete files",
+      "W_Validate application",
+      18768
+    ],
+    [
+      "W_Validate application",
+      "W_Call incomplete files",
+      18371
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Incomplete",
+      18292
+    ],
+    [
+      "W_Complete application",
+      "A_Accepted",
+      17902
+    ],
+    [
+      "A_Incomplete",
+      "W_Call incomplete files",
+      17563
+    ],
+    [
+      "W_Call after offers",
+      "W_Validate application",
+      17309
+    ],
+    [
+      "A_Validating",
+      "W_Validate application",
+      16630
+    ],
+    [
+      "W_Call after offers",
+      "W_Call incomplete files",
+      13411
+    ],
+    [
+      "W_Call incomplete files",
+      "W_Call after offers",
+      13326
+    ],
+    [
+      "A_Pending",
+      "W_Validate application",
+      11400
+    ],
+    [
+      "O_Cancelled",
+      "O_Cancelled",
+      8228
+    ],
+    [
+      "Verify loan application",
+      "Verify loan application",
+      8089
+    ],
+    [
+      "Outbound follow-up call",
+      "Outbound follow-up call",
+      8088
+    ],
+    [
+      "A_Accepted",
+      "A_Pending",
+      7977
+    ],
+    [
+      "O_Accepted",
+      "A_Pending",
+      7973
+    ],
+    [
+      "Phone call for missing documents",
+      "Phone call for missing documents",
+      7933
+    ],
+    [
+      "A_Concept",
+      "A_Accepted",
+      7281
+    ],
+    [
+      "A_Create Application",
+      "W_Complete application",
+      7153
+    ],
+    [
+      "O_Cancelled",
+      "W_Call after offers",
+      6901
+    ],
+    [
+      "W_Validate application",
+      "A_Accepted",
+      5480
+    ],
+    [
+      "W_Validate application",
+      "O_Accepted",
+      5416
+    ],
+    [
+      "W_Complete application",
+      "W_Call incomplete files",
+      5083
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Complete",
+      5054
+    ],
+    [
+      "A_Complete",
+      "W_Call incomplete files",
+      4877
+    ],
+    [
+      "Finalize application file",
+      "Finalize application file",
+      4559
+    ],
+    [
+      "W_Call after offers",
+      "O_Cancelled",
+      4454
+    ],
+    [
+      "W_Call after offers",
+      "A_Cancelled",
+      3968
+    ],
+    [
+      "O_Accepted",
+      "O_Create Offer",
+      3788
+    ],
+    [
+      "A_Pending",
+      "W_Call incomplete files",
+      3669
+    ],
+    [
+      "O_Created",
+      "O_Create Offer",
+      3635
+    ],
+    [
+      "A_Denied",
+      "O_Refused",
+      3460
+    ],
+    [
+      "A_Create Application",
+      "A_Concept",
+      3147
+    ],
+    [
+      "W_Call after offers",
+      "O_Create Offer",
+      3094
+    ],
+    [
+      "W_Validate application",
+      "W_Call after offers",
+      3079
+    ],
+    [
+      "A_Incomplete",
+      "W_Call after offers",
+      3077
+    ],
+    [
+      "W_Call after offers",
+      "A_Incomplete",
+      3074
+    ],
+    [
+      "O_Refused",
+      "W_Validate application",
+      3059
+    ],
+    [
+      "W_Validate application",
+      "A_Denied",
+      3038
+    ],
+    [
+      "Create loan offer",
+      "Offer record created",
+      2967
+    ],
+    [
+      "O_Sent (mail and online)",
+      "O_Sent (mail and online)",
+      2920
+    ],
+    [
+      "W_Validate application",
+      "O_Cancelled",
+      2855
+    ],
+    [
+      "W_Complete application",
+      "O_Accepted",
+      2744
+    ],
+    [
+      "W_Assess potential fraud",
+      "W_Assess potential fraud",
+      2729
+    ],
+    [
+      "Verify loan application",
+      "Application under validation",
+      2706
+    ],
+    [
+      "A_Cancelled",
+      "A_Cancelled",
+      2656
+    ],
+    [
+      "O_Sent (mail and online)",
+      "W_Call after offers",
+      2649
+    ],
+    [
+      "A_Cancelled",
+      "O_Cancelled",
+      2576
+    ],
+    [
+      "Offer record created",
+      "Offer dispatched (mail & web)",
+      2476
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Create Offer",
+      2254
+    ],
+    [
+      "A_Cancelled",
+      "W_Call after offers",
+      2192
+    ],
+    [
+      "Finalize application file",
+      "Outbound follow-up call",
+      2184
+    ],
+    [
+      "Outbound follow-up call",
+      "Application finalized",
+      2183
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Finalize application file",
+      2145
+    ],
+    [
+      "Application finalized",
+      "Outbound follow-up call",
+      2113
+    ],
+    [
+      "Application accepted",
+      "Create loan offer",
+      2078
+    ],
+    [
+      "Finalize application file",
+      "Application drafted",
+      1962
+    ],
+    [
+      "Process incoming lead",
+      "Process incoming lead",
+      1839
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Accepted",
+      1811
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Accepted",
+      1767
+    ],
+    [
+      "O_Sent (mail and online)",
+      "W_Call incomplete files",
+      1731
+    ],
+    [
+      "Phone call for missing documents",
+      "Incomplete application",
+      1619
+    ],
+    [
+      "Verify loan application",
+      "Phone call for missing documents",
+      1619
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Cancelled",
+      1564
+    ],
+    [
+      "Finalize application file",
+      "Application accepted",
+      1559
+    ],
+    [
+      "Application drafted",
+      "Finalize application file",
+      1558
+    ],
+    [
+      "Incomplete application",
+      "Phone call for missing documents",
+      1557
+    ],
+    [
+      "Outbound follow-up call",
+      "Verify loan application",
+      1517
+    ],
+    [
+      "Offer returned by customer",
+      "Verify loan application",
+      1486
+    ],
+    [
+      "W_Complete application",
+      "O_Create Offer",
+      1467
+    ],
+    [
+      "Application under validation",
+      "Offer returned by customer",
+      1438
+    ],
+    [
+      "Process incoming lead",
+      "Finalize application file",
+      1427
+    ],
+    [
+      "Application submitted",
+      "Process incoming lead",
+      1424
+    ],
+    [
+      "Open new application",
+      "Application submitted",
+      1423
+    ],
+    [
+      "O_Created",
+      "O_Sent (online only)",
+      1286
+    ],
+    [
+      "O_Returned",
+      "W_Call incomplete files",
+      1279
+    ],
+    [
+      "A_Concept",
+      "O_Accepted",
+      1276
+    ],
+    [
+      "Application under validation",
+      "Verify loan application",
+      1245
+    ],
+    [
+      "Offer accepted by customer",
+      "Application pending review",
+      1204
+    ],
+    [
+      "A_Accepted",
+      "W_Complete application",
+      1196
+    ],
+    [
+      "Phone call for missing documents",
+      "Verify loan application",
+      1190
+    ],
+    [
+      "O_Refused",
+      "O_Refused",
+      904
+    ],
+    [
+      "A_Pending",
+      "W_Call after offers",
+      894
+    ],
+    [
+      "W_Validate application",
+      "O_Returned",
+      876
+    ],
+    [
+      "Application pending review",
+      "Verify loan application",
+      854
+    ],
+    [
+      "Verify loan application",
+      "Offer accepted by customer",
+      816
+    ],
+    [
+      "Application cancelled",
+      "Offer withdrawn",
+      726
+    ],
+    [
+      "A_Incomplete",
+      "O_Returned",
+      689
+    ],
+    [
+      "O_Created",
+      "W_Complete application",
+      677
+    ],
+    [
+      "Offer withdrawn",
+      "Outbound follow-up call",
+      675
+    ],
+    [
+      "O_Cancelled",
+      "W_Call incomplete files",
+      668
+    ],
+    [
+      "O_Created",
+      "O_Cancelled",
+      641
+    ],
+    [
+      "Application drafted",
+      "Application accepted",
+      636
+    ],
+    [
+      "O_Sent (mail and online)",
+      "O_Cancelled",
+      626
+    ],
+    [
+      "Outbound follow-up call",
+      "Application cancelled",
+      612
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Returned",
+      603
+    ],
+    [
+      "O_Cancelled",
+      "O_Create Offer",
+      600
+    ],
+    [
+      "W_Complete application",
+      "O_Sent (mail and online)",
+      552
+    ],
+    [
+      "Open new application",
+      "Finalize application file",
+      541
+    ],
+    [
+      "O_Sent (online only)",
+      "W_Complete application",
+      503
+    ],
+    [
+      "A_Complete",
+      "O_Create Offer",
+      477
+    ],
+    [
+      "W_Call after offers",
+      "O_Accepted",
+      443
+    ],
+    [
+      "O_Sent (online only)",
+      "W_Call incomplete files",
+      425
+    ],
+    [
+      "W_Call after offers",
+      "A_Accepted",
+      413
+    ],
+    [
+      "O_Sent (mail and online)",
+      "O_Create Offer",
+      393
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Cancelled",
+      359
+    ],
+    [
+      "Application pending review",
+      "Phone call for missing documents",
+      348
+    ],
+    [
+      "Phone call for missing documents",
+      "Offer accepted by customer",
+      336
+    ],
+    [
+      "Offer withdrawn",
+      "Offer withdrawn",
+      314
+    ],
+    [
+      "O_Cancelled",
+      "A_Cancelled",
+      299
+    ],
+    [
+      "O_Cancelled",
+      "O_Sent (mail and online)",
+      294
+    ],
+    [
+      "Outbound follow-up call",
+      "Create loan offer",
+      282
+    ],
+    [
+      "A_Complete",
+      "O_Cancelled",
+      271
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Outbound follow-up call",
+      264
+    ],
+    [
+      "O_Sent (mail and online)",
+      "A_Cancelled",
+      263
+    ],
+    [
+      "Offer record created",
+      "Create loan offer",
+      239
+    ],
+    [
+      "O_Accepted",
+      "W_Complete application",
+      237
+    ],
+    [
+      "W_Validate application",
+      "W_Assess potential fraud",
+      233
+    ],
+    [
+      "Open new application",
+      "Application drafted",
+      232
+    ],
+    [
+      "O_Returned",
+      "O_Accepted",
+      231
+    ],
+    [
+      "O_Returned",
+      "A_Accepted",
+      226
+    ],
+    [
+      "A_Cancelled",
+      "W_Call incomplete files",
+      206
+    ],
+    [
+      "O_Sent (online only)",
+      "W_Call after offers",
+      203
+    ],
+    [
+      "Verify loan application",
+      "Offer withdrawn",
+      201
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Offer dispatched (mail & web)",
+      183
+    ],
+    [
+      "O_Returned",
+      "W_Call after offers",
+      165
+    ],
+    [
+      "W_Assess potential fraud",
+      "W_Validate application",
+      155
+    ],
+    [
+      "O_Sent (mail and online)",
+      "O_Returned",
+      146
+    ],
+    [
+      "O_Refused",
+      "W_Call after offers",
+      141
+    ],
+    [
+      "O_Refused",
+      "W_Call incomplete files",
+      136
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Denied",
+      133
+    ],
+    [
+      "W_Call after offers",
+      "A_Denied",
+      119
+    ],
+    [
+      "Phone call for missing documents",
+      "Create loan offer",
+      114
+    ],
+    [
+      "Finalize application file",
+      "Create loan offer",
+      112
+    ],
+    [
+      "Application accepted",
+      "Finalize application file",
+      106
+    ],
+    [
+      "O_Cancelled",
+      "W_Complete application",
+      102
+    ],
+    [
+      "Phone call for missing documents",
+      "Offer withdrawn",
+      99
+    ],
+    [
+      "W_Validate application",
+      "O_Create Offer",
+      98
+    ],
+    [
+      "A_Validating",
+      "A_Accepted",
+      97
+    ],
+    [
+      "O_Refused",
+      "W_Assess potential fraud",
+      97
+    ],
+    [
+      "W_Assess potential fraud",
+      "A_Denied",
+      97
+    ],
+    [
+      "Offer record created",
+      "Finalize application file",
+      96
+    ],
+    [
+      "Offer returned by customer",
+      "Phone call for missing documents",
+      92
+    ],
+    [
+      "O_Cancelled",
+      "W_Validate application",
+      90
+    ],
+    [
+      "Offer record created",
+      "A_Validating",
+      90
+    ],
+    [
+      "Offer returned by customer",
+      "Offer returned by customer",
+      89
+    ],
+    [
+      "W_Call after offers",
+      "O_Returned",
+      87
+    ],
+    [
+      "W_Shortened completion ",
+      "W_Shortened completion ",
+      86
+    ],
+    [
+      "O_Created",
+      "A_Cancelled",
+      85
+    ],
+    [
+      "A_Validating",
+      "O_Accepted",
+      82
+    ],
+    [
+      "Fraud risk assessment",
+      "Fraud risk assessment",
+      79
+    ],
+    [
+      "Offer returned by customer",
+      "W_Validate application",
+      71
+    ],
+    [
+      "W_Complete application",
+      "O_Cancelled",
+      71
+    ],
+    [
+      "Verify loan application",
+      "Offer returned by customer",
+      68
+    ],
+    [
+      "O_Sent (online only)",
+      "O_Returned",
+      63
+    ],
+    [
+      "O_Sent (online only)",
+      "O_Sent (online only)",
+      61
+    ],
+    [
+      "Offer withdrawn",
+      "Phone call for missing documents",
+      61
+    ],
+    [
+      "O_Sent (mail and online)",
+      "W_Validate application",
+      56
+    ],
+    [
+      "Phone call for missing documents",
+      "Application cancelled",
+      56
+    ],
+    [
+      "Incomplete application",
+      "Offer returned by customer",
+      55
+    ],
+    [
+      "O_Sent (online only)",
+      "O_Create Offer",
+      55
+    ],
+    [
+      "A_Complete",
+      "A_Cancelled",
+      52
+    ],
+    [
+      "A_Validating",
+      "Phone call for missing documents",
+      52
+    ],
+    [
+      "O_Created",
+      "W_Call after offers",
+      49
+    ],
+    [
+      "Offer record created",
+      "Offer withdrawn",
+      49
+    ],
+    [
+      "W_Validate application",
+      "Offer returned by customer",
+      49
+    ],
+    [
+      "A_Cancelled",
+      "O_Create Offer",
+      48
+    ],
+    [
+      "Finalize application file",
+      "Offer dispatched (mail & web)",
+      47
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Phone call for missing documents",
+      47
+    ],
+    [
+      "Outbound follow-up call",
+      "W_Call after offers",
+      47
+    ],
+    [
+      "Offer withdrawn",
+      "Create loan offer",
+      44
+    ],
+    [
+      "Application finalized",
+      "Create loan offer",
+      43
+    ],
+    [
+      "W_Call after offers",
+      "Outbound follow-up call",
+      43
+    ],
+    [
+      "O_Create Offer",
+      "O_Sent (mail and online)",
+      41
+    ],
+    [
+      "A_Complete",
+      "O_Sent (mail and online)",
+      40
+    ],
+    [
+      "Phone call for missing documents",
+      "Offer returned by customer",
+      36
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Create loan offer",
+      35
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Application cancelled",
+      33
+    ],
+    [
+      "O_Created",
+      "W_Call incomplete files",
+      32
+    ],
+    [
+      "Check required fields",
+      "W_Complete application",
+      31
+    ],
+    [
+      "A_Create Application",
+      "W_Handle leads",
+      30
+    ],
+    [
+      "A_Cancelled",
+      "W_Complete application",
+      29
+    ],
+    [
+      "O_Sent (online only)",
+      "O_Cancelled",
+      29
+    ],
+    [
+      "W_Call incomplete files",
+      "Identify missing documents",
+      29
+    ],
+    [
+      "W_Validate application",
+      "A_Cancelled",
+      29
+    ],
+    [
+      "O_Cancelled",
+      "A_Denied",
+      28
+    ],
+    [
+      "Identify missing documents",
+      "W_Call incomplete files",
+      27
+    ],
+    [
+      "Offer withdrawn",
+      "Offer dispatched (mail & web)",
+      27
+    ],
+    [
+      "Load application record logged",
+      "Offer returned by customer",
+      25
+    ],
+    [
+      "Offer returned by customer",
+      "Offer accepted by customer",
+      25
+    ],
+    [
+      "O_Refused",
+      "W_Complete application",
+      24
+    ],
+    [
+      "A_Accepted",
+      "O_Created",
+      23
+    ],
+    [
+      "Open application dossier",
+      "Check required fields",
+      23
+    ],
+    [
+      "W_Complete application",
+      "Open application dossier",
+      23
+    ],
+    [
+      "Application finalized",
+      "Offer withdrawn",
+      22
+    ],
+    [
+      "Enter offer terms",
+      "O_Create Offer",
+      21
+    ],
+    [
+      "W_Assess potential fraud",
+      "W_Handle leads",
+      21
+    ],
+    [
+      "W_Complete application",
+      "W_Shortened completion ",
+      21
+    ],
+    [
+      "W_Handle leads",
+      "W_Assess potential fraud",
+      21
+    ],
+    [
+      "A_Accepted",
+      "Open offer form",
+      20
+    ],
+    [
+      "O_Returned",
+      "A_Denied",
+      20
+    ],
+    [
+      "W_Call incomplete files",
+      "Phone call for missing documents",
+      20
+    ],
+    [
+      "W_Complete application",
+      "A_Cancelled",
+      20
+    ],
+    [
+      "W_Shortened completion ",
+      "A_Accepted",
+      20
+    ],
+    [
+      "A_Cancelled",
+      "O_Sent (mail and online)",
+      19
+    ],
+    [
+      "W_Call after offers",
+      "W_Assess potential fraud",
+      19
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Create Application",
+      19
+    ],
+    [
+      "W_Validate application",
+      "A_Pending",
+      19
+    ],
+    [
+      "A_Validating",
+      "Outbound follow-up call",
+      18
+    ],
+    [
+      "Application under validation",
+      "Offer accepted by customer",
+      18
+    ],
+    [
+      "O_Created",
+      "A_Denied",
+      18
+    ],
+    [
+      "Offer returned by customer",
+      "Load application record logged",
+      18
+    ],
+    [
+      "W_Handle leads",
+      "A_Concept",
+      18
+    ],
+    [
+      "W_Personal Loan collection",
+      "W_Personal Loan collection",
+      18
+    ],
+    [
+      "A_Cancelled",
+      "W_Validate application",
+      17
+    ],
+    [
+      "A_Complete",
+      "Outbound follow-up call",
+      17
+    ],
+    [
+      "Check required fields",
+      "Check required fields",
+      17
+    ],
+    [
+      "Identify missing documents",
+      "Identify missing documents",
+      17
+    ],
+    [
+      "Outbound follow-up call",
+      "Offer withdrawn",
+      17
+    ],
+    [
+      "W_Call after offers",
+      "O_Sent (mail and online)",
+      17
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Sent (mail and online)",
+      17
+    ],
+    [
+      "O_Returned",
+      "O_Returned",
+      16
+    ],
+    [
+      "Offer returned by customer",
+      "Run validation rules logged",
+      16
+    ],
+    [
+      "Open offer form",
+      "Enter offer terms",
+      16
+    ],
+    [
+      "W_Call after offers",
+      "W_Complete application",
+      16
+    ],
+    [
+      "W_Shortened completion ",
+      "W_Call after offers",
+      16
+    ],
+    [
+      "W_Validate application",
+      "Verify loan application",
+      16
+    ],
+    [
+      "A_Complete",
+      "W_Shortened completion ",
+      15
+    ],
+    [
+      "A_Validating",
+      "Offer returned by customer",
+      15
+    ],
+    [
+      "O_Returned",
+      "Offer returned by customer",
+      15
+    ],
+    [
+      "O_Sent (online only)",
+      "W_Validate application",
+      15
+    ],
+    [
+      "Phone call for missing documents",
+      "W_Call incomplete files",
+      15
+    ],
+    [
+      "Verify loan application",
+      "Fraud risk assessment",
+      15
+    ],
+    [
+      "A_Complete",
+      "A_Denied",
+      14
+    ],
+    [
+      "A_Concept",
+      "W_Shortened completion ",
+      14
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Offer withdrawn",
+      14
+    ],
+    [
+      "A_Denied",
+      "W_Call after offers",
+      13
+    ],
+    [
+      "Offer withdrawn",
+      "Verify loan application",
+      13
+    ],
+    [
+      "W_Complete application",
+      "A_Create Application",
+      13
+    ],
+    [
+      "W_Validate application",
+      "A_Create Application",
+      13
+    ],
+    [
+      "W_Validate application",
+      "Review validation result",
+      13
+    ],
+    [
+      "W_Complete application",
+      "O_Sent (online only)",
+      12
+    ],
+    [
+      "A_Denied",
+      "W_Complete application",
+      11
+    ],
+    [
+      "A_Validating",
+      "A_Denied",
+      11
+    ],
+    [
+      "Call applicant",
+      "W_Call incomplete files",
+      11
+    ],
+    [
+      "Fraud risk assessment",
+      "Verify loan application",
+      11
+    ],
+    [
+      "Offer record created",
+      "Outbound follow-up call",
+      11
+    ],
+    [
+      "Open application dossier",
+      "Open application dossier",
+      11
+    ],
+    [
+      "Open lead record",
+      "W_Handle leads",
+      11
+    ],
+    [
+      "Verify loan application",
+      "Application cancelled",
+      11
+    ],
+    [
+      "W_Call incomplete files",
+      "Identify missing documents logged",
+      11
+    ],
+    [
+      "W_Call incomplete files",
+      "W_Assess potential fraud",
+      11
+    ],
+    [
+      "W_Complete application",
+      "Attach supporting documents",
+      11
+    ],
+    [
+      "W_Complete application",
+      "Open acceptance screen",
+      11
+    ],
+    [
+      "W_Complete application",
+      "W_Assess potential fraud",
+      11
+    ],
+    [
+      "W_Handle leads",
+      "Open lead record",
+      11
+    ],
+    [
+      "A_Denied",
+      "W_Validate application",
+      10
+    ],
+    [
+      "Dial customer number logged",
+      "Outbound follow-up call",
+      10
+    ],
+    [
+      "Identify missing documents logged",
+      "Identify missing documents",
+      10
+    ],
+    [
+      "O_Accepted",
+      "W_Call incomplete files",
+      10
+    ],
+    [
+      "O_Sent (online only)",
+      "A_Cancelled",
+      10
+    ],
+    [
+      "Offer withdrawn",
+      "Application cancelled",
+      10
+    ],
+    [
+      "Offer withdrawn",
+      "Finalize application file",
+      10
+    ],
+    [
+      "Open acceptance screen",
+      "A_Accepted",
+      10
+    ],
+    [
+      "Open offer form",
+      "Open offer form",
+      10
+    ],
+    [
+      "Review validation result",
+      "W_Validate application",
+      10
+    ],
+    [
+      "Verify loan application",
+      "W_Validate application",
+      10
+    ],
+    [
+      "W_Assess potential fraud",
+      "W_Call after offers",
+      10
+    ],
+    [
+      "W_Assess potential fraud",
+      "W_Complete application",
+      10
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Pending",
+      10
+    ],
+    [
+      "W_Complete application",
+      "O_Created",
+      10
+    ],
+    [
+      "W_Validate application",
+      "Load application record logged",
+      10
+    ],
+    [
+      "W_Validate application",
+      "W_Complete application",
+      10
+    ],
+    [
+      "A_Concept",
+      "Open application dossier",
+      9
+    ],
+    [
+      "A_Validating",
+      "Create loan offer",
+      9
+    ],
+    [
+      "Application cancelled",
+      "Outbound follow-up call",
+      9
+    ],
+    [
+      "Identify missing documents",
+      "Call applicant",
+      9
+    ],
+    [
+      "Identify missing documents",
+      "Identify missing documents logged",
+      9
+    ],
+    [
+      "O_Accepted",
+      "W_Validate application",
+      9
+    ],
+    [
+      "O_Sent (online only)",
+      "O_Sent (mail and online)",
+      9
+    ],
+    [
+      "Offer record created",
+      "Application cancelled",
+      9
+    ],
+    [
+      "Open application dossier",
+      "W_Complete application",
+      9
+    ],
+    [
+      "Open offer form",
+      "O_Create Offer",
+      9
+    ],
+    [
+      "Run validation rules logged",
+      "W_Validate application",
+      9
+    ],
+    [
+      "A_Accepted",
+      "W_Validate application",
+      8
+    ],
+    [
+      "A_Incomplete",
+      "O_Accepted",
+      8
+    ],
+    [
+      "Application accepted",
+      "Offer record created",
+      8
+    ],
+    [
+      "Confirm validation outcome",
+      "W_Validate application",
+      8
+    ],
+    [
+      "Discuss offer details",
+      "W_Call after offers",
+      8
+    ],
+    [
+      "O_Created",
+      "Calculate offer conditions",
+      8
+    ],
+    [
+      "O_Created",
+      "W_Validate application",
+      8
+    ],
+    [
+      "Open application dossier",
+      "Open application dossier logged",
+      8
+    ],
+    [
+      "Open application dossier logged",
+      "Open application dossier",
+      8
+    ],
+    [
+      "Outbound follow-up call",
+      "Discuss offer details",
+      8
+    ],
+    [
+      "Verify loan application",
+      "Create loan offer",
+      8
+    ],
+    [
+      "W_Call after offers",
+      "Dial customer number logged",
+      8
+    ],
+    [
+      "W_Complete application",
+      "A_Denied",
+      8
+    ],
+    [
+      "W_Shortened completion ",
+      "W_Complete application",
+      8
+    ],
+    [
+      "A_Incomplete",
+      "A_Accepted",
+      7
+    ],
+    [
+      "A_Incomplete",
+      "A_Denied",
+      7
+    ],
+    [
+      "Confirm validation outcome logged",
+      "W_Validate application",
+      7
+    ],
+    [
+      "O_Cancelled",
+      "O_Sent (online only)",
+      7
+    ],
+    [
+      "O_Sent (mail and online)",
+      "A_Denied",
+      7
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "W_Complete application",
+      7
+    ],
+    [
+      "Open offer form logged",
+      "Open offer form",
+      7
+    ],
+    [
+      "Outbound follow-up call",
+      "W_Call incomplete files",
+      7
+    ],
+    [
+      "W_Call after offers",
+      "A_Create Application",
+      7
+    ],
+    [
+      "W_Complete application",
+      "Outbound follow-up call",
+      7
+    ],
+    [
+      "W_Validate application",
+      "A_Incomplete",
+      7
+    ],
+    [
+      "W_Validate application",
+      "Confirm validation outcome",
+      7
+    ],
+    [
+      "W_Validate application",
+      "Confirm validation outcome logged",
+      7
+    ],
+    [
+      "A_Denied",
+      "W_Call incomplete files",
+      6
+    ],
+    [
+      "Application accepted",
+      "O_Create Offer",
+      6
+    ],
+    [
+      "Application finalized",
+      "W_Call after offers",
+      6
+    ],
+    [
+      "Application rejected",
+      "Offer declined",
+      6
+    ],
+    [
+      "Calculate offer conditions",
+      "O_Sent (mail and online)",
+      6
+    ],
+    [
+      "Check required fields logged",
+      "Check required fields",
+      6
+    ],
+    [
+      "Finalize application file",
+      "W_Complete application",
+      6
+    ],
+    [
+      "Load application record logged",
+      "W_Validate application",
+      6
+    ],
+    [
+      "Log call outcome",
+      "W_Call after offers",
+      6
+    ],
+    [
+      "Mark application complete logged",
+      "W_Complete application",
+      6
+    ],
+    [
+      "O_Create Offer",
+      "Offer record created",
+      6
+    ],
+    [
+      "O_Create Offer",
+      "W_Call after offers",
+      6
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Offer returned by customer",
+      6
+    ],
+    [
+      "Offer record created",
+      "Phone call for missing documents",
+      6
+    ],
+    [
+      "Outbound follow-up call",
+      "W_Validate application",
+      6
+    ],
+    [
+      "Record callback notes",
+      "W_Call incomplete files",
+      6
+    ],
+    [
+      "Review validation result",
+      "Confirm validation outcome",
+      6
+    ],
+    [
+      "Run validation rules logged",
+      "Offer returned by customer",
+      6
+    ],
+    [
+      "Start new application",
+      "A_Create Application",
+      6
+    ],
+    [
+      "W_Call after offers",
+      "O_Created",
+      6
+    ],
+    [
+      "W_Call incomplete files",
+      "A_Validating",
+      6
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Created",
+      6
+    ],
+    [
+      "W_Complete application",
+      "Finalize application file",
+      6
+    ],
+    [
+      "W_Complete application",
+      "Open application dossier logged",
+      6
+    ],
+    [
+      "W_Shortened completion ",
+      "O_Accepted",
+      6
+    ],
+    [
+      "A_Accepted",
+      "Create loan offer",
+      5
+    ],
+    [
+      "A_Accepted",
+      "Open offer form logged",
+      5
+    ],
+    [
+      "A_Accepted",
+      "W_Call after offers",
+      5
+    ],
+    [
+      "A_Complete",
+      "Mark application complete",
+      5
+    ],
+    [
+      "A_Concept",
+      "O_Create Offer",
+      5
+    ],
+    [
+      "A_Validating",
+      "Verify loan application",
+      5
+    ],
+    [
+      "Call applicant",
+      "W_Call after offers",
+      5
+    ],
+    [
+      "Enter applicant details",
+      "A_Create Application",
+      5
+    ],
+    [
+      "Enter offer terms logged",
+      "Enter offer terms",
+      5
+    ],
+    [
+      "Fraud risk assessment",
+      "Application rejected",
+      5
+    ],
+    [
+      "Identify missing documents logged",
+      "Call applicant",
+      5
+    ],
+    [
+      "Log call outcome logged",
+      "W_Call after offers",
+      5
+    ],
+    [
+      "O_Created",
+      "O_Created",
+      5
+    ],
+    [
+      "O_Sent (mail and online)",
+      "O_Sent (online only)",
+      5
+    ],
+    [
+      "Offer declined",
+      "Fraud risk assessment",
+      5
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "Verify loan application",
+      5
+    ],
+    [
+      "Open acceptance screen",
+      "Open acceptance screen",
+      5
+    ],
+    [
+      "Outbound follow-up call",
+      "Dial customer number logged",
+      5
+    ],
+    [
+      "Start new application",
+      "Start new application",
+      5
+    ],
+    [
+      "Verify loan application",
+      "A_Validating",
+      5
+    ],
+    [
+      "Verify loan application",
+      "W_Call incomplete files",
+      5
+    ],
+    [
+      "W_Call after offers",
+      "Identify missing documents",
+      5
+    ],
+    [
+      "W_Call after offers",
+      "W_Shortened completion ",
+      5
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Sent (online only)",
+      5
+    ],
+    [
+      "W_Call incomplete files",
+      "Record callback notes",
+      5
+    ],
+    [
+      "W_Call incomplete files",
+      "W_Complete application",
+      5
+    ],
+    [
+      "W_Complete application",
+      "Mark application complete",
+      5
+    ],
+    [
+      "A_Complete",
+      "Log call outcome logged",
+      4
+    ],
+    [
+      "A_Concept",
+      "Attach supporting documents",
+      4
+    ],
+    [
+      "A_Concept",
+      "Mark application complete logged",
+      4
+    ],
+    [
+      "A_Concept",
+      "Open acceptance screen",
+      4
+    ],
+    [
+      "A_Incomplete",
+      "Identify missing documents",
+      4
+    ],
+    [
+      "A_Validating",
+      "A_Cancelled",
+      4
+    ],
+    [
+      "A_Validating",
+      "Review validation result",
+      4
+    ],
+    [
+      "Application under validation",
+      "O_Returned",
+      4
+    ],
+    [
+      "Attach supporting documents",
+      "Mark application complete logged",
+      4
+    ],
+    [
+      "Confirm terms",
+      "A_Accepted",
+      4
+    ],
+    [
+      "Create loan offer",
+      "Offer dispatched (mail & web)",
+      4
+    ],
+    [
+      "Dial customer number logged",
+      "O_Sent (mail and online)",
+      4
+    ],
+    [
+      "Dial customer number logged",
+      "W_Call after offers",
+      4
+    ],
+    [
+      "Finalize application file",
+      "A_Accepted",
+      4
+    ],
+    [
+      "Identify missing documents",
+      "W_Call after offers",
+      4
+    ],
+    [
+      "Identify missing documents logged",
+      "W_Call incomplete files",
+      4
+    ],
+    [
+      "Incomplete application",
+      "Offer accepted by customer",
+      4
+    ],
+    [
+      "Incomplete application",
+      "W_Call incomplete files",
+      4
+    ],
+    [
+      "Mark application complete",
+      "W_Call after offers",
+      4
+    ],
+    [
+      "Mark application complete",
+      "W_Complete application",
+      4
+    ],
+    [
+      "O_Cancelled",
+      "A_Validating",
+      4
+    ],
+    [
+      "O_Create Offer",
+      "A_Complete",
+      4
+    ],
+    [
+      "O_Create Offer",
+      "O_Create Offer",
+      4
+    ],
+    [
+      "O_Created",
+      "Dial customer number logged",
+      4
+    ],
+    [
+      "O_Returned",
+      "O_Cancelled",
+      4
+    ],
+    [
+      "O_Returned",
+      "Verify loan application",
+      4
+    ],
+    [
+      "Offer record created",
+      "O_Sent (mail and online)",
+      4
+    ],
+    [
+      "Offer returned by customer",
+      "W_Call after offers",
+      4
+    ],
+    [
+      "Open acceptance screen",
+      "Confirm terms",
+      4
+    ],
+    [
+      "Open application dossier",
+      "Check required fields logged",
+      4
+    ],
+    [
+      "Open application dossier logged",
+      "Check required fields",
+      4
+    ],
+    [
+      "Open lead record",
+      "Open lead record",
+      4
+    ],
+    [
+      "Open offer form",
+      "Enter offer terms logged",
+      4
+    ],
+    [
+      "Open offer form",
+      "Open offer form logged",
+      4
+    ],
+    [
+      "Start new application",
+      "Enter applicant details",
+      4
+    ],
+    [
+      "Update lead information logged",
+      "W_Handle leads",
+      4
+    ],
+    [
+      "W_Call after offers",
+      "Load application record logged",
+      4
+    ],
+    [
+      "W_Call after offers",
+      "Log call outcome",
+      4
+    ],
+    [
+      "W_Call after offers",
+      "Verify loan application",
+      4
+    ],
+    [
+      "W_Call incomplete files",
+      "Offer returned by customer",
+      4
+    ],
+    [
+      "W_Handle leads",
+      "A_Accepted",
+      4
+    ],
+    [
+      "W_Handle leads",
+      "Update lead information logged",
+      4
+    ],
+    [
+      "W_Validate application",
+      "W_Handle leads",
+      4
+    ],
+    [
+      "A_Accepted",
+      "O_Sent (mail and online)",
+      3
+    ],
+    [
+      "A_Concept",
+      "A_Create Application",
+      3
+    ],
+    [
+      "A_Create Application",
+      "Application submitted",
+      3
+    ],
+    [
+      "A_Incomplete",
+      "A_Create Application",
+      3
+    ],
+    [
+      "A_Incomplete",
+      "O_Create Offer",
+      3
+    ],
+    [
+      "A_Incomplete",
+      "Phone call for missing documents",
+      3
+    ],
+    [
+      "A_Pending",
+      "O_Cancelled",
+      3
+    ],
+    [
+      "A_Submitted",
+      "W_Complete application",
+      3
+    ],
+    [
+      "A_Validating",
+      "A_Create Application",
+      3
+    ],
+    [
+      "A_Validating",
+      "W_Call incomplete files",
+      3
+    ],
+    [
+      "Application cancelled",
+      "Phone call for missing documents",
+      3
+    ],
+    [
+      "Application drafted",
+      "W_Complete application",
+      3
+    ],
+    [
+      "Application submitted",
+      "W_Handle leads",
+      3
+    ],
+    [
+      "Attach supporting documents",
+      "A_Accepted",
+      3
+    ],
+    [
+      "Attach supporting documents",
+      "W_Complete application",
+      3
+    ],
+    [
+      "Attach supporting documents logged",
+      "W_Complete application",
+      3
+    ],
+    [
+      "Confirm validation outcome",
+      "Confirm validation outcome logged",
+      3
+    ],
+    [
+      "Confirm validation outcome",
+      "W_Call incomplete files",
+      3
+    ],
+    [
+      "Finalize application file",
+      "Application cancelled",
+      3
+    ],
+    [
+      "Mark application complete",
+      "A_Accepted",
+      3
+    ],
+    [
+      "Mark application complete logged",
+      "A_Accepted",
+      3
+    ],
+    [
+      "O_Cancelled",
+      "A_Complete",
+      3
+    ],
+    [
+      "O_Cancelled",
+      "A_Pending",
+      3
+    ],
+    [
+      "O_Cancelled",
+      "A_Submitted",
+      3
+    ],
+    [
+      "O_Cancelled",
+      "O_Created",
+      3
+    ],
+    [
+      "O_Cancelled",
+      "W_Handle leads",
+      3
+    ],
+    [
+      "O_Create Offer",
+      "W_Complete application",
+      3
+    ],
+    [
+      "O_Returned",
+      "Load application record logged",
+      3
+    ],
+    [
+      "Offer returned by customer",
+      "W_Call incomplete files",
+      3
+    ],
+    [
+      "Outbound follow-up call",
+      "A_Complete",
+      3
+    ],
+    [
+      "Phone call for missing documents",
+      "A_Incomplete",
+      3
+    ],
+    [
+      "Review validation result",
+      "O_Returned",
+      3
+    ],
+    [
+      "Review validation result logged",
+      "Review validation result",
+      3
+    ],
+    [
+      "Run validation rules logged",
+      "Run validation rules logged",
+      3
+    ],
+    [
+      "Run validation rules logged",
+      "W_Call incomplete files",
+      3
+    ],
+    [
+      "Save offer",
+      "O_Sent (mail and online)",
+      3
+    ],
+    [
+      "Start new application",
+      "Start new application logged",
+      3
+    ],
+    [
+      "Start new application logged",
+      "A_Create Application",
+      3
+    ],
+    [
+      "W_Call after offers",
+      "A_Concept",
+      3
+    ],
+    [
+      "W_Call after offers",
+      "A_Submitted",
+      3
+    ],
+    [
+      "W_Call after offers",
+      "A_Validating",
+      3
+    ],
+    [
+      "W_Call after offers",
+      "Application finalized",
+      3
+    ],
+    [
+      "W_Call after offers",
+      "W_Handle leads",
+      3
+    ],
+    [
+      "W_Call incomplete files",
+      "Log call outcome",
+      3
+    ],
+    [
+      "W_Complete application",
+      "A_Complete",
+      3
+    ],
+    [
+      "W_Handle leads",
+      "Process incoming lead",
+      3
+    ],
+    [
+      "W_Shortened completion ",
+      "W_Call incomplete files",
+      3
+    ],
+    [
+      "W_Validate application",
+      "A_Submitted",
+      3
+    ],
+    [
+      "W_Validate application",
+      "O_Sent (mail and online)",
+      3
+    ],
+    [
+      "W_Validate application",
+      "Offer accepted by customer",
+      3
+    ],
+    [
+      "A_Accepted",
+      "W_Shortened completion ",
+      2
+    ],
+    [
+      "A_Complete",
+      "Dial customer number logged",
+      2
+    ],
+    [
+      "A_Complete",
+      "Log call outcome",
+      2
+    ],
+    [
+      "A_Complete",
+      "O_Sent (online only)",
+      2
+    ],
+    [
+      "A_Complete",
+      "W_Validate application",
+      2
+    ],
+    [
+      "A_Concept",
+      "Finalize application file",
+      2
+    ],
+    [
+      "A_Concept",
+      "Save application draft logged",
+      2
+    ],
+    [
+      "A_Incomplete",
+      "Confirm validation outcome",
+      2
+    ],
+    [
+      "A_Incomplete",
+      "Review validation result logged",
+      2
+    ],
+    [
+      "A_Incomplete",
+      "W_Validate application",
+      2
+    ],
+    [
+      "A_Submitted",
+      "Process incoming lead",
+      2
+    ],
+    [
+      "A_Submitted",
+      "W_Call after offers",
+      2
+    ],
+    [
+      "A_Validating",
+      "A_Validating",
+      2
+    ],
+    [
+      "A_Validating",
+      "Load application record logged",
+      2
+    ],
+    [
+      "A_Validating",
+      "Log call outcome logged",
+      2
+    ],
+    [
+      "A_Validating",
+      "O_Cancelled",
+      2
+    ],
+    [
+      "A_Validating",
+      "W_Call after offers",
+      2
+    ],
+    [
+      "Application finalized",
+      "Application cancelled",
+      2
+    ],
+    [
+      "Application under validation",
+      "W_Validate application",
+      2
+    ],
+    [
+      "Attach supporting documents",
+      "Attach supporting documents logged",
+      2
+    ],
+    [
+      "Attach supporting documents",
+      "Mark application complete",
+      2
+    ],
+    [
+      "Attach supporting documents",
+      "O_Accepted",
+      2
+    ],
+    [
+      "Check required fields",
+      "Attach supporting documents logged",
+      2
+    ],
+    [
+      "Check required fields logged",
+      "W_Complete application",
+      2
+    ],
+    [
+      "Confirm validation outcome",
+      "Confirm validation outcome",
+      2
+    ],
+    [
+      "Confirm validation outcome",
+      "O_Accepted",
+      2
+    ],
+    [
+      "Create loan offer",
+      "O_Created",
+      2
+    ],
+    [
+      "Discuss offer details",
+      "W_Call incomplete files",
+      2
+    ],
+    [
+      "Enter offer terms",
+      "Enter offer terms",
+      2
+    ],
+    [
+      "Enter offer terms",
+      "Enter offer terms logged",
+      2
+    ],
+    [
+      "Enter offer terms logged",
+      "Enter offer terms logged",
+      2
+    ],
+    [
+      "Finalize application file",
+      "A_Concept",
+      2
+    ],
+    [
+      "Finalize application file",
+      "Fraud risk assessment",
+      2
+    ],
+    [
+      "Finalize application file",
+      "Offer withdrawn",
+      2
+    ],
+    [
+      "Finalize application file",
+      "W_Call after offers",
+      2
+    ],
+    [
+      "Fraud risk assessment",
+      "Finalize application file",
+      2
+    ],
+    [
+      "Load application record logged",
+      "A_Accepted",
+      2
+    ],
+    [
+      "Load application record logged",
+      "W_Call after offers",
+      2
+    ],
+    [
+      "Load application record logged",
+      "W_Call incomplete files",
+      2
+    ],
+    [
+      "Log call outcome",
+      "W_Call incomplete files",
+      2
+    ],
+    [
+      "Log call outcome logged",
+      "O_Returned",
+      2
+    ],
+    [
+      "Log call outcome logged",
+      "W_Call incomplete files",
+      2
+    ],
+    [
+      "Mark application complete logged",
+      "Mark application complete logged",
+      2
+    ],
+    [
+      "Mark application complete logged",
+      "W_Call after offers",
+      2
+    ],
+    [
+      "O_Accepted",
+      "Application pending review",
+      2
+    ],
+    [
+      "O_Accepted",
+      "O_Created",
+      2
+    ],
+    [
+      "O_Accepted",
+      "Open offer form",
+      2
+    ],
+    [
+      "O_Accepted",
+      "Open offer form logged",
+      2
+    ],
+    [
+      "O_Cancelled",
+      "A_Accepted",
+      2
+    ],
+    [
+      "O_Cancelled",
+      "A_Concept",
+      2
+    ],
+    [
+      "O_Cancelled",
+      "Confirm validation outcome logged",
+      2
+    ],
+    [
+      "O_Cancelled",
+      "O_Returned",
+      2
+    ],
+    [
+      "O_Create Offer",
+      "A_Create Application",
+      2
+    ],
+    [
+      "O_Create Offer",
+      "O_Sent (online only)",
+      2
+    ],
+    [
+      "O_Created",
+      "A_Create Application",
+      2
+    ],
+    [
+      "O_Created",
+      "Offer dispatched (mail & web)",
+      2
+    ],
+    [
+      "O_Created",
+      "Open application dossier",
+      2
+    ],
+    [
+      "O_Created",
+      "Outbound follow-up call",
+      2
+    ],
+    [
+      "O_Created",
+      "Save offer",
+      2
+    ],
+    [
+      "O_Created",
+      "W_Shortened completion ",
+      2
+    ],
+    [
+      "O_Returned",
+      "Identify missing documents",
+      2
+    ],
+    [
+      "O_Sent (mail and online)",
+      "Finalize application file",
+      2
+    ],
+    [
+      "O_Sent (mail and online)",
+      "O_Accepted",
+      2
+    ],
+    [
+      "O_Sent (mail and online)",
+      "Outbound follow-up call",
+      2
+    ],
+    [
+      "O_Sent (online only)",
+      "O_Accepted",
+      2
+    ],
+    [
+      "Offer returned by customer",
+      "Create loan offer",
+      2
+    ],
+    [
+      "Open acceptance screen",
+      "Open acceptance screen logged",
+      2
+    ],
+    [
+      "Open acceptance screen logged",
+      "Open acceptance screen",
+      2
+    ],
+    [
+      "Open application dossier logged",
+      "Check required fields logged",
+      2
+    ],
+    [
+      "Open new application",
+      "A_Submitted",
+      2
+    ],
+    [
+      "Open new application",
+      "Process incoming lead",
+      2
+    ],
+    [
+      "Open offer form logged",
+      "Enter offer terms",
+      2
+    ],
+    [
+      "Open offer form logged",
+      "O_Create Offer",
+      2
+    ],
+    [
+      "Outbound follow-up call",
+      "O_Sent (mail and online)",
+      2
+    ],
+    [
+      "Outbound follow-up call",
+      "Open new application",
+      2
+    ],
+    [
+      "Process incoming lead",
+      "Application drafted",
+      2
+    ],
+    [
+      "Process incoming lead",
+      "W_Handle leads",
+      2
+    ],
+    [
+      "Record callback notes logged",
+      "A_Accepted",
+      2
+    ],
+    [
+      "Record callback notes logged",
+      "W_Call after offers",
+      2
+    ],
+    [
+      "Record callback notes logged",
+      "W_Call incomplete files",
+      2
+    ],
+    [
+      "Review submission checklist",
+      "A_Create Application",
+      2
+    ],
+    [
+      "Review validation result",
+      "Review validation result",
+      2
+    ],
+    [
+      "Verify loan application",
+      "Application rejected",
+      2
+    ],
+    [
+      "Verify loan application",
+      "Open new application",
+      2
+    ],
+    [
+      "W_Assess potential fraud",
+      "W_Call incomplete files",
+      2
+    ],
+    [
+      "W_Call after offers",
+      "Log call outcome logged",
+      2
+    ],
+    [
+      "W_Call after offers",
+      "Offer returned by customer",
+      2
+    ],
+    [
+      "W_Call after offers",
+      "Record callback notes logged",
+      2
+    ],
+    [
+      "W_Call incomplete files",
+      "Incomplete application",
+      2
+    ],
+    [
+      "W_Call incomplete files",
+      "Offer accepted by customer",
+      2
+    ],
+    [
+      "W_Call incomplete files",
+      "Outbound follow-up call",
+      2
+    ],
+    [
+      "W_Call incomplete files",
+      "Record callback notes logged",
+      2
+    ],
+    [
+      "W_Complete application",
+      "Application drafted",
+      2
+    ],
+    [
+      "W_Complete application",
+      "Check required fields",
+      2
+    ],
+    [
+      "W_Complete application",
+      "Mark application complete logged",
+      2
+    ],
+    [
+      "W_Handle leads",
+      "Finalize application file",
+      2
+    ],
+    [
+      "W_Handle leads",
+      "Open application dossier",
+      2
+    ],
+    [
+      "W_Shortened completion ",
+      "O_Sent (mail and online)",
+      2
+    ],
+    [
+      "W_Shortened completion ",
+      "W_Validate application",
+      2
+    ],
+    [
+      "W_Validate application",
+      "A_Complete",
+      2
+    ],
+    [
+      "W_Validate application",
+      "A_Concept",
+      2
+    ],
+    [
+      "W_Validate application",
+      "O_Created",
+      2
+    ],
+    [
+      "W_Validate application",
+      "O_Refused",
+      2
+    ],
+    [
+      "W_Validate application",
+      "Phone call for missing documents",
+      2
+    ],
+    [
+      "W_Validate application",
+      "W_Personal Loan collection",
+      2
+    ],
+    [
+      "W_Validate application",
+      "W_Shortened completion ",
+      2
+    ],
+    [
+      "A_Accepted",
+      "Confirm terms",
+      1
+    ],
+    [
+      "A_Accepted",
+      "O_Cancelled",
+      1
+    ],
+    [
+      "A_Accepted",
+      "Submit acceptance",
+      1
+    ],
+    [
+      "A_Accepted",
+      "W_Call incomplete files",
+      1
+    ],
+    [
+      "A_Cancelled",
+      "Log call outcome logged",
+      1
+    ],
+    [
+      "A_Cancelled",
+      "O_Returned",
+      1
+    ],
+    [
+      "A_Cancelled",
+      "Offer withdrawn",
+      1
+    ],
+    [
+      "A_Complete",
+      "A_Pending",
+      1
+    ],
+    [
+      "A_Complete",
+      "Attach supporting documents",
+      1
+    ],
+    [
+      "A_Complete",
+      "Mark application complete logged",
+      1
+    ],
+    [
+      "A_Concept",
+      "Application accepted",
+      1
+    ],
+    [
+      "A_Concept",
+      "Enter applicant details",
+      1
+    ],
+    [
+      "A_Concept",
+      "O_Created",
+      1
+    ],
+    [
+      "A_Concept",
+      "O_Sent (mail and online)",
+      1
+    ],
+    [
+      "A_Concept",
+      "Open application dossier logged",
+      1
+    ],
+    [
+      "A_Concept",
+      "Save application draft",
+      1
+    ],
+    [
+      "A_Create Application",
+      "A_Accepted",
+      1
+    ],
+    [
+      "A_Create Application",
+      "O_Created",
+      1
+    ],
+    [
+      "A_Create Application",
+      "Open application dossier",
+      1
+    ],
+    [
+      "A_Create Application",
+      "Review submission checklist",
+      1
+    ],
+    [
+      "A_Denied",
+      "Verify loan application",
+      1
+    ],
+    [
+      "A_Incomplete",
+      "Call applicant",
+      1
+    ],
+    [
+      "A_Incomplete",
+      "O_Cancelled",
+      1
+    ],
+    [
+      "A_Incomplete",
+      "Record callback notes",
+      1
+    ],
+    [
+      "A_Incomplete",
+      "Record callback notes logged",
+      1
+    ],
+    [
+      "A_Pending",
+      "Phone call for missing documents",
+      1
+    ],
+    [
+      "A_Submitted",
+      "A_Accepted",
+      1
+    ],
+    [
+      "A_Validating",
+      "A_Incomplete",
+      1
+    ],
+    [
+      "A_Validating",
+      "A_Pending",
+      1
+    ],
+    [
+      "A_Validating",
+      "Application cancelled",
+      1
+    ],
+    [
+      "A_Validating",
+      "Confirm validation outcome logged",
+      1
+    ],
+    [
+      "A_Validating",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "A_Validating",
+      "Record callback notes logged",
+      1
+    ],
+    [
+      "Application accepted",
+      "W_Shortened completion ",
+      1
+    ],
+    [
+      "Application cancelled",
+      "Open new application",
+      1
+    ],
+    [
+      "Application drafted",
+      "A_Accepted",
+      1
+    ],
+    [
+      "Application finalized",
+      "Offer dispatched (mail & web)",
+      1
+    ],
+    [
+      "Application pending review",
+      "Offer withdrawn",
+      1
+    ],
+    [
+      "Application pending review",
+      "W_Validate application",
+      1
+    ],
+    [
+      "Application rejected",
+      "Verify loan application",
+      1
+    ],
+    [
+      "Application under validation",
+      "Create loan offer",
+      1
+    ],
+    [
+      "Attach supporting documents logged",
+      "Mark application complete logged",
+      1
+    ],
+    [
+      "Calculate offer conditions",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "Calculate offer conditions",
+      "Save offer",
+      1
+    ],
+    [
+      "Call applicant",
+      "Call applicant",
+      1
+    ],
+    [
+      "Call applicant",
+      "Record callback notes",
+      1
+    ],
+    [
+      "Check required fields",
+      "A_Create Application",
+      1
+    ],
+    [
+      "Check required fields",
+      "Check required fields logged",
+      1
+    ],
+    [
+      "Check required fields",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "Check required fields logged",
+      "Check required fields logged",
+      1
+    ],
+    [
+      "Check required fields logged",
+      "O_Sent (mail and online)",
+      1
+    ],
+    [
+      "Confirm submission received logged",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "Confirm terms",
+      "O_Accepted",
+      1
+    ],
+    [
+      "Confirm terms",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "Confirm terms logged",
+      "Confirm terms",
+      1
+    ],
+    [
+      "Confirm validation outcome logged",
+      "Confirm validation outcome logged",
+      1
+    ],
+    [
+      "Confirm validation outcome logged",
+      "W_Call after offers",
+      1
+    ],
+    [
+      "Confirm validation outcome logged",
+      "W_Call incomplete files",
+      1
+    ],
+    [
+      "Dial customer number logged",
+      "Discuss offer details",
+      1
+    ],
+    [
+      "Discuss offer details",
+      "Discuss offer details",
+      1
+    ],
+    [
+      "Discuss offer details",
+      "Log call outcome logged",
+      1
+    ],
+    [
+      "Discuss offer details logged",
+      "Discuss offer details",
+      1
+    ],
+    [
+      "Document fraud assessment logged",
+      "W_Assess potential fraud",
+      1
+    ],
+    [
+      "Enter applicant details",
+      "O_Accepted",
+      1
+    ],
+    [
+      "Enter applicant details",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "Enter offer terms logged",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "Finalize application file",
+      "Application finalized",
+      1
+    ],
+    [
+      "Finalize application file",
+      "W_Shortened completion ",
+      1
+    ],
+    [
+      "Fraud risk assessment",
+      "Process incoming lead",
+      1
+    ],
+    [
+      "Identify missing documents",
+      "A_Cancelled",
+      1
+    ],
+    [
+      "Identify missing documents logged",
+      "A_Accepted",
+      1
+    ],
+    [
+      "Identify missing documents logged",
+      "Identify missing documents logged",
+      1
+    ],
+    [
+      "Identify missing documents logged",
+      "W_Validate application",
+      1
+    ],
+    [
+      "Incomplete application",
+      "O_Returned",
+      1
+    ],
+    [
+      "Load application record logged",
+      "Load application record logged",
+      1
+    ],
+    [
+      "Load application record logged",
+      "Run validation rules logged",
+      1
+    ],
+    [
+      "Load fraud indicators",
+      "W_Assess potential fraud",
+      1
+    ],
+    [
+      "Load fraud indicators logged",
+      "W_Validate application",
+      1
+    ],
+    [
+      "Log call outcome logged",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "Mark application complete",
+      "Mark application complete",
+      1
+    ],
+    [
+      "Mark application complete",
+      "O_Accepted",
+      1
+    ],
+    [
+      "Mark application complete",
+      "W_Call incomplete files",
+      1
+    ],
+    [
+      "Mark application complete logged",
+      "Mark application complete",
+      1
+    ],
+    [
+      "Mark application complete logged",
+      "W_Call incomplete files",
+      1
+    ],
+    [
+      "O_Accepted",
+      "Submit acceptance logged",
+      1
+    ],
+    [
+      "O_Accepted",
+      "W_Call after offers",
+      1
+    ],
+    [
+      "O_Cancelled",
+      "A_Incomplete",
+      1
+    ],
+    [
+      "O_Cancelled",
+      "Offer returned by customer",
+      1
+    ],
+    [
+      "O_Cancelled",
+      "Outbound follow-up call",
+      1
+    ],
+    [
+      "O_Cancelled",
+      "W_Shortened completion ",
+      1
+    ],
+    [
+      "O_Create Offer",
+      "A_Validating",
+      1
+    ],
+    [
+      "O_Create Offer",
+      "O_Cancelled",
+      1
+    ],
+    [
+      "O_Created",
+      "A_Complete",
+      1
+    ],
+    [
+      "O_Created",
+      "Check required fields logged",
+      1
+    ],
+    [
+      "O_Created",
+      "Open offer form",
+      1
+    ],
+    [
+      "O_Refused",
+      "Review validation result",
+      1
+    ],
+    [
+      "O_Returned",
+      "A_Cancelled",
+      1
+    ],
+    [
+      "O_Returned",
+      "Offer accepted by customer",
+      1
+    ],
+    [
+      "O_Returned",
+      "Phone call for missing documents",
+      1
+    ],
+    [
+      "O_Sent (mail and online)",
+      "A_Complete",
+      1
+    ],
+    [
+      "O_Sent (mail and online)",
+      "A_Create Application",
+      1
+    ],
+    [
+      "O_Sent (mail and online)",
+      "A_Validating",
+      1
+    ],
+    [
+      "O_Sent (mail and online)",
+      "Check required fields",
+      1
+    ],
+    [
+      "O_Sent (mail and online)",
+      "Create loan offer",
+      1
+    ],
+    [
+      "O_Sent (mail and online)",
+      "Load application record logged",
+      1
+    ],
+    [
+      "Offer accepted by customer",
+      "A_Pending",
+      1
+    ],
+    [
+      "Offer declined",
+      "Offer declined",
+      1
+    ],
+    [
+      "Offer declined",
+      "Verify loan application",
+      1
+    ],
+    [
+      "Offer dispatched (mail & web)",
+      "A_Validating",
+      1
+    ],
+    [
+      "Offer record created",
+      "Verify loan application",
+      1
+    ],
+    [
+      "Offer returned by customer",
+      "A_Denied",
+      1
+    ],
+    [
+      "Offer returned by customer",
+      "O_Accepted",
+      1
+    ],
+    [
+      "Offer returned by customer",
+      "Offer withdrawn",
+      1
+    ],
+    [
+      "Offer returned by customer",
+      "W_Assess potential fraud",
+      1
+    ],
+    [
+      "Offer withdrawn",
+      "Application finalized",
+      1
+    ],
+    [
+      "Offer withdrawn",
+      "W_Call after offers",
+      1
+    ],
+    [
+      "Open acceptance screen",
+      "Confirm terms logged",
+      1
+    ],
+    [
+      "Open acceptance screen logged",
+      "A_Accepted",
+      1
+    ],
+    [
+      "Open application dossier",
+      "A_Create Application",
+      1
+    ],
+    [
+      "Open application dossier",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "Open application dossier logged",
+      "A_Create Application",
+      1
+    ],
+    [
+      "Open application dossier logged",
+      "O_Sent (mail and online)",
+      1
+    ],
+    [
+      "Open application dossier logged",
+      "W_Complete application",
+      1
+    ],
+    [
+      "Open application dossier logged",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "Open lead record",
+      "Qualify lead status",
+      1
+    ],
+    [
+      "Open lead record logged",
+      "Open lead record",
+      1
+    ],
+    [
+      "Open new application",
+      "A_Concept",
+      1
+    ],
+    [
+      "Outbound follow-up call",
+      "A_Denied",
+      1
+    ],
+    [
+      "Outbound follow-up call",
+      "Discuss offer details logged",
+      1
+    ],
+    [
+      "Outbound follow-up call",
+      "Finalize application file",
+      1
+    ],
+    [
+      "Outbound follow-up call",
+      "Fraud risk assessment",
+      1
+    ],
+    [
+      "Outbound follow-up call",
+      "O_Cancelled",
+      1
+    ],
+    [
+      "Outbound follow-up call",
+      "Offer dispatched (mail & web)",
+      1
+    ],
+    [
+      "Outbound follow-up call",
+      "Offer record created",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "A_Cancelled",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "A_Validating",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "Application finalized",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "Application pending review",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "Finalize application file",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "O_Accepted",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "Offer dispatched (mail & web)",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "Offer record created",
+      1
+    ],
+    [
+      "Phone call for missing documents",
+      "Process incoming lead",
+      1
+    ],
+    [
+      "Process incoming lead",
+      "Application accepted",
+      1
+    ],
+    [
+      "Process incoming lead",
+      "Fraud risk assessment",
+      1
+    ],
+    [
+      "Process incoming lead",
+      "Phone call for missing documents",
+      1
+    ],
+    [
+      "Qualify lead status",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "Record callback notes",
+      "A_Accepted",
+      1
+    ],
+    [
+      "Record callback notes logged",
+      "W_Validate application",
+      1
+    ],
+    [
+      "Review submission checklist",
+      "A_Submitted",
+      1
+    ],
+    [
+      "Review validation result",
+      "Confirm validation outcome logged",
+      1
+    ],
+    [
+      "Review validation result",
+      "W_Call incomplete files",
+      1
+    ],
+    [
+      "Review validation result logged",
+      "W_Validate application",
+      1
+    ],
+    [
+      "Run validation rules logged",
+      "Review validation result logged",
+      1
+    ],
+    [
+      "Save application draft",
+      "W_Complete application",
+      1
+    ],
+    [
+      "Save application draft logged",
+      "A_Accepted",
+      1
+    ],
+    [
+      "Save application draft logged",
+      "O_Accepted",
+      1
+    ],
+    [
+      "Start new application logged",
+      "Enter applicant details",
+      1
+    ],
+    [
+      "Start new application logged",
+      "Start new application",
+      1
+    ],
+    [
+      "Submit acceptance",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "Submit acceptance logged",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "Submit acceptance logged",
+      "Submit acceptance logged",
+      1
+    ],
+    [
+      "Update lead information",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "Verify loan application",
+      "A_Denied",
+      1
+    ],
+    [
+      "Verify loan application",
+      "Finalize application file",
+      1
+    ],
+    [
+      "Verify loan application",
+      "O_Returned",
+      1
+    ],
+    [
+      "Verify loan application",
+      "Offer dispatched (mail & web)",
+      1
+    ],
+    [
+      "Verify loan application",
+      "Outbound follow-up call",
+      1
+    ],
+    [
+      "W_Assess potential fraud",
+      "Document fraud assessment logged",
+      1
+    ],
+    [
+      "W_Assess potential fraud",
+      "Load fraud indicators",
+      1
+    ],
+    [
+      "W_Assess potential fraud",
+      "Offer returned by customer",
+      1
+    ],
+    [
+      "W_Call after offers",
+      "Application cancelled",
+      1
+    ],
+    [
+      "W_Call after offers",
+      "Call applicant",
+      1
+    ],
+    [
+      "W_Call after offers",
+      "Mark application complete logged",
+      1
+    ],
+    [
+      "W_Call after offers",
+      "Open offer form",
+      1
+    ],
+    [
+      "W_Call after offers",
+      "Run validation rules logged",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "Call applicant",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "Confirm validation outcome",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "Confirm validation outcome logged",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "Discuss offer details",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "O_Refused",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "Open offer form",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "Run validation rules logged",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "Verify loan application",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "W_Personal Loan collection",
+      1
+    ],
+    [
+      "W_Call incomplete files",
+      "W_Shortened completion ",
+      1
+    ],
+    [
+      "W_Complete application",
+      "Application accepted",
+      1
+    ],
+    [
+      "W_Complete application",
+      "Check required fields logged",
+      1
+    ],
+    [
+      "W_Complete application",
+      "Open acceptance screen logged",
+      1
+    ],
+    [
+      "W_Complete application",
+      "Open offer form",
+      1
+    ],
+    [
+      "W_Complete application",
+      "W_Handle leads",
+      1
+    ],
+    [
+      "W_Handle leads",
+      "Confirm submission received logged",
+      1
+    ],
+    [
+      "W_Handle leads",
+      "Enter applicant details",
+      1
+    ],
+    [
+      "W_Handle leads",
+      "Open application dossier logged",
+      1
+    ],
+    [
+      "W_Handle leads",
+      "Open lead record logged",
+      1
+    ],
+    [
+      "W_Handle leads",
+      "Update lead information",
+      1
+    ],
+    [
+      "W_Personal Loan collection",
+      "W_Validate application",
+      1
+    ],
+    [
+      "W_Shortened completion ",
+      "Application accepted",
+      1
+    ],
+    [
+      "W_Shortened completion ",
+      "Create loan offer",
+      1
+    ],
+    [
+      "W_Shortened completion ",
+      "O_Create Offer",
+      1
+    ],
+    [
+      "W_Validate application",
+      "Application under validation",
+      1
+    ],
+    [
+      "W_Validate application",
+      "Identify missing documents logged",
+      1
+    ],
+    [
+      "W_Validate application",
+      "Load fraud indicators logged",
+      1
+    ],
+    [
+      "W_Validate application",
+      "Offer withdrawn",
+      1
+    ],
+    [
+      "W_Validate application",
+      "Record callback notes logged",
+      1
+    ],
+    [
+      "W_Validate application",
+      "Review validation result logged",
+      1
+    ]
+  ]
+}
