@@ -1,0 +1,79 @@
+from,to,"freq(a,b)","freq(b,a)",dep_tool,dep_manual,survives
+A_Accepted,O_Create Offer,29966,0,1.0,1.0,True
+A_Submitted,W_Handle leads,20423,0,1.0,1.0,True
+W_Handle leads,W_Handle leads,26819,26819,1.0,0.0,True
+W_Handle leads,W_Complete application,20423,0,1.0,1.0,True
+W_Complete application,W_Complete application,64695,64695,1.0,0.0,True
+W_Complete application,W_Call after offers,31362,0,1.0,1.0,True
+W_Call incomplete files,W_Call incomplete files,113918,113918,1.0,0.0,True
+W_Call after offers,W_Validate application,21880,0,1.0,1.0,True
+W_Call after offers,W_Call after offers,115569,115569,1.0,0.0,True
+O_Sent (mail and online),W_Complete application,30912,0,1.0,1.0,True
+O_Returned,W_Validate application,21235,0,1.0,1.0,True
+O_Created,O_Sent (mail and online),35604,0,1.0,1.0,True
+A_Validating,O_Returned,20673,0,1.0,1.0,True
+W_Validate application,W_Validate application,115590,115590,1.0,0.0,True
+A_Create Application,A_Submitted,20423,0,1.0,1.0,True
+A_Pending,W_Validate application,12291,0,0.9999,0.9999,True
+O_Cancelled,W_Call after offers,9659,0,0.9999,0.9999,True
+W_Call after offers,A_Cancelled,8539,0,0.9999,0.9999,True
+A_Create Application,W_Complete application,7697,0,0.9999,0.9999,True
+A_Cancelled,O_Cancelled,10270,0,0.9999,0.9999,True
+A_Concept,A_Accepted,9231,0,0.9999,0.9999,True
+O_Accepted,A_Pending,17228,0,0.9999,0.9999,True
+W_Validate application,O_Accepted,11738,0,0.9999,0.9999,True
+O_Cancelled,O_Cancelled,4426,4426,0.9998,0.0,True
+W_Call incomplete files,O_Accepted,4783,0,0.9998,0.9998,True
+A_Pending,W_Call incomplete files,4935,0,0.9998,0.9998,True
+W_Validate application,A_Denied,3254,0,0.9997,0.9997,True
+W_Call after offers,O_Create Offer,3931,0,0.9997,0.9997,True
+W_Assess potential fraud,W_Assess potential fraud,2866,2866,0.9997,0.0,True
+W_Validate application,O_Cancelled,3026,0,0.9997,0.9997,True
+O_Sent (mail and online),W_Call after offers,3451,0,0.9997,0.9997,True
+O_Sent (mail and online),O_Sent (mail and online),3111,3111,0.9997,0.0,True
+A_Create Application,A_Concept,3389,0,0.9997,0.9997,True
+O_Refused,W_Validate application,3289,0,0.9997,0.9997,True
+A_Denied,O_Refused,3720,0,0.9997,0.9997,True
+O_Created,O_Sent (online only),1895,0,0.9995,0.9995,True
+O_Returned,W_Call incomplete files,1536,0,0.9993,0.9993,True
+O_Refused,O_Refused,975,975,0.999,0.0,True
+W_Call incomplete files,A_Cancelled,871,0,0.9989,0.9989,True
+O_Sent (online only),W_Call incomplete files,868,0,0.9988,0.9988,True
+O_Created,O_Cancelled,704,0,0.9986,0.9986,True
+O_Cancelled,O_Create Offer,688,0,0.9985,0.9985,True
+O_Sent (mail and online),A_Cancelled,546,0,0.9982,0.9982,True
+O_Sent (online only),W_Complete application,450,0,0.9978,0.9978,True
+O_Sent (online only),W_Call after offers,300,0,0.9967,0.9967,True
+O_Refused,W_Call incomplete files,195,0,0.9949,0.9949,True
+W_Call incomplete files,A_Denied,186,0,0.9947,0.9947,True
+O_Sent (online only),O_Returned,122,0,0.9919,0.9919,True
+W_Shortened completion ,W_Shortened completion ,116,116,0.9915,0.0,True
+A_Complete,W_Shortened completion ,45,0,0.9783,0.9783,True
+W_Shortened completion ,A_Accepted,29,0,0.9667,0.9667,True
+W_Personal Loan collection,W_Personal Loan collection,19,19,0.95,0.0,True
+A_Concept,W_Shortened completion ,14,0,0.9333,0.9333,True
+W_Complete application,A_Accepted,22249,1538,0.8706,0.8706,True
+O_Create Offer,O_Created,42995,3887,0.8342,0.8342,True
+W_Call incomplete files,W_Personal Loan collection,1,0,0.5,0.5,False
+W_Shortened completion ,W_Call after offers,68,26,0.4421,0.4421,False
+W_Validate application,A_Validating,38816,17925,0.3682,0.3682,False
+W_Complete application,W_Shortened completion ,25,12,0.3421,0.3421,False
+W_Validate application,W_Personal Loan collection,2,1,0.25,0.25,False
+W_Call incomplete files,O_Cancelled,1529,920,0.2486,0.2486,False
+W_Validate application,W_Assess potential fraud,248,166,0.1976,0.1976,False
+W_Validate application,W_Call incomplete files,23052,16929,0.1531,0.1531,False
+W_Complete application,A_Concept,28120,22264,0.1162,0.1162,False
+W_Call incomplete files,A_Incomplete,23055,22277,0.0172,0.0172,False
+W_Call after offers,A_Complete,31362,30396,0.0156,0.0156,False
+A_Complete,W_Call after offers,30396,31362,-0.0156,-0.0156,False
+A_Incomplete,W_Call incomplete files,22277,23055,-0.0172,-0.0172,False
+A_Concept,W_Complete application,22264,28120,-0.1162,-0.1162,False
+W_Call incomplete files,W_Validate application,16929,23052,-0.1531,-0.1531,False
+W_Assess potential fraud,W_Validate application,166,248,-0.1976,-0.1976,False
+O_Cancelled,W_Call incomplete files,920,1529,-0.2486,-0.2486,False
+W_Personal Loan collection,W_Validate application,1,2,-0.25,-0.25,False
+W_Shortened completion ,W_Complete application,12,25,-0.3421,-0.3421,False
+A_Validating,W_Validate application,17925,38816,-0.3682,-0.3682,False
+W_Call after offers,W_Shortened completion ,26,68,-0.4421,-0.4421,False
+O_Created,O_Create Offer,3887,42995,-0.8342,-0.8342,False
+A_Accepted,W_Complete application,1538,22249,-0.8706,-0.8706,False

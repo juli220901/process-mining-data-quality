@@ -1,0 +1,11 @@
+{
+  "arc": [
+    "A_Accepted",
+    "O_Create Offer"
+  ],
+  "freq_ab": 29966,
+  "freq_ba": 0,
+  "dep_manual": 0.9999666299596223,
+  "dep_tool": 1.0,
+  "formula": "(29966-0)/(29966+0+1) = 0.999967"
+}

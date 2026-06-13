@@ -1,0 +1,421 @@
+from,to,"freq(a,b)","freq(b,a)",dep_tool,dep_manual,survives
+W_Validate application,W_Validate application,107379,107379,1.0,0.0,True
+A_Accepted,O_Create Offer,23979,0,1.0,1.0,True
+W_Handle leads,W_Handle leads,24871,24871,1.0,0.0,True
+W_Complete application,W_Complete application,59976,59976,1.0,0.0,True
+W_Complete application,W_Call after offers,24014,0,1.0,1.0,True
+W_Call incomplete files,W_Call incomplete files,99301,99301,1.0,0.0,True
+W_Call after offers,W_Call after offers,86878,86878,1.0,0.0,True
+O_Created,O_Sent (mail and online),33460,0,1.0,1.0,True
+O_Sent (mail and online),W_Complete application,28568,0,1.0,1.0,True
+O_Returned,W_Validate application,19690,0,0.9999,0.9999,True
+A_Pending,W_Validate application,11400,0,0.9999,0.9999,True
+A_Submitted,W_Handle leads,18944,0,0.9999,0.9999,True
+A_Validating,O_Returned,19169,0,0.9999,0.9999,True
+O_Accepted,A_Pending,7973,0,0.9999,0.9999,True
+O_Cancelled,O_Cancelled,8228,8228,0.9999,0.0,True
+Verify loan application,Verify loan application,8089,8089,0.9999,0.0,True
+Outbound follow-up call,Outbound follow-up call,8088,8088,0.9999,0.0,True
+Phone call for missing documents,Phone call for missing documents,7933,7933,0.9999,0.0,True
+A_Create Application,A_Submitted,18928,0,0.9999,0.9999,True
+W_Call after offers,W_Validate application,17309,0,0.9999,0.9999,True
+W_Complete application,A_Accepted,17902,0,0.9999,0.9999,True
+W_Handle leads,W_Complete application,18954,0,0.9999,0.9999,True
+A_Create Application,W_Complete application,7153,0,0.9999,0.9999,True
+A_Accepted,A_Pending,7977,0,0.9999,0.9999,True
+A_Concept,A_Accepted,7281,0,0.9999,0.9999,True
+W_Complete application,W_Call incomplete files,5083,0,0.9998,0.9998,True
+W_Validate application,O_Accepted,5416,0,0.9998,0.9998,True
+Finalize application file,Finalize application file,4559,4559,0.9998,0.0,True
+W_Validate application,A_Accepted,5480,0,0.9998,0.9998,True
+O_Sent (mail and online),O_Sent (mail and online),2920,2920,0.9997,0.0,True
+O_Refused,W_Validate application,3059,0,0.9997,0.9997,True
+W_Call after offers,O_Create Offer,3094,0,0.9997,0.9997,True
+A_Denied,O_Refused,3460,0,0.9997,0.9997,True
+A_Pending,W_Call incomplete files,3669,0,0.9997,0.9997,True
+A_Create Application,A_Concept,3147,0,0.9997,0.9997,True
+W_Validate application,A_Denied,3038,0,0.9997,0.9997,True
+O_Accepted,O_Create Offer,3788,0,0.9997,0.9997,True
+O_Sent (mail and online),W_Call after offers,2649,0,0.9996,0.9996,True
+W_Assess potential fraud,W_Assess potential fraud,2729,2729,0.9996,0.0,True
+W_Validate application,O_Cancelled,2855,0,0.9996,0.9996,True
+A_Cancelled,A_Cancelled,2656,2656,0.9996,0.0,True
+W_Complete application,O_Accepted,2744,0,0.9996,0.9996,True
+W_Call incomplete files,O_Create Offer,2254,0,0.9996,0.9996,True
+Offer record created,Offer dispatched (mail & web),2476,0,0.9996,0.9996,True
+Application accepted,Create loan offer,2078,0,0.9995,0.9995,True
+Process incoming lead,Process incoming lead,1839,1839,0.9995,0.0,True
+Finalize application file,Outbound follow-up call,2184,0,0.9995,0.9995,True
+Offer dispatched (mail & web),Finalize application file,2145,0,0.9995,0.9995,True
+W_Call incomplete files,O_Accepted,1811,0,0.9994,0.9994,True
+W_Call incomplete files,A_Accepted,1767,0,0.9994,0.9994,True
+O_Sent (mail and online),W_Call incomplete files,1731,0,0.9994,0.9994,True
+Application submitted,Process incoming lead,1424,0,0.9993,0.9993,True
+Offer returned by customer,Verify loan application,1486,0,0.9993,0.9993,True
+Open new application,Application submitted,1423,0,0.9993,0.9993,True
+Outbound follow-up call,Verify loan application,1517,0,0.9993,0.9993,True
+Process incoming lead,Finalize application file,1427,0,0.9993,0.9993,True
+Application under validation,Offer returned by customer,1438,0,0.9993,0.9993,True
+Offer accepted by customer,Application pending review,1204,0,0.9992,0.9992,True
+O_Returned,W_Call incomplete files,1279,0,0.9992,0.9992,True
+O_Created,O_Sent (online only),1286,0,0.9992,0.9992,True
+A_Concept,O_Accepted,1276,0,0.9992,0.9992,True
+O_Refused,O_Refused,904,904,0.9989,0.0,True
+A_Pending,W_Call after offers,894,0,0.9989,0.9989,True
+Verify loan application,Offer accepted by customer,816,0,0.9988,0.9988,True
+Application pending review,Verify loan application,854,0,0.9988,0.9988,True
+Application cancelled,Offer withdrawn,726,0,0.9986,0.9986,True
+Offer withdrawn,Outbound follow-up call,675,0,0.9985,0.9985,True
+Outbound follow-up call,Application cancelled,612,0,0.9984,0.9984,True
+O_Created,O_Cancelled,641,0,0.9984,0.9984,True
+O_Sent (mail and online),O_Cancelled,626,0,0.9984,0.9984,True
+Application drafted,Application accepted,636,0,0.9984,0.9984,True
+O_Cancelled,O_Create Offer,600,0,0.9983,0.9983,True
+Open new application,Finalize application file,541,0,0.9982,0.9982,True
+O_Sent (online only),W_Complete application,503,0,0.998,0.998,True
+O_Sent (online only),W_Call incomplete files,425,0,0.9977,0.9977,True
+W_Call after offers,O_Accepted,443,0,0.9977,0.9977,True
+Application pending review,Phone call for missing documents,348,0,0.9971,0.9971,True
+Phone call for missing documents,Offer accepted by customer,336,0,0.997,0.997,True
+Offer withdrawn,Offer withdrawn,314,314,0.9968,0.0,True
+Outbound follow-up call,Create loan offer,282,0,0.9965,0.9965,True
+O_Sent (mail and online),A_Cancelled,263,0,0.9962,0.9962,True
+Offer dispatched (mail & web),Outbound follow-up call,264,0,0.9962,0.9962,True
+Open new application,Application drafted,232,0,0.9957,0.9957,True
+O_Sent (online only),W_Call after offers,203,0,0.9951,0.9951,True
+Verify loan application,Offer withdrawn,201,0,0.995,0.995,True
+Offer dispatched (mail & web),Offer dispatched (mail & web),183,183,0.9946,0.0,True
+Offer returned by customer,Phone call for missing documents,92,0,0.9892,0.9892,True
+Offer returned by customer,Offer returned by customer,89,89,0.9889,0.0,True
+W_Shortened completion ,W_Shortened completion ,86,86,0.9885,0.0,True
+Fraud risk assessment,Fraud risk assessment,79,79,0.9875,0.0,True
+Phone call for missing documents,Application cancelled,56,0,0.9825,0.9825,True
+Offer record created,Offer withdrawn,49,0,0.98,0.98,True
+Offer withdrawn,Create loan offer,44,0,0.9778,0.9778,True
+Open application dossier,Check required fields,23,0,0.9583,0.9583,True
+Enter offer terms,O_Create Offer,21,0,0.9545,0.9545,True
+W_Shortened completion ,A_Accepted,20,0,0.9524,0.9524,True
+A_Accepted,Open offer form,20,0,0.9524,0.9524,True
+W_Personal Loan collection,W_Personal Loan collection,18,18,0.9474,0.0,True
+Check required fields,Check required fields,17,17,0.9444,0.0,True
+Identify missing documents,Identify missing documents,17,17,0.9444,0.0,True
+Open offer form,Enter offer terms,16,0,0.9412,0.9412,True
+A_Complete,W_Shortened completion ,15,0,0.9375,0.9375,True
+A_Concept,W_Shortened completion ,14,0,0.9333,0.9333,True
+W_Complete application,Open acceptance screen,11,0,0.9167,0.9167,True
+Open application dossier,Open application dossier,11,11,0.9167,0.0,True
+Open offer form,Open offer form,10,10,0.9091,0.0,True
+Open acceptance screen,A_Accepted,10,0,0.9091,0.9091,True
+Run validation rules logged,W_Validate application,9,0,0.9,0.9,True
+Identify missing documents,Call applicant,9,0,0.9,0.9,True
+A_Concept,Open application dossier,9,0,0.9,0.9,True
+Open offer form,O_Create Offer,9,0,0.9,0.9,True
+Discuss offer details,W_Call after offers,8,0,0.8889,0.8889,True
+Outbound follow-up call,Discuss offer details,8,0,0.8889,0.8889,True
+O_Created,Calculate offer conditions,8,0,0.8889,0.8889,True
+Finalize application file,Application accepted,1559,106,0.8721,0.8721,True
+Calculate offer conditions,O_Sent (mail and online),6,0,0.8571,0.8571,True
+W_Shortened completion ,O_Accepted,6,0,0.8571,0.8571,True
+Start new application,A_Create Application,6,0,0.8571,0.8571,True
+Review validation result,Confirm validation outcome,6,0,0.8571,0.8571,True
+Application rejected,Offer declined,6,0,0.8571,0.8571,True
+Check required fields,W_Complete application,31,2,0.8529,0.8529,True
+Create loan offer,Offer record created,2967,239,0.8506,0.8506,True
+Open acceptance screen,Open acceptance screen,5,5,0.8333,0.0,True
+A_Accepted,Open offer form logged,5,0,0.8333,0.8333,True
+Start new application,Start new application,5,5,0.8333,0.0,True
+A_Complete,Mark application complete,5,0,0.8333,0.8333,True
+Identify missing documents logged,Call applicant,5,0,0.8333,0.8333,True
+Fraud risk assessment,Application rejected,5,0,0.8333,0.8333,True
+Offer declined,Fraud risk assessment,5,0,0.8333,0.8333,True
+Enter applicant details,A_Create Application,5,0,0.8333,0.8333,True
+O_Create Offer,O_Created,39869,3635,0.8329,0.8329,True
+Open acceptance screen,Confirm terms,4,0,0.8,0.8,False
+O_Created,Dial customer number logged,4,0,0.8,0.8,False
+Dial customer number logged,O_Sent (mail and online),4,0,0.8,0.8,False
+A_Incomplete,Identify missing documents,4,0,0.8,0.8,False
+A_Validating,Review validation result,4,0,0.8,0.8,False
+A_Complete,Log call outcome logged,4,0,0.8,0.8,False
+Mark application complete,W_Call after offers,4,0,0.8,0.8,False
+Open application dossier,Check required fields logged,4,0,0.8,0.8,False
+Open application dossier logged,Check required fields,4,0,0.8,0.8,False
+A_Concept,Attach supporting documents,4,0,0.8,0.8,False
+A_Concept,Mark application complete logged,4,0,0.8,0.8,False
+Open lead record,Open lead record,4,4,0.8,0.0,False
+Attach supporting documents,Mark application complete logged,4,0,0.8,0.8,False
+Start new application,Enter applicant details,4,0,0.8,0.8,False
+A_Concept,Open acceptance screen,4,0,0.8,0.8,False
+Open offer form,Enter offer terms logged,4,0,0.8,0.8,False
+A_Cancelled,O_Cancelled,2576,299,0.7917,0.7917,True
+Call applicant,W_Call incomplete files,11,1,0.7692,0.7692,True
+O_Returned,Load application record logged,3,0,0.75,0.75,False
+Run validation rules logged,Run validation rules logged,3,3,0.75,0.0,False
+Save offer,O_Sent (mail and online),3,0,0.75,0.75,False
+Review validation result,O_Returned,3,0,0.75,0.75,False
+Confirm validation outcome,Confirm validation outcome logged,3,0,0.75,0.75,False
+Mark application complete logged,A_Accepted,3,0,0.75,0.75,False
+Attach supporting documents,A_Accepted,3,0,0.75,0.75,False
+Mark application complete,A_Accepted,3,0,0.75,0.75,False
+Start new application logged,A_Create Application,3,0,0.75,0.75,False
+Review validation result logged,Review validation result,3,0,0.75,0.75,False
+Attach supporting documents logged,W_Complete application,3,0,0.75,0.75,False
+O_Created,Open application dossier,2,0,0.6667,0.6667,False
+O_Returned,Identify missing documents,2,0,0.6667,0.6667,False
+Attach supporting documents,Attach supporting documents logged,2,0,0.6667,0.6667,False
+Open application dossier logged,Check required fields logged,2,0,0.6667,0.6667,False
+Confirm validation outcome,O_Accepted,2,0,0.6667,0.6667,False
+O_Created,Save offer,2,0,0.6667,0.6667,False
+A_Validating,Load application record logged,2,0,0.6667,0.6667,False
+Review validation result,Review validation result,2,2,0.6667,0.0,False
+Confirm validation outcome,Confirm validation outcome,2,2,0.6667,0.0,False
+O_Cancelled,Confirm validation outcome logged,2,0,0.6667,0.6667,False
+O_Accepted,Open offer form,2,0,0.6667,0.6667,False
+Check required fields,Attach supporting documents logged,2,0,0.6667,0.6667,False
+A_Validating,Log call outcome logged,2,0,0.6667,0.6667,False
+A_Complete,Dial customer number logged,2,0,0.6667,0.6667,False
+Record callback notes logged,A_Accepted,2,0,0.6667,0.6667,False
+Log call outcome logged,O_Returned,2,0,0.6667,0.6667,False
+Enter offer terms logged,Enter offer terms logged,2,2,0.6667,0.0,False
+Attach supporting documents,Mark application complete,2,0,0.6667,0.6667,False
+A_Concept,Save application draft logged,2,0,0.6667,0.6667,False
+A_Complete,Log call outcome,2,0,0.6667,0.6667,False
+Attach supporting documents,O_Accepted,2,0,0.6667,0.6667,False
+Enter offer terms,Enter offer terms,2,2,0.6667,0.0,False
+A_Incomplete,Confirm validation outcome,2,0,0.6667,0.6667,False
+Load application record logged,A_Accepted,2,0,0.6667,0.6667,False
+W_Handle leads,Open application dossier,2,0,0.6667,0.6667,False
+Load application record logged,W_Call incomplete files,2,0,0.6667,0.6667,False
+Open offer form logged,O_Create Offer,2,0,0.6667,0.6667,False
+Open offer form logged,Enter offer terms,2,0,0.6667,0.6667,False
+O_Accepted,Open offer form logged,2,0,0.6667,0.6667,False
+A_Incomplete,Review validation result logged,2,0,0.6667,0.6667,False
+Log call outcome logged,W_Call incomplete files,2,0,0.6667,0.6667,False
+Mark application complete logged,Mark application complete logged,2,2,0.6667,0.0,False
+W_Complete application,Open application dossier logged,6,1,0.625,0.625,False
+Check required fields logged,Check required fields,6,1,0.625,0.625,False
+Call applicant,W_Call after offers,5,1,0.5714,0.5714,False
+W_Complete application,Attach supporting documents,11,3,0.5333,0.5333,False
+Run validation rules logged,Review validation result logged,1,0,0.5,0.5,False
+Save application draft logged,O_Accepted,1,0,0.5,0.5,False
+Check required fields logged,Check required fields logged,1,1,0.5,0.0,False
+Outbound follow-up call,Discuss offer details logged,1,0,0.5,0.5,False
+Check required fields logged,O_Sent (mail and online),1,0,0.5,0.5,False
+Review validation result,W_Call incomplete files,1,0,0.5,0.5,False
+Open acceptance screen,Confirm terms logged,1,0,0.5,0.5,False
+Open lead record logged,Open lead record,1,0,0.5,0.5,False
+Review validation result,Confirm validation outcome logged,1,0,0.5,0.5,False
+Open application dossier logged,O_Sent (mail and online),1,0,0.5,0.5,False
+Call applicant,Record callback notes,1,0,0.5,0.5,False
+Save application draft logged,A_Accepted,1,0,0.5,0.5,False
+Qualify lead status,W_Handle leads,1,0,0.5,0.5,False
+Save application draft,W_Complete application,1,0,0.5,0.5,False
+Open acceptance screen logged,A_Accepted,1,0,0.5,0.5,False
+Record callback notes,A_Accepted,1,0,0.5,0.5,False
+Call applicant,Call applicant,1,1,0.5,0.0,False
+Attach supporting documents logged,Mark application complete logged,1,0,0.5,0.5,False
+Open lead record,Qualify lead status,1,0,0.5,0.5,False
+Calculate offer conditions,Save offer,1,0,0.5,0.5,False
+Open application dossier logged,A_Create Application,1,0,0.5,0.5,False
+Review submission checklist,A_Submitted,1,0,0.5,0.5,False
+Calculate offer conditions,O_Create Offer,1,0,0.5,0.5,False
+Confirm terms,A_Accepted,4,1,0.5,0.5,False
+A_Validating,Record callback notes logged,1,0,0.5,0.5,False
+Confirm terms,O_Accepted,1,0,0.5,0.5,False
+A_Incomplete,Record callback notes logged,1,0,0.5,0.5,False
+W_Call incomplete files,W_Personal Loan collection,1,0,0.5,0.5,False
+Mark application complete logged,W_Call incomplete files,1,0,0.5,0.5,False
+A_Cancelled,Log call outcome logged,1,0,0.5,0.5,False
+Mark application complete logged,Mark application complete,1,0,0.5,0.5,False
+Mark application complete,W_Call incomplete files,1,0,0.5,0.5,False
+Mark application complete,O_Accepted,1,0,0.5,0.5,False
+Mark application complete,Mark application complete,1,1,0.5,0.0,False
+Log call outcome logged,O_Create Offer,1,0,0.5,0.5,False
+W_Complete application,Open acceptance screen logged,1,0,0.5,0.5,False
+W_Complete application,Open offer form,1,0,0.5,0.5,False
+A_Incomplete,Record callback notes,1,0,0.5,0.5,False
+Confirm terms,O_Create Offer,1,0,0.5,0.5,False
+A_Accepted,Submit acceptance,1,0,0.5,0.5,False
+Load application record logged,Run validation rules logged,1,0,0.5,0.5,False
+W_Handle leads,Open lead record logged,1,0,0.5,0.5,False
+Identify missing documents logged,Identify missing documents logged,1,1,0.5,0.0,False
+A_Incomplete,Call applicant,1,0,0.5,0.5,False
+Identify missing documents logged,A_Accepted,1,0,0.5,0.5,False
+A_Concept,Enter applicant details,1,0,0.5,0.5,False
+W_Shortened completion ,W_Call after offers,16,5,0.5,0.5,False
+A_Concept,Save application draft,1,0,0.5,0.5,False
+A_Concept,Open application dossier logged,1,0,0.5,0.5,False
+O_Accepted,Submit acceptance logged,1,0,0.5,0.5,False
+W_Call incomplete files,Open offer form,1,0,0.5,0.5,False
+Enter applicant details,O_Accepted,1,0,0.5,0.5,False
+Dial customer number logged,Discuss offer details,1,0,0.5,0.5,False
+Confirm terms logged,Confirm terms,1,0,0.5,0.5,False
+Start new application logged,Enter applicant details,1,0,0.5,0.5,False
+Offer declined,Verify loan application,1,0,0.5,0.5,False
+Offer declined,Offer declined,1,1,0.5,0.0,False
+Submit acceptance,O_Create Offer,1,0,0.5,0.5,False
+Submit acceptance logged,O_Create Offer,1,0,0.5,0.5,False
+Submit acceptance logged,Submit acceptance logged,1,1,0.5,0.0,False
+Confirm validation outcome logged,Confirm validation outcome logged,1,1,0.5,0.0,False
+Confirm validation outcome logged,W_Call after offers,1,0,0.5,0.5,False
+A_Complete,Attach supporting documents,1,0,0.5,0.5,False
+Discuss offer details,Discuss offer details,1,1,0.5,0.0,False
+Discuss offer details,Log call outcome logged,1,0,0.5,0.5,False
+O_Refused,Review validation result,1,0,0.5,0.5,False
+O_Created,Open offer form,1,0,0.5,0.5,False
+Discuss offer details logged,Discuss offer details,1,0,0.5,0.5,False
+A_Complete,Mark application complete logged,1,0,0.5,0.5,False
+W_Call after offers,Open offer form,1,0,0.5,0.5,False
+W_Call after offers,Run validation rules logged,1,0,0.5,0.5,False
+O_Created,Check required fields logged,1,0,0.5,0.5,False
+A_Validating,Confirm validation outcome logged,1,0,0.5,0.5,False
+Enter offer terms logged,O_Create Offer,1,0,0.5,0.5,False
+Mark application complete logged,W_Complete application,6,2,0.4444,0.4444,False
+W_Call incomplete files,Identify missing documents logged,11,4,0.4375,0.4375,False
+Offer returned by customer,Run validation rules logged,16,6,0.4348,0.4348,False
+W_Complete application,W_Shortened completion ,21,8,0.4333,0.4333,False
+W_Complete application,Open application dossier,23,9,0.4242,0.4242,False
+W_Call incomplete files,O_Cancelled,1564,668,0.4013,0.4013,False
+Run validation rules logged,W_Call incomplete files,3,1,0.4,0.4,False
+Start new application,Start new application logged,3,1,0.4,0.4,False
+Confirm validation outcome,W_Call incomplete files,3,1,0.4,0.4,False
+Enter offer terms logged,Enter offer terms,5,2,0.375,0.375,False
+Log call outcome logged,W_Call after offers,5,2,0.375,0.375,False
+Verify loan application,Application under validation,2706,1245,0.3697,0.3697,False
+W_Validate application,A_Validating,36012,16630,0.3682,0.3682,False
+Dial customer number logged,Outbound follow-up call,10,5,0.3125,0.3125,False
+W_Call after offers,Dial customer number logged,8,4,0.3077,0.3077,False
+W_Call after offers,A_Cancelled,3968,2192,0.2883,0.2883,False
+W_Call after offers,Load application record logged,4,2,0.2857,0.2857,False
+W_Call incomplete files,A_Cancelled,359,206,0.2703,0.2703,False
+Check required fields logged,W_Complete application,2,1,0.25,0.25,False
+Discuss offer details,W_Call incomplete files,2,1,0.25,0.25,False
+Verify loan application,Application rejected,2,1,0.25,0.25,False
+Mark application complete logged,W_Call after offers,2,1,0.25,0.25,False
+Review submission checklist,A_Create Application,2,1,0.25,0.25,False
+Open offer form logged,Open offer form,7,4,0.25,0.25,False
+W_Validate application,W_Personal Loan collection,2,1,0.25,0.25,False
+Phone call for missing documents,Offer withdrawn,99,61,0.236,0.236,False
+W_Validate application,Load application record logged,10,6,0.2353,0.2353,False
+O_Cancelled,W_Call after offers,6901,4454,0.2155,0.2155,False
+W_Validate application,W_Assess potential fraud,233,155,0.2005,0.2005,False
+Log call outcome,W_Call after offers,6,4,0.1818,0.1818,False
+W_Call incomplete files,Log call outcome,3,2,0.1667,0.1667,False
+Load application record logged,Offer returned by customer,25,18,0.1591,0.1591,False
+Verify loan application,Phone call for missing documents,1619,1190,0.1527,0.1527,False
+Verify loan application,Fraud risk assessment,15,11,0.1481,0.1481,False
+W_Validate application,Review validation result,13,10,0.125,0.125,False
+W_Complete application,A_Concept,26069,20633,0.1164,0.1164,False
+Finalize application file,Application drafted,1962,1558,0.1147,0.1147,False
+W_Call after offers,Identify missing documents,5,4,0.1,0.1,False
+W_Complete application,Mark application complete,5,4,0.1,0.1,False
+Record callback notes,W_Call incomplete files,6,5,0.0833,0.0833,False
+Confirm validation outcome,W_Validate application,8,7,0.0625,0.0625,False
+Identify missing documents logged,Identify missing documents,10,9,0.05,0.05,False
+W_Call incomplete files,Identify missing documents,29,27,0.0351,0.0351,False
+W_Call incomplete files,A_Incomplete,18292,17563,0.0203,0.0203,False
+Phone call for missing documents,Incomplete application,1619,1557,0.0195,0.0195,False
+W_Call incomplete files,A_Complete,5054,4877,0.0178,0.0178,False
+Outbound follow-up call,Application finalized,2183,2113,0.0163,0.0163,False
+W_Call after offers,A_Complete,24025,23303,0.0153,0.0153,False
+W_Call incomplete files,W_Validate application,18768,18371,0.0107,0.0107,False
+W_Call after offers,W_Call incomplete files,13411,13326,0.0032,0.0032,False
+A_Incomplete,W_Call after offers,3077,3074,0.0005,0.0005,False
+W_Call incomplete files,Confirm validation outcome logged,1,1,0.0,0.0,False
+Open application dossier logged,Open application dossier,8,8,0.0,0.0,False
+W_Handle leads,Update lead information,1,1,0.0,0.0,False
+Enter applicant details,W_Handle leads,1,1,0.0,0.0,False
+Open lead record,W_Handle leads,11,11,0.0,0.0,False
+Open application dossier logged,W_Handle leads,1,1,0.0,0.0,False
+W_Call after offers,Record callback notes logged,2,2,0.0,0.0,False
+Identify missing documents logged,W_Validate application,1,1,0.0,0.0,False
+W_Handle leads,Update lead information logged,4,4,0.0,0.0,False
+Record callback notes logged,W_Validate application,1,1,0.0,0.0,False
+Load fraud indicators logged,W_Validate application,1,1,0.0,0.0,False
+Load fraud indicators,W_Assess potential fraud,1,1,0.0,0.0,False
+Record callback notes logged,W_Call incomplete files,2,2,0.0,0.0,False
+W_Handle leads,Confirm submission received logged,1,1,0.0,0.0,False
+W_Handle leads,Enter applicant details,1,1,0.0,0.0,False
+Record callback notes logged,W_Call after offers,2,2,0.0,0.0,False
+W_Handle leads,Open application dossier logged,1,1,0.0,0.0,False
+W_Handle leads,Open lead record,11,11,0.0,0.0,False
+Document fraud assessment logged,W_Assess potential fraud,1,1,0.0,0.0,False
+W_Call incomplete files,Record callback notes logged,2,2,0.0,0.0,False
+Open acceptance screen,Open acceptance screen logged,2,2,0.0,0.0,False
+W_Validate application,Record callback notes logged,1,1,0.0,0.0,False
+Open acceptance screen logged,Open acceptance screen,2,2,0.0,0.0,False
+W_Assess potential fraud,Load fraud indicators,1,1,0.0,0.0,False
+W_Assess potential fraud,Document fraud assessment logged,1,1,0.0,0.0,False
+Confirm validation outcome logged,W_Validate application,7,7,0.0,0.0,False
+W_Validate application,Load fraud indicators logged,1,1,0.0,0.0,False
+Open application dossier,Open application dossier logged,8,8,0.0,0.0,False
+Confirm validation outcome logged,W_Call incomplete files,1,1,0.0,0.0,False
+Review validation result logged,W_Validate application,1,1,0.0,0.0,False
+Update lead information logged,W_Handle leads,4,4,0.0,0.0,False
+W_Validate application,Identify missing documents logged,1,1,0.0,0.0,False
+Update lead information,W_Handle leads,1,1,0.0,0.0,False
+Confirm submission received logged,W_Handle leads,1,1,0.0,0.0,False
+W_Validate application,Confirm validation outcome logged,7,7,0.0,0.0,False
+W_Validate application,Review validation result logged,1,1,0.0,0.0,False
+W_Call after offers,A_Incomplete,3074,3077,-0.0005,-0.0005,False
+W_Call incomplete files,W_Call after offers,13326,13411,-0.0032,-0.0032,False
+W_Validate application,W_Call incomplete files,18371,18768,-0.0107,-0.0107,False
+A_Complete,W_Call after offers,23303,24025,-0.0153,-0.0153,False
+Application finalized,Outbound follow-up call,2113,2183,-0.0163,-0.0163,False
+A_Complete,W_Call incomplete files,4877,5054,-0.0178,-0.0178,False
+Incomplete application,Phone call for missing documents,1557,1619,-0.0195,-0.0195,False
+A_Incomplete,W_Call incomplete files,17563,18292,-0.0203,-0.0203,False
+Identify missing documents,W_Call incomplete files,27,29,-0.0351,-0.0351,False
+Identify missing documents,Identify missing documents logged,9,10,-0.05,-0.05,False
+W_Validate application,Confirm validation outcome,7,8,-0.0625,-0.0625,False
+W_Call incomplete files,Record callback notes,5,6,-0.0833,-0.0833,False
+Identify missing documents,W_Call after offers,4,5,-0.1,-0.1,False
+Mark application complete,W_Complete application,4,5,-0.1,-0.1,False
+Application drafted,Finalize application file,1558,1962,-0.1147,-0.1147,False
+A_Concept,W_Complete application,20633,26069,-0.1164,-0.1164,False
+Review validation result,W_Validate application,10,13,-0.125,-0.125,False
+Fraud risk assessment,Verify loan application,11,15,-0.1481,-0.1481,False
+Phone call for missing documents,Verify loan application,1190,1619,-0.1527,-0.1527,False
+Offer returned by customer,Load application record logged,18,25,-0.1591,-0.1591,False
+Log call outcome,W_Call incomplete files,2,3,-0.1667,-0.1667,False
+W_Call after offers,Log call outcome,4,6,-0.1818,-0.1818,False
+W_Assess potential fraud,W_Validate application,155,233,-0.2005,-0.2005,False
+W_Call after offers,O_Cancelled,4454,6901,-0.2155,-0.2155,False
+Load application record logged,W_Validate application,6,10,-0.2353,-0.2353,False
+Offer withdrawn,Phone call for missing documents,61,99,-0.236,-0.236,False
+Application rejected,Verify loan application,1,2,-0.25,-0.25,False
+Open offer form,Open offer form logged,4,7,-0.25,-0.25,False
+A_Create Application,Review submission checklist,1,2,-0.25,-0.25,False
+W_Call incomplete files,Discuss offer details,1,2,-0.25,-0.25,False
+W_Complete application,Check required fields logged,1,2,-0.25,-0.25,False
+W_Call after offers,Mark application complete logged,1,2,-0.25,-0.25,False
+W_Personal Loan collection,W_Validate application,1,2,-0.25,-0.25,False
+A_Cancelled,W_Call incomplete files,206,359,-0.2703,-0.2703,False
+Load application record logged,W_Call after offers,2,4,-0.2857,-0.2857,False
+A_Cancelled,W_Call after offers,2192,3968,-0.2883,-0.2883,False
+Dial customer number logged,W_Call after offers,4,8,-0.3077,-0.3077,False
+Outbound follow-up call,Dial customer number logged,5,10,-0.3125,-0.3125,False
+A_Validating,W_Validate application,16630,36012,-0.3682,-0.3682,False
+Application under validation,Verify loan application,1245,2706,-0.3697,-0.3697,False
+Enter offer terms,Enter offer terms logged,2,5,-0.375,-0.375,False
+W_Call after offers,Log call outcome logged,2,5,-0.375,-0.375,False
+W_Call incomplete files,Run validation rules logged,1,3,-0.4,-0.4,False
+W_Call incomplete files,Confirm validation outcome,1,3,-0.4,-0.4,False
+Start new application logged,Start new application,1,3,-0.4,-0.4,False
+O_Cancelled,W_Call incomplete files,668,1564,-0.4013,-0.4013,False
+Open application dossier,W_Complete application,9,23,-0.4242,-0.4242,False
+W_Shortened completion ,W_Complete application,8,21,-0.4333,-0.4333,False
+Run validation rules logged,Offer returned by customer,6,16,-0.4348,-0.4348,False
+Identify missing documents logged,W_Call incomplete files,4,11,-0.4375,-0.4375,False
+W_Complete application,Mark application complete logged,2,6,-0.4444,-0.4444,False
+W_Call after offers,W_Shortened completion ,5,16,-0.5,-0.5,False
+A_Accepted,Confirm terms,1,4,-0.5,-0.5,False
+Attach supporting documents,W_Complete application,3,11,-0.5333,-0.5333,False
+W_Call after offers,Call applicant,1,5,-0.5714,-0.5714,False
+Open application dossier logged,W_Complete application,1,6,-0.625,-0.625,False
+Check required fields,Check required fields logged,1,6,-0.625,-0.625,False
+W_Call incomplete files,Call applicant,1,11,-0.7692,-0.7692,False
+O_Cancelled,A_Cancelled,299,2576,-0.7917,-0.7917,False
+O_Created,O_Create Offer,3635,39869,-0.8329,-0.8329,False
+Offer record created,Create loan offer,239,2967,-0.8506,-0.8506,False
+W_Complete application,Check required fields,2,31,-0.8529,-0.8529,False
+Application accepted,Finalize application file,106,1559,-0.8721,-0.8721,False
