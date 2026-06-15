@@ -10,6 +10,16 @@
     "simplicity":0.5277777778
   },
   {
+    "log":"noised",
+    "fitness":0.2461337856,
+    "precision":0.2432968128,
+    "generalization":0.86916574,
+    "places":111,
+    "transitions":136,
+    "arcs":651,
+    "simplicity":0.2341232227
+  },
+  {
     "log":"cleaned",
     "fitness":0.2538898192,
     "precision":0.2641071885,
