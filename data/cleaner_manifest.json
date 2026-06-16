@@ -1,0 +1,110 @@
+{
+  "input_xes": "../../data/BPI17-noised.xes",
+  "output_xes": "../../data/BPI17-cleaned.xes",
+  "traces_cleaned": 31509,
+  "events_cleaned": 1200537,
+  "distinct_activities_cleaned": 100,
+  "counts": {
+    "unanchored_events": {
+      "timestamps_imputed": 2440,
+      "events_dropped_no_anchor": 0,
+      "daymonth_swaps_recovered": 1130,
+      "source_offset_traces_flagged": 8787
+    },
+    "elusive_case": {
+      "streams_detected": 64,
+      "traces_recovered": 3152,
+      "events_redistributed": 120856,
+      "events_unrecoverable": 108,
+      "detected_case_ref_attrs": [
+        "SourceCaseRef"
+      ],
+      "case_id_prefix": "Application_"
+    },
+    "scattered_case": {
+      "candidate_suffix_matches": 0,
+      "fragments_detected": 271,
+      "traces_merged_into": 270,
+      "events_relocated": 1872
+    },
+    "scattered_event": {
+      "detected_attr": "StartTimestamp",
+      "start_events_restored": 6043
+    },
+    "polluted_labels": {
+      "events_rewritten": 1534,
+      "polluted_labels_detected": 1533,
+      "separators_used": {
+        " - ": 1515,
+        " (": 18
+      }
+    },
+    "collateral_events": {
+      "events_dropped": 4543,
+      "rare_label_universe": 1018
+    },
+    "distorted_labels": {
+      "alphabet_size": 48,
+      "unique_labels_examined": 389,
+      "labels_rewritten": 329,
+      "events_rewritten": 374,
+      "labels_unresolved": 60
+    },
+    "synonymous_labels": {
+      "alias_pairs_detected": 4,
+      "events_rewritten": 361,
+      "alias_pairs": {
+        "Offer sent via online channel": "A_Validating",
+        "Load application record": "Offer returned by customer",
+        "Run validation rules": "Offer returned by customer",
+        "Dial customer number": "Outbound follow-up call"
+      }
+    },
+    "homonymous_labels": {
+      "groups_detected": 4,
+      "homonym_events_seen": 222984,
+      "homonym_events_resolved": 222984,
+      "homonym_events_unresolved": 0,
+      "groups": {
+        "Accepted": [
+          "A_Accepted",
+          "O_Accepted"
+        ],
+        "W_Call": [
+          "W_Call after offers",
+          "W_Call incomplete files"
+        ],
+        "Cancelled": [
+          "A_Cancelled",
+          "O_Cancelled"
+        ],
+        "O_Sent": [
+          "O_Sent (mail and online)",
+          "O_Sent (online only)"
+        ]
+      },
+      "resolution_by_group": {
+        "Accepted": {
+          "A_Accepted": 18550,
+          "O_Accepted": 4032
+        },
+        "W_Call": {
+          "W_Call after offers": 77888,
+          "W_Call incomplete files": 88426
+        },
+        "Cancelled": {
+          "O_Cancelled": 11631,
+          "A_Cancelled": 3006
+        },
+        "O_Sent": {
+          "O_Sent (mail and online)": 18998,
+          "O_Sent (online only)": 453
+        }
+      }
+    },
+    "final_diagnostic": {
+      "modal_start_activity": "A_Create Application",
+      "traces_not_starting_at_modal": 2310
+    }
+  }
+}

@@ -5,9 +5,69 @@
       <text></text>
     </name>
     <page id="n0">
-      <place id="intplace_O_Sent (online only)">
+      <place id="intplace_A_Denied">
         <name>
-          <text>intplace_O_Sent (online only)</text>
+          <text>intplace_A_Denied</text>
+        </name>
+      </place>
+      <place id="intplace_W_Personal Loan collection">
+        <name>
+          <text>intplace_W_Personal Loan collection</text>
+        </name>
+      </place>
+      <place id="splace_in_W_Complete application_O_Sent (mail and online)">
+        <name>
+          <text>splace_in_W_Complete application_O_Sent (mail and online)</text>
+        </name>
+      </place>
+      <place id="pre_W_Handle leads">
+        <name>
+          <text>pre_W_Handle leads</text>
+        </name>
+      </place>
+      <place id="intplace_A_Validating">
+        <name>
+          <text>intplace_A_Validating</text>
+        </name>
+      </place>
+      <place id="intplace_W_Validate application">
+        <name>
+          <text>intplace_W_Validate application</text>
+        </name>
+      </place>
+      <place id="intplace_W_Assess potential fraud">
+        <name>
+          <text>intplace_W_Assess potential fraud</text>
+        </name>
+      </place>
+      <place id="pre_W_Call after offers">
+        <name>
+          <text>pre_W_Call after offers</text>
+        </name>
+      </place>
+      <place id="pre_A_Pending">
+        <name>
+          <text>pre_A_Pending</text>
+        </name>
+      </place>
+      <place id="splace_in_O_Cancelled_O_Cancelled">
+        <name>
+          <text>splace_in_O_Cancelled_O_Cancelled</text>
+        </name>
+      </place>
+      <place id="sink0">
+        <name>
+          <text>sink0</text>
+        </name>
+      </place>
+      <place id="pre_O_Created">
+        <name>
+          <text>pre_O_Created</text>
+        </name>
+      </place>
+      <place id="pre_A_Cancelled">
+        <name>
+          <text>pre_A_Cancelled</text>
         </name>
       </place>
       <place id="source0">
@@ -18,54 +78,14 @@
           <text>1</text>
         </initialMarking>
       </place>
-      <place id="pre_W_Complete application">
+      <place id="intplace_O_Returned">
         <name>
-          <text>pre_W_Complete application</text>
+          <text>intplace_O_Returned</text>
         </name>
       </place>
-      <place id="splace_in_W_Validate application_O_Refused">
+      <place id="intplace_W_Complete application">
         <name>
-          <text>splace_in_W_Validate application_O_Refused</text>
-        </name>
-      </place>
-      <place id="pre_O_Returned">
-        <name>
-          <text>pre_O_Returned</text>
-        </name>
-      </place>
-      <place id="intplace_W_Shortened completion ">
-        <name>
-          <text>intplace_W_Shortened completion </text>
-        </name>
-      </place>
-      <place id="pre_A_Accepted">
-        <name>
-          <text>pre_A_Accepted</text>
-        </name>
-      </place>
-      <place id="pre_W_Call after offers">
-        <name>
-          <text>pre_W_Call after offers</text>
-        </name>
-      </place>
-      <place id="intplace_W_Handle leads">
-        <name>
-          <text>intplace_W_Handle leads</text>
-        </name>
-      </place>
-      <place id="pre_A_Cancelled">
-        <name>
-          <text>pre_A_Cancelled</text>
-        </name>
-      </place>
-      <place id="pre_O_Cancelled">
-        <name>
-          <text>pre_O_Cancelled</text>
-        </name>
-      </place>
-      <place id="splace_in_O_Refused_O_Refused">
-        <name>
-          <text>splace_in_O_Refused_O_Refused</text>
+          <text>intplace_W_Complete application</text>
         </name>
       </place>
       <place id="splace_in_W_Call after offers_O_Sent (mail and online)">
@@ -73,9 +93,19 @@
           <text>splace_in_W_Call after offers_O_Sent (mail and online)</text>
         </name>
       </place>
-      <place id="splace_in_W_Complete application_O_Sent (mail and online)">
+      <place id="pre_A_Accepted">
         <name>
-          <text>splace_in_W_Complete application_O_Sent (mail and online)</text>
+          <text>pre_A_Accepted</text>
+        </name>
+      </place>
+      <place id="splace_in_W_Validate application_O_Refused">
+        <name>
+          <text>splace_in_W_Validate application_O_Refused</text>
+        </name>
+      </place>
+      <place id="intplace_W_Shortened completion ">
+        <name>
+          <text>intplace_W_Shortened completion </text>
         </name>
       </place>
       <place id="intplace_O_Cancelled">
@@ -88,64 +118,9 @@
           <text>intplace_O_Sent (mail and online)</text>
         </name>
       </place>
-      <place id="intplace_O_Returned">
+      <place id="pre_W_Complete application">
         <name>
-          <text>intplace_O_Returned</text>
-        </name>
-      </place>
-      <place id="splace_in_O_Sent (mail and online)_O_Sent (mail and online)">
-        <name>
-          <text>splace_in_O_Sent (mail and online)_O_Sent (mail and online)</text>
-        </name>
-      </place>
-      <place id="intplace_W_Call after offers">
-        <name>
-          <text>intplace_W_Call after offers</text>
-        </name>
-      </place>
-      <place id="intplace_A_Complete">
-        <name>
-          <text>intplace_A_Complete</text>
-        </name>
-      </place>
-      <place id="intplace_A_Concept">
-        <name>
-          <text>intplace_A_Concept</text>
-        </name>
-      </place>
-      <place id="pre_A_Pending">
-        <name>
-          <text>pre_A_Pending</text>
-        </name>
-      </place>
-      <place id="intplace_W_Complete application">
-        <name>
-          <text>intplace_W_Complete application</text>
-        </name>
-      </place>
-      <place id="intplace_W_Personal Loan collection">
-        <name>
-          <text>intplace_W_Personal Loan collection</text>
-        </name>
-      </place>
-      <place id="intplace_O_Refused">
-        <name>
-          <text>intplace_O_Refused</text>
-        </name>
-      </place>
-      <place id="pre_A_Concept">
-        <name>
-          <text>pre_A_Concept</text>
-        </name>
-      </place>
-      <place id="pre_W_Call incomplete files">
-        <name>
-          <text>pre_W_Call incomplete files</text>
-        </name>
-      </place>
-      <place id="sink0">
-        <name>
-          <text>sink0</text>
+          <text>pre_W_Complete application</text>
         </name>
       </place>
       <place id="pre_W_Shortened completion ">
@@ -153,39 +128,9 @@
           <text>pre_W_Shortened completion </text>
         </name>
       </place>
-      <place id="pre_W_Handle leads">
+      <place id="splace_in_O_Refused_O_Refused">
         <name>
-          <text>pre_W_Handle leads</text>
-        </name>
-      </place>
-      <place id="intplace_A_Create Application">
-        <name>
-          <text>intplace_A_Create Application</text>
-        </name>
-      </place>
-      <place id="intplace_A_Validating">
-        <name>
-          <text>intplace_A_Validating</text>
-        </name>
-      </place>
-      <place id="pre_O_Created">
-        <name>
-          <text>pre_O_Created</text>
-        </name>
-      </place>
-      <place id="splace_in_O_Cancelled_O_Cancelled">
-        <name>
-          <text>splace_in_O_Cancelled_O_Cancelled</text>
-        </name>
-      </place>
-      <place id="intplace_W_Validate application">
-        <name>
-          <text>intplace_W_Validate application</text>
-        </name>
-      </place>
-      <place id="pre_O_Create Offer">
-        <name>
-          <text>pre_O_Create Offer</text>
+          <text>splace_in_O_Refused_O_Refused</text>
         </name>
       </place>
       <place id="intplace_O_Created">
@@ -193,24 +138,9 @@
           <text>intplace_O_Created</text>
         </name>
       </place>
-      <place id="intplace_W_Assess potential fraud">
+      <place id="intplace_W_Call after offers">
         <name>
-          <text>intplace_W_Assess potential fraud</text>
-        </name>
-      </place>
-      <place id="pre_W_Validate application">
-        <name>
-          <text>pre_W_Validate application</text>
-        </name>
-      </place>
-      <place id="intplace_A_Denied">
-        <name>
-          <text>intplace_A_Denied</text>
-        </name>
-      </place>
-      <place id="splace_in_O_Cancelled_A_Cancelled">
-        <name>
-          <text>splace_in_O_Cancelled_A_Cancelled</text>
+          <text>intplace_W_Call after offers</text>
         </name>
       </place>
       <place id="intplace_W_Call incomplete files">
@@ -218,98 +148,79 @@
           <text>intplace_W_Call incomplete files</text>
         </name>
       </place>
-      <transition id="W_Call incomplete files">
+      <place id="intplace_O_Refused">
         <name>
-          <text>W_Call incomplete files</text>
+          <text>intplace_O_Refused</text>
         </name>
-      </transition>
-      <transition id="W_Call after offers">
+      </place>
+      <place id="intplace_W_Handle leads">
         <name>
-          <text>W_Call after offers</text>
+          <text>intplace_W_Handle leads</text>
         </name>
-      </transition>
-      <transition id="A_Denied">
+      </place>
+      <place id="pre_W_Call incomplete files">
         <name>
-          <text>A_Denied</text>
+          <text>pre_W_Call incomplete files</text>
         </name>
-      </transition>
-      <transition id="W_Validate application">
+      </place>
+      <place id="pre_O_Create Offer">
         <name>
-          <text>W_Validate application</text>
+          <text>pre_O_Create Offer</text>
         </name>
-      </transition>
-      <transition id="hid_63">
+      </place>
+      <place id="splace_in_O_Cancelled_A_Cancelled">
         <name>
-          <text>hid_63</text>
+          <text>splace_in_O_Cancelled_A_Cancelled</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="acb82651-8d50-4b37-b75d-5a1aae3a8f07"/>
-      </transition>
-      <transition id="hid_79">
+      </place>
+      <place id="intplace_A_Create Application">
         <name>
-          <text>hid_79</text>
+          <text>intplace_A_Create Application</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9efd6e35-1d34-4664-b1a1-46a2ed88cbea"/>
-      </transition>
-      <transition id="hid_95">
+      </place>
+      <place id="intplace_A_Complete">
         <name>
-          <text>hid_95</text>
+          <text>intplace_A_Complete</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a93af96d-7db3-424f-afd4-35c68f0b6f49"/>
-      </transition>
-      <transition id="hid_117">
+      </place>
+      <place id="intplace_O_Sent (online only)">
         <name>
-          <text>hid_117</text>
+          <text>intplace_O_Sent (online only)</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e1410e90-d33f-40f8-84c9-1013399caa7d"/>
-      </transition>
-      <transition id="W_Handle leads">
+      </place>
+      <place id="pre_O_Cancelled">
         <name>
-          <text>W_Handle leads</text>
+          <text>pre_O_Cancelled</text>
         </name>
-      </transition>
-      <transition id="W_Assess potential fraud">
+      </place>
+      <place id="pre_O_Returned">
         <name>
-          <text>W_Assess potential fraud</text>
+          <text>pre_O_Returned</text>
         </name>
-      </transition>
-      <transition id="hid_8">
+      </place>
+      <place id="splace_in_O_Sent (mail and online)_O_Sent (mail and online)">
         <name>
-          <text>hid_8</text>
+          <text>splace_in_O_Sent (mail and online)_O_Sent (mail and online)</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8090209a-0802-42c6-ae23-2b4b9e922b5d"/>
-      </transition>
-      <transition id="hid_60">
+      </place>
+      <place id="intplace_A_Concept">
         <name>
-          <text>hid_60</text>
+          <text>intplace_A_Concept</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4e12bf6b-ddf3-4fe6-96b7-e3819b9f210c"/>
-      </transition>
-      <transition id="hid_76">
+      </place>
+      <place id="pre_W_Validate application">
         <name>
-          <text>hid_76</text>
+          <text>pre_W_Validate application</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3420dbf6-ebfe-483d-853b-071af39d9813"/>
-      </transition>
-      <transition id="hid_92">
+      </place>
+      <place id="pre_A_Concept">
         <name>
-          <text>hid_92</text>
+          <text>pre_A_Concept</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d2028fa8-4e00-494c-acfa-4c3d4271d921"/>
-      </transition>
-      <transition id="hid_108">
+      </place>
+      <transition id="A_Pending">
         <name>
-          <text>hid_108</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f554335b-cd1c-4cd5-b06c-58af3a6d807f"/>
-      </transition>
-      <transition id="A_Accepted">
-        <name>
-          <text>A_Accepted</text>
-        </name>
-      </transition>
-      <transition id="W_Complete application">
-        <name>
-          <text>W_Complete application</text>
+          <text>A_Pending</text>
         </name>
       </transition>
       <transition id="O_Refused">
@@ -317,313 +228,14 @@
           <text>O_Refused</text>
         </name>
       </transition>
-      <transition id="O_Returned">
+      <transition id="A_Accepted">
         <name>
-          <text>O_Returned</text>
+          <text>A_Accepted</text>
         </name>
-      </transition>
-      <transition id="hid_73">
-        <name>
-          <text>hid_73</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="79175429-c9bd-4e09-acd2-82958c67cd57"/>
-      </transition>
-      <transition id="hid_89">
-        <name>
-          <text>hid_89</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="cc818410-cf11-4d6c-888e-7f81038ab901"/>
-      </transition>
-      <transition id="hid_86">
-        <name>
-          <text>hid_86</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="af774f52-bf4c-484d-9d7e-0056c0b61f8e"/>
-      </transition>
-      <transition id="hid_102">
-        <name>
-          <text>hid_102</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e0b4dffb-593c-4f8b-9998-72a030b59dae"/>
-      </transition>
-      <transition id="hid_32">
-        <name>
-          <text>hid_32</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6b89c2ca-88f6-4c89-9b5e-34edc3b50bc0"/>
-      </transition>
-      <transition id="O_Create Offer">
-        <name>
-          <text>O_Create Offer</text>
-        </name>
-      </transition>
-      <transition id="O_Accepted">
-        <name>
-          <text>O_Accepted</text>
-        </name>
-      </transition>
-      <transition id="hid_12">
-        <name>
-          <text>hid_12</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b571ca94-f7c3-4cfa-9c7e-8064d4d1cdac"/>
-      </transition>
-      <transition id="hid_67">
-        <name>
-          <text>hid_67</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="85750787-073b-4673-9429-440c50701a8d"/>
-      </transition>
-      <transition id="hid_1">
-        <name>
-          <text>hid_1</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9d87661d-97f1-4689-9ec9-7cdfe2decca7"/>
-      </transition>
-      <transition id="hid_64">
-        <name>
-          <text>hid_64</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="29d39c2c-e5f9-472d-b356-fa9d44e7c55f"/>
-      </transition>
-      <transition id="hid_80">
-        <name>
-          <text>hid_80</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="eb03f215-7d91-4bdc-9f33-7a1e26989859"/>
-      </transition>
-      <transition id="hid_96">
-        <name>
-          <text>hid_96</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="5f53e779-d743-4d79-8cff-606b576ac7ef"/>
-      </transition>
-      <transition id="A_Pending">
-        <name>
-          <text>A_Pending</text>
-        </name>
-      </transition>
-      <transition id="W_Personal Loan collection">
-        <name>
-          <text>W_Personal Loan collection</text>
-        </name>
-      </transition>
-      <transition id="hid_77">
-        <name>
-          <text>hid_77</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8eeab023-a066-4019-9659-14fe13866699"/>
-      </transition>
-      <transition id="hid_93">
-        <name>
-          <text>hid_93</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1f91e7bf-1aef-49ca-ade3-cc2c19f520e7"/>
-      </transition>
-      <transition id="hid_109">
-        <name>
-          <text>hid_109</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="69cb0599-b21d-4136-87f2-fb74e0e9a1de"/>
-      </transition>
-      <transition id="hid_115">
-        <name>
-          <text>hid_115</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ae4b0e80-1dec-4fad-9fb0-cb2efd259c9c"/>
-      </transition>
-      <transition id="O_Sent (mail and online)">
-        <name>
-          <text>O_Sent (mail and online)</text>
-        </name>
-      </transition>
-      <transition id="hid_58">
-        <name>
-          <text>hid_58</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="18bdf090-43d9-4830-a384-1828eb00c86c"/>
-      </transition>
-      <transition id="hid_74">
-        <name>
-          <text>hid_74</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="83cc1122-5175-446d-8085-0f70a9f1d3a0"/>
-      </transition>
-      <transition id="hid_90">
-        <name>
-          <text>hid_90</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c481849a-3c93-4feb-aae2-2d43a28e5eef"/>
-      </transition>
-      <transition id="hid_106">
-        <name>
-          <text>hid_106</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d2823bfc-64d2-4406-99dc-7056ef0b9f9a"/>
-      </transition>
-      <transition id="hid_112">
-        <name>
-          <text>hid_112</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8f90068e-e368-40fc-b379-273b21a4d85e"/>
-      </transition>
-      <transition id="A_Cancelled">
-        <name>
-          <text>A_Cancelled</text>
-        </name>
-      </transition>
-      <transition id="hid_114">
-        <name>
-          <text>hid_114</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ec86d789-ae86-4eae-920b-0860782feea6"/>
       </transition>
       <transition id="O_Created">
         <name>
           <text>O_Created</text>
-        </name>
-      </transition>
-      <transition id="A_Incomplete">
-        <name>
-          <text>A_Incomplete</text>
-        </name>
-      </transition>
-      <transition id="hid_71">
-        <name>
-          <text>hid_71</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="bc97b17d-901e-4474-9a3a-04fd228cb443"/>
-      </transition>
-      <transition id="hid_103">
-        <name>
-          <text>hid_103</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7f1a3921-c11a-4e89-bf71-4908936b5ce8"/>
-      </transition>
-      <transition id="hid_110">
-        <name>
-          <text>hid_110</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="657d65b3-395e-4a22-ba44-7aecd4c4633e"/>
-      </transition>
-      <transition id="hid_84">
-        <name>
-          <text>hid_84</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="493fcd7d-ea16-447a-8583-72c1e5b267e2"/>
-      </transition>
-      <transition id="W_Shortened completion ">
-        <name>
-          <text>W_Shortened completion </text>
-        </name>
-      </transition>
-      <transition id="hid_65">
-        <name>
-          <text>hid_65</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="896cc55a-1366-42cd-bbf3-f075897ca5e0"/>
-      </transition>
-      <transition id="hid_97">
-        <name>
-          <text>hid_97</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="dee5e999-ad8e-4c39-b573-056e97b780f8"/>
-      </transition>
-      <transition id="hid_119">
-        <name>
-          <text>hid_119</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="97495f55-48f8-4835-ae24-6de121396ce0"/>
-      </transition>
-      <transition id="hid_78">
-        <name>
-          <text>hid_78</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f5f00c15-3e9d-4bcf-894c-319694490fdd"/>
-      </transition>
-      <transition id="hid_105">
-        <name>
-          <text>hid_105</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7a3d07e2-1884-4922-a9c2-bf65db75534f"/>
-      </transition>
-      <transition id="O_Sent (online only)">
-        <name>
-          <text>O_Sent (online only)</text>
-        </name>
-      </transition>
-      <transition id="hid_59">
-        <name>
-          <text>hid_59</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4838e2c6-f170-4db9-87d8-11c7d9767065"/>
-      </transition>
-      <transition id="hid_75">
-        <name>
-          <text>hid_75</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="0a5dee90-7a71-4096-a502-b84fbfe65112"/>
-      </transition>
-      <transition id="hid_107">
-        <name>
-          <text>hid_107</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c8e4b216-f987-42d2-84d3-259f2ec8eb40"/>
-      </transition>
-      <transition id="hid_111">
-        <name>
-          <text>hid_111</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="abe56065-876d-4dbb-a2d3-3f0abb83ac0b"/>
-      </transition>
-      <transition id="hid_113">
-        <name>
-          <text>hid_113</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="989d9d84-d28f-4972-8cc2-d6055bb8d38c"/>
-      </transition>
-      <transition id="A_Concept">
-        <name>
-          <text>A_Concept</text>
-        </name>
-      </transition>
-      <transition id="A_Validating">
-        <name>
-          <text>A_Validating</text>
-        </name>
-      </transition>
-      <transition id="hid_56">
-        <name>
-          <text>hid_56</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="49a81b34-3058-4f2e-b740-09fd0e113381"/>
-      </transition>
-      <transition id="hid_72">
-        <name>
-          <text>hid_72</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ea3f761e-b476-445a-b508-53e9034b4c18"/>
-      </transition>
-      <transition id="hid_88">
-        <name>
-          <text>hid_88</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="635419e1-dc2b-432e-9b4f-01638a5a205a"/>
-      </transition>
-      <transition id="A_Create Application">
-        <name>
-          <text>A_Create Application</text>
-        </name>
-      </transition>
-      <transition id="hid_45">
-        <name>
-          <text>hid_45</text>
-        </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="243e61f2-7c45-403b-baf7-3e05008c37ac"/>
-      </transition>
-      <transition id="O_Cancelled">
-        <name>
-          <text>O_Cancelled</text>
         </name>
       </transition>
       <transition id="A_Submitted">
@@ -631,226 +243,614 @@
           <text>A_Submitted</text>
         </name>
       </transition>
-      <transition id="hid_53">
+      <transition id="hid_12">
         <name>
-          <text>hid_53</text>
+          <text>hid_12</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="701ec05a-fab7-4b16-8179-785882032017"/>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="843660c2-1895-45c4-b014-75eb1c406a87"/>
       </transition>
-      <transition id="hid_85">
+      <transition id="hid_32">
         <name>
-          <text>hid_85</text>
+          <text>hid_32</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c642e4c9-28ca-4a63-8f00-49ca7c01ca5a"/>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="add5c20f-ae57-4e58-ab2b-1b820e151905"/>
       </transition>
-      <transition id="hid_101">
+      <transition id="hid_71">
         <name>
-          <text>hid_101</text>
+          <text>hid_71</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="77a690fe-5dbf-491e-8c2e-81ec9a8ea6b3"/>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="013f1306-da6e-4ad2-93a2-25ef60dba022"/>
+      </transition>
+      <transition id="hid_95">
+        <name>
+          <text>hid_95</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3f80dd96-3cb5-4a15-a92d-0e3f19e7b9d1"/>
+      </transition>
+      <transition id="hid_103">
+        <name>
+          <text>hid_103</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4dce81e8-8300-4a8c-8731-e0f837fbd124"/>
+      </transition>
+      <transition id="hid_106">
+        <name>
+          <text>hid_106</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e7a587c3-9d8e-4080-86ca-2a5a83a2356e"/>
+      </transition>
+      <transition id="hid_114">
+        <name>
+          <text>hid_114</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="933fd9b0-28c0-40d1-9afb-c185b467d790"/>
+      </transition>
+      <transition id="hid_59">
+        <name>
+          <text>hid_59</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8b1aa162-f83b-47ae-8ab8-14af1b27a29f"/>
+      </transition>
+      <transition id="O_Sent (mail and online)">
+        <name>
+          <text>O_Sent (mail and online)</text>
+        </name>
+      </transition>
+      <transition id="hid_60">
+        <name>
+          <text>hid_60</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a174388e-efcb-41a8-8f1b-aa1ce0bd1211"/>
+      </transition>
+      <transition id="hid_75">
+        <name>
+          <text>hid_75</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3289f751-2424-47b4-a99f-8b924b69e5c7"/>
+      </transition>
+      <transition id="hid_109">
+        <name>
+          <text>hid_109</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f581cb73-d886-4b1e-8483-80a0319cbf9e"/>
+      </transition>
+      <transition id="hid_119">
+        <name>
+          <text>hid_119</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3775104a-6f1c-45ee-9404-6ebc9006f50d"/>
+      </transition>
+      <transition id="hid_117">
+        <name>
+          <text>hid_117</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c3950100-a2be-451e-8c1d-d973a3fcba3c"/>
+      </transition>
+      <transition id="O_Returned">
+        <name>
+          <text>O_Returned</text>
+        </name>
+      </transition>
+      <transition id="hid_78">
+        <name>
+          <text>hid_78</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="5e923c4e-4074-4121-b2e9-8d853014d4ff"/>
+      </transition>
+      <transition id="hid_107">
+        <name>
+          <text>hid_107</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ecdb2106-5408-436b-85de-ab1520e14cb5"/>
+      </transition>
+      <transition id="A_Create Application">
+        <name>
+          <text>A_Create Application</text>
+        </name>
+      </transition>
+      <transition id="W_Call incomplete files">
+        <name>
+          <text>W_Call incomplete files</text>
+        </name>
       </transition>
       <transition id="A_Complete">
         <name>
           <text>A_Complete</text>
         </name>
       </transition>
-      <transition id="hid_3">
+      <transition id="hid_110">
         <name>
-          <text>hid_3</text>
+          <text>hid_110</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6ce7158b-bd43-47cb-8759-587b49445d98"/>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b2d983c8-588b-43dd-a4f8-be0874e3b74e"/>
+      </transition>
+      <transition id="hid_113">
+        <name>
+          <text>hid_113</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4e03016e-7ed5-4ad8-94e0-3f754fbec146"/>
+      </transition>
+      <transition id="hid_97">
+        <name>
+          <text>hid_97</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="4cea65a4-798e-4a5d-99bc-19af5ec65fdb"/>
+      </transition>
+      <transition id="hid_85">
+        <name>
+          <text>hid_85</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="37b4826d-2766-4b23-b57d-6def2ef7dfe1"/>
       </transition>
       <transition id="hid_66">
         <name>
           <text>hid_66</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b25afe45-d749-4157-8aab-710087208dda"/>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e14d62ab-6dc6-4134-b9dc-145a0376721a"/>
+      </transition>
+      <transition id="W_Call after offers">
+        <name>
+          <text>W_Call after offers</text>
+        </name>
+      </transition>
+      <transition id="A_Concept">
+        <name>
+          <text>A_Concept</text>
+        </name>
+      </transition>
+      <transition id="A_Incomplete">
+        <name>
+          <text>A_Incomplete</text>
+        </name>
+      </transition>
+      <transition id="hid_80">
+        <name>
+          <text>hid_80</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="782c85f5-0a5a-42df-b4e6-8d043afb4187"/>
+      </transition>
+      <transition id="hid_105">
+        <name>
+          <text>hid_105</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="293459ef-d849-46e7-9611-06af4fcd4061"/>
+      </transition>
+      <transition id="hid_72">
+        <name>
+          <text>hid_72</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="45b7d06f-cd1b-48a4-9fdf-6174391bbab9"/>
+      </transition>
+      <transition id="hid_79">
+        <name>
+          <text>hid_79</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="7fff270a-8203-40f8-88af-3a31fd1ab321"/>
+      </transition>
+      <transition id="hid_90">
+        <name>
+          <text>hid_90</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8778ce0b-f91a-4447-91cf-345dbae87935"/>
+      </transition>
+      <transition id="hid_102">
+        <name>
+          <text>hid_102</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="248e3f19-b2f0-4302-9b70-68b41371c376"/>
+      </transition>
+      <transition id="A_Denied">
+        <name>
+          <text>A_Denied</text>
+        </name>
+      </transition>
+      <transition id="O_Accepted">
+        <name>
+          <text>O_Accepted</text>
+        </name>
+      </transition>
+      <transition id="hid_8">
+        <name>
+          <text>hid_8</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="32e834bc-4725-481e-9d0e-acc8c1c2ce36"/>
+      </transition>
+      <transition id="W_Personal Loan collection">
+        <name>
+          <text>W_Personal Loan collection</text>
+        </name>
+      </transition>
+      <transition id="hid_67">
+        <name>
+          <text>hid_67</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="89ee40fc-6482-44e4-bf36-df277ed49ecb"/>
+      </transition>
+      <transition id="hid_96">
+        <name>
+          <text>hid_96</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="add95ec2-b78e-4f1c-af95-6fd313855eef"/>
+      </transition>
+      <transition id="hid_56">
+        <name>
+          <text>hid_56</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="90dbaf2b-3418-41bd-9abd-4d0c7cdf8768"/>
+      </transition>
+      <transition id="hid_92">
+        <name>
+          <text>hid_92</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3051e2af-e73e-42ac-977e-76b70922976e"/>
       </transition>
       <transition id="hid_82">
         <name>
           <text>hid_82</text>
         </name>
-        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b531a839-feff-4a1a-9adb-c00e32a1e57f"/>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6f2d0078-c4e9-4fb8-83f7-44732743b230"/>
       </transition>
-      <arc id="5766526976" source="hid_78" target="pre_W_Complete application"/>
-      <arc id="5779591184" source="splace_in_O_Refused_O_Refused" target="O_Refused"/>
-      <arc id="5766516752" source="intplace_W_Validate application" target="hid_101"/>
-      <arc id="5779589168" source="A_Pending" target="pre_W_Call incomplete files"/>
-      <arc id="5732173872" source="O_Created" target="intplace_O_Created"/>
-      <arc id="5766514736" source="intplace_O_Refused" target="hid_96"/>
-      <arc id="5701904448" source="pre_W_Validate application" target="W_Validate application"/>
-      <arc id="5779587152" source="hid_106" target="pre_W_Validate application"/>
-      <arc id="5766520928" source="hid_109" target="splace_in_O_Sent (mail and online)_O_Sent (mail and online)"/>
-      <arc id="5779593344" source="intplace_A_Create Application" target="A_Submitted"/>
-      <arc id="5732178048" source="intplace_W_Call after offers" target="hid_64"/>
-      <arc id="5766518912" source="intplace_A_Validating" target="hid_105"/>
-      <arc id="5732176032" source="intplace_O_Cancelled" target="hid_58"/>
-      <arc id="5779591328" source="splace_in_O_Sent (mail and online)_O_Sent (mail and online)" target="O_Sent (mail and online)"/>
-      <arc id="5779589312" source="hid_84" target="pre_W_Complete application"/>
-      <arc id="5701896384" source="pre_W_Complete application" target="W_Complete application"/>
-      <arc id="5732174016" source="intplace_O_Created" target="hid_53"/>
-      <arc id="5766514880" source="hid_96" target="splace_in_W_Validate application_O_Refused"/>
-      <arc id="5732182224" source="W_Shortened completion " target="intplace_W_Shortened completion "/>
-      <arc id="5766523088" source="intplace_O_Sent (online only)" target="hid_114"/>
-      <arc id="5766512864" source="W_Handle leads" target="intplace_W_Handle leads"/>
-      <arc id="5779587296" source="hid_88" target="pre_W_Complete application"/>
-      <arc id="4610040048" source="splace_in_O_Cancelled_A_Cancelled" target="hid_8"/>
-      <arc id="5766521072" source="hid_109" target="splace_in_W_Complete application_O_Sent (mail and online)"/>
-      <arc id="5779593488" source="intplace_W_Call incomplete files" target="A_Incomplete"/>
-      <arc id="5732186400" source="intplace_A_Concept" target="hid_88"/>
-      <arc id="5766527264" source="hid_92" target="pre_W_Complete application"/>
-      <arc id="5779591472" source="intplace_O_Created" target="O_Sent (mail and online)"/>
-      <arc id="5766517040" source="intplace_W_Validate application" target="hid_102"/>
-      <arc id="5732184384" source="intplace_W_Complete application" target="hid_82"/>
-      <arc id="5766525248" source="intplace_W_Personal Loan collection" target="hid_119"/>
-      <arc id="5779589456" source="hid_56" target="pre_W_Call after offers"/>
-      <arc id="5732182368" source="intplace_W_Shortened completion " target="hid_76"/>
-      <arc id="5766513008" source="intplace_W_Handle leads" target="hid_92"/>
-      <arc id="5779587440" source="hid_76" target="pre_A_Accepted"/>
-      <arc id="5732180352" source="intplace_W_Call incomplete files" target="hid_71"/>
-      <arc id="5766521216" source="intplace_O_Sent (mail and online)" target="hid_110"/>
-      <arc id="5766519200" source="intplace_A_Validating" target="hid_106"/>
-      <arc id="5779593632" source="intplace_W_Validate application" target="A_Denied"/>
-      <arc id="5701900704" source="source0" target="A_Create Application"/>
-      <arc id="5732178336" source="intplace_W_Call after offers" target="hid_65"/>
-      <arc id="5766527408" source="hid_71" target="pre_O_Cancelled"/>
-      <arc id="4610036160" source="splace_in_W_Call after offers_O_Sent (mail and online)" target="hid_12"/>
-      <arc id="5732176320" source="intplace_O_Cancelled" target="hid_59"/>
-      <arc id="5779591616" source="intplace_W_Personal Loan collection" target="W_Personal Loan collection"/>
-      <arc id="5766525392" source="hid_119" target="sink0"/>
-      <arc id="5779589600" source="hid_90" target="pre_W_Complete application"/>
-      <arc id="5766515168" source="intplace_O_Refused" target="hid_97"/>
-      <arc id="5779587584" source="hid_105" target="pre_O_Returned"/>
-      <arc id="4610040336" source="pre_W_Shortened completion " target="W_Shortened completion "/>
-      <arc id="5766521360" source="hid_110" target="splace_in_W_Call after offers_O_Sent (mail and online)"/>
-      <arc id="5732186688" source="intplace_A_Concept" target="hid_89"/>
-      <arc id="5766527552" source="hid_107" target="pre_W_Call incomplete files"/>
-      <arc id="5766517328" source="intplace_W_Validate application" target="hid_103"/>
-      <arc id="5779591760" source="intplace_W_Call after offers" target="A_Complete"/>
-      <arc id="5732176464" source="hid_59" target="sink0"/>
-      <arc id="5766525536" source="hid_113" target="pre_O_Returned"/>
-      <arc id="5779589744" source="hid_101" target="pre_O_Cancelled"/>
-      <arc id="5766515312" source="hid_97" target="splace_in_W_Validate application_O_Refused"/>
-      <arc id="5732182656" source="intplace_W_Shortened completion " target="hid_77"/>
-      <arc id="5766523520" source="intplace_O_Sent (online only)" target="hid_115"/>
-      <arc id="5779587728" source="hid_53" target="pre_O_Cancelled"/>
-      <arc id="5766513296" source="intplace_W_Handle leads" target="hid_93"/>
-      <arc id="5732180640" source="intplace_W_Call incomplete files" target="hid_72"/>
-      <arc id="5766521504" source="hid_110" target="splace_in_W_Complete application_O_Sent (mail and online)"/>
-      <arc id="5657776816" source="pre_O_Created" target="O_Created"/>
-      <arc id="5732178624" source="intplace_W_Call after offers" target="hid_66"/>
-      <arc id="5701909200" source="pre_O_Returned" target="O_Returned"/>
-      <arc id="5766527696" source="hid_64" target="pre_W_Shortened completion "/>
-      <arc id="4610036448" source="splace_in_O_Cancelled_O_Cancelled" target="hid_8"/>
-      <arc id="5779591904" source="intplace_O_Created" target="O_Sent (online only)"/>
-      <arc id="5766517472" source="hid_103" target="sink0"/>
-      <arc id="5766525680" source="hid_79" target="pre_W_Shortened completion "/>
-      <arc id="5779589888" source="hid_102" target="pre_W_Validate application"/>
-      <arc id="5766515456" source="hid_97" target="splace_in_O_Refused_O_Refused"/>
-      <arc id="5766523664" source="hid_115" target="sink0"/>
-      <arc id="5779587872" source="hid_74" target="pre_W_Call after offers"/>
-      <arc id="5766521648" source="intplace_O_Sent (mail and online)" target="hid_111"/>
-      <arc id="5732178768" source="hid_66" target="sink0"/>
-      <arc id="5766519632" source="O_Returned" target="intplace_O_Returned"/>
-      <arc id="5766527840" source="hid_93" target="pre_W_Handle leads"/>
-      <arc id="5732176752" source="W_Call after offers" target="intplace_W_Call after offers"/>
-      <arc id="5779592048" source="intplace_A_Concept" target="hid_1"/>
-      <arc id="5701907328" source="pre_A_Pending" target="A_Pending"/>
-      <arc id="5732184960" source="intplace_W_Complete application" target="hid_84"/>
-      <arc id="5766525824" source="hid_89" target="pre_W_Shortened completion "/>
-      <arc id="5271980944" source="hid_1" target="pre_A_Accepted"/>
-      <arc id="5539492752" source="pre_O_Cancelled" target="O_Cancelled"/>
-      <arc id="5732182944" source="intplace_W_Shortened completion " target="hid_78"/>
-      <arc id="5779588016" source="hid_72" target="pre_W_Call incomplete files"/>
-      <arc id="5732180928" source="intplace_W_Call incomplete files" target="hid_73"/>
-      <arc id="5766521792" source="hid_111" target="splace_in_W_Call after offers_O_Sent (mail and online)"/>
-      <arc id="5701901280" source="pre_W_Handle leads" target="W_Handle leads"/>
-      <arc id="5766519776" source="intplace_O_Returned" target="hid_107"/>
-      <arc id="5732187120" source="A_Create Application" target="intplace_A_Create Application"/>
-      <arc id="5732176896" source="intplace_W_Call after offers" target="hid_60"/>
-      <arc id="4610044944" source="hid_12" target="pre_W_Call after offers"/>
-      <arc id="5766525968" source="hid_96" target="pre_W_Call incomplete files"/>
-      <arc id="5732174880" source="A_Cancelled" target="splace_in_O_Cancelled_A_Cancelled"/>
-      <arc id="5766515744" source="W_Validate application" target="intplace_W_Validate application"/>
-      <arc id="5766523952" source="W_Assess potential fraud" target="intplace_W_Assess potential fraud"/>
-      <arc id="5779588160" source="hid_85" target="pre_W_Shortened completion "/>
-      <arc id="5766513728" source="A_Denied" target="intplace_A_Denied"/>
-      <arc id="5732181072" source="hid_73" target="sink0"/>
-      <arc id="5732179056" source="W_Call incomplete files" target="intplace_W_Call incomplete files"/>
-      <arc id="5732187264" source="intplace_A_Create Application" target="hid_90"/>
-      <arc id="5766528128" source="hid_111" target="pre_A_Cancelled"/>
-      <arc id="5779592336" source="intplace_W_Validate application" target="O_Accepted"/>
-      <arc id="5732185248" source="intplace_W_Complete application" target="hid_85"/>
-      <arc id="5766526112" source="A_Submitted" target="pre_W_Handle leads"/>
-      <arc id="5779590320" source="intplace_O_Cancelled" target="hid_3"/>
-      <arc id="5701905600" source="splace_in_W_Validate application_O_Refused" target="hid_45"/>
-      <arc id="5732183232" source="intplace_W_Shortened completion " target="hid_79"/>
-      <arc id="5779588304" source="hid_58" target="pre_W_Call incomplete files"/>
-      <arc id="5766522080" source="intplace_O_Sent (mail and online)" target="hid_112"/>
-      <arc id="4609797360" source="pre_A_Accepted" target="A_Accepted"/>
-      <arc id="5732179200" source="intplace_W_Call incomplete files" target="hid_67"/>
-      <arc id="5766528272" source="hid_77" target="pre_W_Call after offers"/>
-      <arc id="5779592480" source="intplace_W_Assess potential fraud" target="W_Assess potential fraud"/>
-      <arc id="5766526256" source="hid_67" target="pre_A_Cancelled"/>
-      <arc id="5701897536" source="splace_in_W_Complete application_O_Sent (mail and online)" target="hid_32"/>
-      <arc id="5732175168" source="O_Cancelled" target="intplace_O_Cancelled"/>
-      <arc id="5657777488" source="pre_A_Cancelled" target="A_Cancelled"/>
-      <arc id="5701905744" source="hid_45" target="pre_W_Validate application"/>
-      <arc id="5779588448" source="hid_75" target="pre_W_Shortened completion "/>
-      <arc id="5732181360" source="A_Complete" target="intplace_A_Complete"/>
-      <arc id="5766522224" source="hid_112" target="sink0"/>
-      <arc id="4609828224" source="hid_3" target="pre_O_Create Offer"/>
-      <arc id="5766520208" source="intplace_O_Returned" target="hid_108"/>
-      <arc id="5766528416" source="hid_65" target="pre_W_Validate application"/>
-      <arc id="5701899696" source="pre_A_Concept" target="A_Concept"/>
-      <arc id="5779592624" source="intplace_W_Complete application" target="hid_1"/>
-      <arc id="5732185536" source="intplace_W_Complete application" target="hid_86"/>
-      <arc id="5766526400" source="hid_82" target="pre_A_Concept"/>
-      <arc id="5779590608" source="intplace_W_Call incomplete files" target="O_Accepted"/>
-      <arc id="5701897680" source="hid_32" target="pre_W_Complete application"/>
-      <arc id="5732175312" source="intplace_O_Cancelled" target="hid_56"/>
-      <arc id="5732183520" source="intplace_W_Shortened completion " target="hid_80"/>
-      <arc id="5766524384" source="intplace_W_Assess potential fraud" target="hid_117"/>
-      <arc id="5779588592" source="hid_60" target="pre_A_Cancelled"/>
-      <arc id="5766514160" source="intplace_A_Denied" target="hid_95"/>
-      <arc id="5732181504" source="intplace_A_Complete" target="hid_74"/>
-      <arc id="5766520352" source="hid_108" target="sink0"/>
-      <arc id="5766528560" source="hid_114" target="pre_W_Complete application"/>
-      <arc id="5766518336" source="O_Accepted" target="pre_A_Pending"/>
-      <arc id="5732185680" source="hid_86" target="sink0"/>
-      <arc id="5766526544" source="A_Incomplete" target="pre_W_Call incomplete files"/>
-      <arc id="5779590752" source="intplace_W_Complete application" target="hid_12"/>
-      <arc id="5732183664" source="hid_80" target="sink0"/>
-      <arc id="5766524528" source="hid_117" target="sink0"/>
-      <arc id="5779588736" source="hid_90" target="pre_A_Concept"/>
-      <arc id="5766514304" source="hid_95" target="sink0"/>
-      <arc id="5766522512" source="O_Sent (online only)" target="intplace_O_Sent (online only)"/>
-      <arc id="4609828496" source="pre_O_Create Offer" target="O_Create Offer"/>
-      <arc id="5766528704" source="A_Accepted" target="pre_O_Create Offer"/>
-      <arc id="5779592912" source="intplace_W_Call incomplete files" target="A_Denied"/>
-      <arc id="5766526688" source="hid_107" target="pre_W_Validate application"/>
-      <arc id="5779590896" source="intplace_W_Validate application" target="A_Validating"/>
-      <arc id="5732175600" source="hid_56" target="splace_in_O_Cancelled_O_Cancelled"/>
-      <arc id="5779588880" source="hid_113" target="pre_W_Call incomplete files"/>
-      <arc id="5732173584" source="O_Create Offer" target="pre_O_Created"/>
-      <arc id="5732181792" source="intplace_A_Complete" target="hid_75"/>
-      <arc id="5766522656" source="intplace_O_Sent (online only)" target="hid_113"/>
-      <arc id="5766520640" source="O_Sent (mail and online)" target="intplace_O_Sent (mail and online)"/>
-      <arc id="5766528848" source="hid_63" target="pre_W_Call after offers"/>
-      <arc id="5779593056" source="intplace_W_Call after offers" target="hid_3"/>
-      <arc id="5732177760" source="intplace_W_Call after offers" target="hid_63"/>
-      <arc id="5732185968" source="A_Concept" target="intplace_A_Concept"/>
-      <arc id="5766526832" source="hid_114" target="pre_W_Call after offers"/>
-      <arc id="5766524816" source="W_Personal Loan collection" target="intplace_W_Personal Loan collection"/>
-      <arc id="4610043792" source="pre_W_Call incomplete files" target="W_Call incomplete files"/>
-      <arc id="5732183952" source="W_Complete application" target="intplace_W_Complete application"/>
-      <arc id="5779589024" source="A_Pending" target="pre_W_Validate application"/>
-      <arc id="5766514592" source="O_Refused" target="intplace_O_Refused"/>
-      <arc id="4610041776" source="hid_8" target="pre_O_Cancelled"/>
-      <arc id="5766520784" source="intplace_O_Sent (mail and online)" target="hid_109"/>
-      <arc id="4610037744" source="pre_W_Call after offers" target="W_Call after offers"/>
-      <arc id="5779593200" source="intplace_A_Denied" target="O_Refused"/>
-      <arc id="5766518768" source="A_Validating" target="intplace_A_Validating"/>
+      <transition id="hid_77">
+        <name>
+          <text>hid_77</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="ad517b53-09f2-4f2f-ba69-57c86e3bc28b"/>
+      </transition>
+      <transition id="O_Create Offer">
+        <name>
+          <text>O_Create Offer</text>
+        </name>
+      </transition>
+      <transition id="O_Cancelled">
+        <name>
+          <text>O_Cancelled</text>
+        </name>
+      </transition>
+      <transition id="W_Shortened completion ">
+        <name>
+          <text>W_Shortened completion </text>
+        </name>
+      </transition>
+      <transition id="W_Validate application">
+        <name>
+          <text>W_Validate application</text>
+        </name>
+      </transition>
+      <transition id="hid_45">
+        <name>
+          <text>hid_45</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="27657ba9-f33d-43ea-a85b-7b452cf8764d"/>
+      </transition>
+      <transition id="W_Assess potential fraud">
+        <name>
+          <text>W_Assess potential fraud</text>
+        </name>
+      </transition>
+      <transition id="hid_86">
+        <name>
+          <text>hid_86</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f0b105ef-bd67-4c71-b3e1-134350a0e281"/>
+      </transition>
+      <transition id="hid_93">
+        <name>
+          <text>hid_93</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1165e96a-a855-45b6-bc4f-f68ac50ee5ee"/>
+      </transition>
+      <transition id="hid_115">
+        <name>
+          <text>hid_115</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="82ec7d45-89ab-462f-a285-2cdeac617294"/>
+      </transition>
+      <transition id="hid_1">
+        <name>
+          <text>hid_1</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="16905659-aa4c-4642-8ea7-7bdd5004fbe1"/>
+      </transition>
+      <transition id="hid_65">
+        <name>
+          <text>hid_65</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6a879925-c7f9-4fe6-87a3-c1f204db8e18"/>
+      </transition>
+      <transition id="hid_64">
+        <name>
+          <text>hid_64</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="c3f963c1-938f-44bc-8d7a-cfc1446763e1"/>
+      </transition>
+      <transition id="hid_58">
+        <name>
+          <text>hid_58</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1df697f3-d1c3-40bd-acfd-4840e49d325d"/>
+      </transition>
+      <transition id="hid_89">
+        <name>
+          <text>hid_89</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="400a44fa-0871-488f-8257-fe6c29478202"/>
+      </transition>
+      <transition id="hid_74">
+        <name>
+          <text>hid_74</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d75e243b-565c-47e8-8c2e-b2d77ce3e877"/>
+      </transition>
+      <transition id="hid_101">
+        <name>
+          <text>hid_101</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="97c11044-c875-4e80-9651-68095d31643b"/>
+      </transition>
+      <transition id="W_Handle leads">
+        <name>
+          <text>W_Handle leads</text>
+        </name>
+      </transition>
+      <transition id="hid_53">
+        <name>
+          <text>hid_53</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2c628890-fd0d-4519-b62e-a9fcf21a7f30"/>
+      </transition>
+      <transition id="hid_76">
+        <name>
+          <text>hid_76</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a96716d6-484d-4d5e-9d2f-d1973d011cbc"/>
+      </transition>
+      <transition id="hid_84">
+        <name>
+          <text>hid_84</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="cbd759f9-805f-4707-bfde-5712356d9dc3"/>
+      </transition>
+      <transition id="hid_111">
+        <name>
+          <text>hid_111</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="95c89612-6889-4080-9e97-20a77774b6fe"/>
+      </transition>
+      <transition id="O_Sent (online only)">
+        <name>
+          <text>O_Sent (online only)</text>
+        </name>
+      </transition>
+      <transition id="hid_3">
+        <name>
+          <text>hid_3</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8e3c5732-dda4-45fe-9096-b67613aef30a"/>
+      </transition>
+      <transition id="A_Cancelled">
+        <name>
+          <text>A_Cancelled</text>
+        </name>
+      </transition>
+      <transition id="W_Complete application">
+        <name>
+          <text>W_Complete application</text>
+        </name>
+      </transition>
+      <transition id="A_Validating">
+        <name>
+          <text>A_Validating</text>
+        </name>
+      </transition>
+      <transition id="hid_112">
+        <name>
+          <text>hid_112</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="9546d612-1f9b-4bc1-8ed2-dfabc9e5d183"/>
+      </transition>
+      <transition id="hid_63">
+        <name>
+          <text>hid_63</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="49a2a24f-8256-4a0d-97eb-9ba59eead0aa"/>
+      </transition>
+      <transition id="hid_73">
+        <name>
+          <text>hid_73</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="23dc94db-2be9-466e-b16f-fd4d4ba4402c"/>
+      </transition>
+      <transition id="hid_88">
+        <name>
+          <text>hid_88</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="41577283-af08-4e5d-a507-66be08052d4b"/>
+      </transition>
+      <transition id="hid_108">
+        <name>
+          <text>hid_108</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="95fcaff7-fc11-425f-9026-03a443218ca7"/>
+      </transition>
+      <arc id="4838744080" source="O_Cancelled" target="intplace_O_Cancelled"/>
+      <arc id="4839487504" source="O_Accepted" target="pre_A_Pending"/>
+      <arc id="4838504528" source="intplace_W_Shortened completion " target="hid_80"/>
+      <arc id="4838592592" source="intplace_W_Shortened completion " target="hid_79"/>
+      <arc id="4839364688" source="hid_85" target="pre_W_Shortened completion "/>
+      <arc id="4838170704" source="pre_A_Cancelled" target="A_Cancelled"/>
+      <arc id="4839084112" source="pre_A_Concept" target="A_Concept"/>
+      <arc id="4839512144" source="hid_110" target="splace_in_W_Call after offers_O_Sent (mail and online)"/>
+      <arc id="4839190672" source="intplace_O_Refused" target="hid_96"/>
+      <arc id="4839192720" source="A_Denied" target="intplace_A_Denied"/>
+      <arc id="4838654096" source="intplace_W_Call after offers" target="hid_64"/>
+      <arc id="4838895760" source="hid_114" target="pre_W_Complete application"/>
+      <arc id="4839359824" source="hid_90" target="pre_W_Complete application"/>
+      <arc id="4839178448" source="hid_96" target="splace_in_W_Validate application_O_Refused"/>
+      <arc id="4838744272" source="intplace_O_Cancelled" target="hid_56"/>
+      <arc id="4839188688" source="intplace_W_Handle leads" target="hid_93"/>
+      <arc id="4839373072" source="hid_115" target="sink0"/>
+      <arc id="4839008528" source="intplace_O_Created" target="O_Sent (online only)"/>
+      <arc id="4838402320" source="pre_W_Call after offers" target="W_Call after offers"/>
+      <arc id="4838895888" source="hid_65" target="pre_W_Validate application"/>
+      <arc id="4838883600" source="hid_90" target="pre_A_Concept"/>
+      <arc id="4839006480" source="intplace_A_Denied" target="O_Refused"/>
+      <arc id="4838887696" source="A_Pending" target="pre_W_Validate application"/>
+      <arc id="4839004432" source="intplace_A_Create Application" target="A_Submitted"/>
+      <arc id="4839369040" source="intplace_O_Sent (online only)" target="hid_115"/>
+      <arc id="4839094608" source="pre_W_Handle leads" target="W_Handle leads"/>
+      <arc id="4838893904" source="hid_96" target="pre_W_Call incomplete files"/>
+      <arc id="4838762832" source="hid_32" target="pre_W_Complete application"/>
+      <arc id="4839000400" source="intplace_W_Validate application" target="A_Validating"/>
+      <arc id="4839483600" source="hid_103" target="sink0"/>
+      <arc id="4838742352" source="O_Create Offer" target="pre_O_Created"/>
+      <arc id="4838885776" source="hid_113" target="pre_O_Returned"/>
+      <arc id="4838777232" source="intplace_W_Call after offers" target="hid_63"/>
+      <arc id="4838599056" source="intplace_W_Call incomplete files" target="hid_73"/>
+      <arc id="4839188880" source="hid_95" target="sink0"/>
+      <arc id="4838795664" source="pre_O_Create Offer" target="O_Create Offer"/>
+      <arc id="4839002512" source="intplace_W_Call incomplete files" target="O_Accepted"/>
+      <arc id="4838588496" source="intplace_W_Shortened completion " target="hid_76"/>
+      <arc id="4838654032" source="intplace_W_Call incomplete files" target="hid_71"/>
+      <arc id="4838888912" source="A_Incomplete" target="pre_W_Call incomplete files"/>
+      <arc id="4838711760" source="A_Create Application" target="intplace_A_Create Application"/>
+      <arc id="4839514576" source="hid_111" target="splace_in_W_Call after offers_O_Sent (mail and online)"/>
+      <arc id="4839369168" source="hid_117" target="sink0"/>
+      <arc id="4838896080" source="hid_77" target="pre_W_Call after offers"/>
+      <arc id="4838257104" source="hid_88" target="pre_W_Complete application"/>
+      <arc id="4838898128" source="hid_74" target="pre_W_Call after offers"/>
+      <arc id="4838883792" source="hid_63" target="pre_W_Call after offers"/>
+      <arc id="4838711440" source="intplace_A_Create Application" target="hid_90"/>
+      <arc id="4839284176" source="hid_45" target="pre_W_Validate application"/>
+      <arc id="4838556176" source="splace_in_W_Call after offers_O_Sent (mail and online)" target="hid_12"/>
+      <arc id="4838740496" source="O_Created" target="intplace_O_Created"/>
+      <arc id="4839510544" source="hid_109" target="splace_in_O_Sent (mail and online)_O_Sent (mail and online)"/>
+      <arc id="4839516688" source="intplace_O_Returned" target="hid_108"/>
+      <arc id="4838593104" source="intplace_W_Shortened completion " target="hid_78"/>
+      <arc id="4838396496" source="splace_in_O_Cancelled_A_Cancelled" target="hid_8"/>
+      <arc id="4838892112" source="hid_111" target="pre_A_Cancelled"/>
+      <arc id="4839363152" source="hid_101" target="pre_O_Cancelled"/>
+      <arc id="4839479888" source="intplace_A_Validating" target="hid_106"/>
+      <arc id="4838599248" source="W_Shortened completion " target="intplace_W_Shortened completion "/>
+      <arc id="4838894160" source="hid_105" target="pre_O_Returned"/>
+      <arc id="4839180944" source="intplace_O_Refused" target="hid_97"/>
+      <arc id="4839010960" source="intplace_W_Validate application" target="A_Denied"/>
+      <arc id="4839372944" source="W_Assess potential fraud" target="intplace_W_Assess potential fraud"/>
+      <arc id="4838789840" source="hid_3" target="pre_O_Create Offer"/>
+      <arc id="4838503120" source="intplace_W_Complete application" target="hid_82"/>
+      <arc id="4838894288" source="A_Submitted" target="pre_W_Handle leads"/>
+      <arc id="4839516240" source="O_Sent (mail and online)" target="intplace_O_Sent (mail and online)"/>
+      <arc id="4839516944" source="O_Sent (online only)" target="intplace_O_Sent (online only)"/>
+      <arc id="4838785808" source="hid_1" target="pre_A_Accepted"/>
+      <arc id="4838886160" source="hid_60" target="pre_A_Cancelled"/>
+      <arc id="4839508752" source="intplace_O_Sent (mail and online)" target="hid_109"/>
+      <arc id="4838601552" source="hid_73" target="sink0"/>
+      <arc id="4838888272" source="hid_114" target="pre_W_Call after offers"/>
+      <arc id="4839005008" source="intplace_W_Assess potential fraud" target="W_Assess potential fraud"/>
+      <arc id="4839011152" source="intplace_W_Call after offers" target="A_Complete"/>
+      <arc id="4839510160" source="hid_109" target="splace_in_W_Complete application_O_Sent (mail and online)"/>
+      <arc id="4839414096" source="pre_W_Validate application" target="W_Validate application"/>
+      <arc id="4839479632" source="intplace_W_Validate application" target="hid_102"/>
+      <arc id="4839519120" source="intplace_O_Sent (mail and online)" target="hid_111"/>
+      <arc id="4839361424" source="A_Accepted" target="pre_O_Create Offer"/>
+      <arc id="4838890384" source="hid_78" target="pre_W_Complete application"/>
+      <arc id="4838894480" source="hid_75" target="pre_W_Shortened completion "/>
+      <arc id="4839517072" source="hid_108" target="sink0"/>
+      <arc id="4839365520" source="W_Personal Loan collection" target="intplace_W_Personal Loan collection"/>
+      <arc id="4838503312" source="A_Concept" target="intplace_A_Concept"/>
+      <arc id="4838705424" source="intplace_W_Handle leads" target="hid_92"/>
+      <arc id="4838663120" source="W_Call incomplete files" target="intplace_W_Call incomplete files"/>
+      <arc id="4838603728" source="intplace_A_Complete" target="hid_74"/>
+      <arc id="4838769616" source="hid_59" target="sink0"/>
+      <arc id="4838491088" source="hid_86" target="sink0"/>
+      <arc id="4838591440" source="intplace_W_Shortened completion " target="hid_77"/>
+      <arc id="4838740944" source="A_Cancelled" target="splace_in_O_Cancelled_A_Cancelled"/>
+      <arc id="4838783184" source="W_Call after offers" target="intplace_W_Call after offers"/>
+      <arc id="4838493200" source="intplace_W_Complete application" target="hid_86"/>
+      <arc id="4839511056" source="intplace_O_Sent (online only)" target="hid_113"/>
+      <arc id="4839363600" source="hid_53" target="pre_O_Cancelled"/>
+      <arc id="4839368144" source="intplace_W_Personal Loan collection" target="hid_119"/>
+      <arc id="4839005264" source="splace_in_O_Refused_O_Refused" target="O_Refused"/>
+      <arc id="4839185488" source="intplace_A_Denied" target="hid_95"/>
+      <arc id="4838597712" source="A_Complete" target="intplace_A_Complete"/>
+      <arc id="4838712400" source="intplace_A_Concept" target="hid_88"/>
+      <arc id="4839156816" source="pre_O_Returned" target="O_Returned"/>
+      <arc id="4839519312" source="intplace_O_Sent (mail and online)" target="hid_112"/>
+      <arc id="4839179344" source="hid_97" target="splace_in_W_Validate application_O_Refused"/>
+      <arc id="4839013456" source="intplace_A_Concept" target="hid_1"/>
+      <arc id="4838565008" source="pre_W_Call incomplete files" target="W_Call incomplete files"/>
+      <arc id="4838898832" source="hid_84" target="pre_W_Complete application"/>
+      <arc id="4839181456" source="hid_97" target="splace_in_O_Refused_O_Refused"/>
+      <arc id="4839009424" source="intplace_O_Created" target="O_Sent (mail and online)"/>
+      <arc id="4838659280" source="intplace_W_Call after offers" target="hid_66"/>
+      <arc id="4838393040" source="hid_8" target="pre_O_Cancelled"/>
+      <arc id="4838894800" source="hid_56" target="pre_W_Call after offers"/>
+      <arc id="4838896848" source="hid_82" target="pre_A_Concept"/>
+      <arc id="4839488720" source="O_Returned" target="intplace_O_Returned"/>
+      <arc id="4838599952" source="intplace_A_Complete" target="hid_75"/>
+      <arc id="4838890768" source="hid_72" target="pre_W_Call incomplete files"/>
+      <arc id="4839511312" source="intplace_O_Sent (mail and online)" target="hid_110"/>
+      <arc id="4838247568" source="hid_107" target="pre_W_Call incomplete files"/>
+      <arc id="4839361680" source="hid_64" target="pre_W_Shortened completion "/>
+      <arc id="4839478608" source="intplace_A_Validating" target="hid_105"/>
+      <arc id="4838888784" source="hid_71" target="pre_O_Cancelled"/>
+      <arc id="4838892880" source="hid_79" target="pre_W_Shortened completion "/>
+      <arc id="4830944592" source="hid_93" target="pre_W_Handle leads"/>
+      <arc id="4838629392" source="hid_92" target="pre_W_Complete application"/>
+      <arc id="4838645136" source="pre_W_Complete application" target="W_Complete application"/>
+      <arc id="4838759824" source="splace_in_W_Complete application_O_Sent (mail and online)" target="hid_32"/>
+      <arc id="4838710672" source="intplace_A_Concept" target="hid_89"/>
+      <arc id="4839363984" source="hid_76" target="pre_A_Accepted"/>
+      <arc id="4838883408" source="hid_67" target="pre_A_Cancelled"/>
+      <arc id="4838719376" source="W_Handle leads" target="intplace_W_Handle leads"/>
+      <arc id="4838661584" source="hid_66" target="sink0"/>
+      <arc id="4839003600" source="intplace_W_Complete application" target="hid_1"/>
+      <arc id="4838780368" source="intplace_O_Cancelled" target="hid_58"/>
+      <arc id="4838667728" source="intplace_W_Call incomplete files" target="hid_67"/>
+      <arc id="4838895632" source="hid_58" target="pre_W_Call incomplete files"/>
+      <arc id="4838751696" source="intplace_O_Created" target="hid_53"/>
+      <arc id="4839005648" source="intplace_O_Cancelled" target="hid_3"/>
+      <arc id="4838899152" source="hid_106" target="pre_W_Validate application"/>
+      <arc id="4839181776" source="O_Refused" target="intplace_O_Refused"/>
+      <arc id="4839363344" source="intplace_O_Sent (online only)" target="hid_114"/>
+      <arc id="4839011856" source="intplace_W_Personal Loan collection" target="W_Personal Loan collection"/>
+      <arc id="4836298256" source="pre_A_Accepted" target="A_Accepted"/>
+      <arc id="4838407696" source="splace_in_O_Cancelled_O_Cancelled" target="hid_8"/>
+      <arc id="4839007760" source="intplace_W_Complete application" target="hid_12"/>
+      <arc id="4838741520" source="hid_56" target="splace_in_O_Cancelled_O_Cancelled"/>
+      <arc id="4838497872" source="hid_80" target="sink0"/>
+      <arc id="4838499920" source="intplace_W_Complete application" target="hid_85"/>
+      <arc id="4839013968" source="splace_in_O_Sent (mail and online)_O_Sent (mail and online)" target="O_Sent (mail and online)"/>
+      <arc id="4838491728" source="W_Complete application" target="intplace_W_Complete application"/>
+      <arc id="4838893200" source="hid_113" target="pre_W_Call incomplete files"/>
+      <arc id="4839012496" source="intplace_W_Call after offers" target="hid_3"/>
+      <arc id="4838659728" source="intplace_W_Call after offers" target="hid_65"/>
+      <arc id="4838889104" source="intplace_W_Call incomplete files" target="A_Denied"/>
+      <arc id="4838784720" source="intplace_O_Cancelled" target="hid_59"/>
+      <arc id="4838596304" source="intplace_W_Call incomplete files" target="hid_72"/>
+      <arc id="4839091984" source="source0" target="A_Create Application"/>
+      <arc id="4838174480" source="pre_O_Cancelled" target="O_Cancelled"/>
+      <arc id="4839278736" source="pre_A_Pending" target="A_Pending"/>
+      <arc id="4838897424" source="hid_102" target="pre_W_Validate application"/>
+      <arc id="4838648208" source="pre_W_Shortened completion " target="W_Shortened completion "/>
+      <arc id="4839358928" source="hid_119" target="sink0"/>
+      <arc id="4839485264" source="A_Validating" target="intplace_A_Validating"/>
+      <arc id="4839282512" source="splace_in_W_Validate application_O_Refused" target="hid_45"/>
+      <arc id="4838889296" source="hid_89" target="pre_W_Shortened completion "/>
+      <arc id="4838896528" source="A_Pending" target="pre_W_Call incomplete files"/>
+      <arc id="4839184272" source="W_Validate application" target="intplace_W_Validate application"/>
+      <arc id="4839514000" source="hid_110" target="splace_in_W_Complete application_O_Sent (mail and online)"/>
+      <arc id="4839483280" source="intplace_W_Validate application" target="hid_103"/>
+      <arc id="4839368592" source="intplace_W_Assess potential fraud" target="hid_117"/>
+      <arc id="4838406032" source="hid_12" target="pre_W_Call after offers"/>
+      <arc id="4838889616" source="hid_107" target="pre_W_Validate application"/>
+      <arc id="4839522256" source="hid_112" target="sink0"/>
+      <arc id="4838782928" source="intplace_W_Call after offers" target="hid_60"/>
+      <arc id="4839477200" source="intplace_W_Validate application" target="hid_101"/>
+      <arc id="4838494160" source="intplace_W_Complete application" target="hid_84"/>
+      <arc id="4839014352" source="intplace_W_Validate application" target="O_Accepted"/>
+      <arc id="4839012560" source="intplace_W_Call incomplete files" target="A_Incomplete"/>
+      <arc id="4838170576" source="pre_O_Created" target="O_Created"/>
+      <arc id="4839188816" source="intplace_O_Returned" target="hid_107"/>
     </page>
     <finalmarkings>
       <marking>

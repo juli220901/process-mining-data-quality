@@ -1,0 +1,32 @@
+[
+  {
+    "log":"clean",
+    "fitness":0.9433024599,
+    "precision":0.6718066753,
+    "generalization":0.9438218649,
+    "simplicity":0.5169491525,
+    "places":42,
+    "transitions":80,
+    "arcs":179
+  },
+  {
+    "log":"noised",
+    "fitness":0.9431028852,
+    "precision":0.4786554552,
+    "generalization":0.7942853882,
+    "simplicity":0.4597014925,
+    "places":252,
+    "transitions":672,
+    "arcs":1467
+  },
+  {
+    "log":"cleaned",
+    "fitness":0.9326163439,
+    "precision":0.6089723184,
+    "generalization":0.8128382878,
+    "simplicity":0.500621118,
+    "places":125,
+    "transitions":278,
+    "arcs":604
+  }
+]
