@@ -1,11 +1,10 @@
 {
   "top_level_cut": "sequence",
-  "note": "sub-logs reconstructed by alphabet projection (exact for a perfect sequence/XOR/parallel cut, approximate under IMf noise filtering)",
+  "note": "sub-logs via alphabet projection (exact for a perfect cut, approximate under IMf)",
   "children": [
     {
       "child": 0,
       "child_root": "A_Create Application",
-      "expr": "A_Create Application",
       "n_activities": 1,
       "activities": [
         "A_Create Application"
@@ -16,7 +15,6 @@
     {
       "child": 1,
       "child_root": "XOR",
-      "expr": "X( tau, 'A_Submitted' )",
       "n_activities": 1,
       "activities": [
         "A_Submitted"
@@ -27,7 +25,6 @@
     {
       "child": 2,
       "child_root": "XOR",
-      "expr": "X( tau, *( 'W_Assess potential fraud', tau ), ->( X( tau, *( 'W_Handle leads', tau ) ), +( 'A_Accepted', 'A_Concept', *( *( ->( 'W_Complete application', X( tau, +( X( tau, *( 'W_Call after offers', t",
       "n_activities": 23,
       "activities": [
         "A_Accepted",

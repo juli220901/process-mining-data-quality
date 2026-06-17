@@ -6,6 +6,13 @@
     "n_start_activities": 1,
     "n_end_activities": 12
   },
+  "noised": {
+    "n_activities": 136,
+    "n_edges": 1460,
+    "sum_edge_frequencies": 1166218,
+    "n_start_activities": 47,
+    "n_end_activities": 61
+  },
   "cleaned": {
     "n_activities": 100,
     "n_edges": 787,
