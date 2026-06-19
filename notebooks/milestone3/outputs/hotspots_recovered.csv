@@ -1,0 +1,6 @@
+place,adjacent_activity,missing,remaining,total
+p_41,"O_Sent (mail and online), O_Sent (online only), τ → A_Denied, A_Incomplete, O_Create Offer, W_Shortened completion , τ",33596,4096,37692
+p_55,"A_Incomplete, τ → O_Accepted",3492,15490,18982
+p_44,"W_Validate application → A_Validating, τ",116,11273,11389
+p_56,O_Accepted → A_Pending,6740,4050,10790
+p_13,τ → A_Accepted,6740,4050,10790

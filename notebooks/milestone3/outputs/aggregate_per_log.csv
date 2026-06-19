@@ -1,0 +1,4 @@
+log,cases,produced,consumed,missing,remaining,overall_fitness,perfect_case_ratio
+clean,31509,2901976,2902137,62168,62007,0.9786,0.0
+noised,28450,2267804,2228002,76786,116588,0.9571,0.0001
+recovered,31509,2728743,2713653,82762,97852,0.9668,0.0001

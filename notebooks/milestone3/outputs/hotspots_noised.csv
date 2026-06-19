@@ -1,0 +1,6 @@
+place,adjacent_activity,missing,remaining,total
+p_41,"O_Sent (mail and online), O_Sent (online only), τ → A_Denied, A_Incomplete, O_Create Offer, W_Shortened completion , τ",41967,924,42891
+p_30,τ → τ,0,16639,16639
+p_16,A_Concept → τ,0,16218,16218
+p_55,"A_Incomplete, τ → O_Accepted",5,15324,15329
+sink,τ → ∅,15165,0,15165
