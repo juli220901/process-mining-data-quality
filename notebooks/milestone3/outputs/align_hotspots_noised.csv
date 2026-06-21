@@ -1,0 +1,6 @@
+activity,model_moves,log_moves,total
+W_Call,0,149157,149157
+Accepted,0,20382,20382
+O_Sent (online only),19022,0,19022
+O_Sent (mail and online),18621,32,18653
+A_Incomplete,0,17571,17571

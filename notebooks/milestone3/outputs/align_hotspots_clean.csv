@@ -1,0 +1,6 @@
+activity,model_moves,log_moves,total
+O_Sent (online only),24894,2,24896
+A_Incomplete,0,22430,22430
+O_Sent (mail and online),22033,88,22121
+O_Cancelled,0,7199,7199
+W_Assess potential fraud,0,2674,2674
