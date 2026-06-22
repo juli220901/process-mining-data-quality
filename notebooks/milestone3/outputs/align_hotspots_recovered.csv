@@ -1,0 +1,6 @@
+activity,model_moves,log_moves,total
+O_Sent (online only),22243,2,22245
+O_Sent (mail and online),20313,68,20381
+A_Incomplete,0,20378,20378
+Verify loan application,0,14445,14445
+Outbound follow-up call,0,13449,13449

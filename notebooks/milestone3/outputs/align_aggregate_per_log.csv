@@ -1,0 +1,4 @@
+log,cases,timeouts,total_cost,worst_case,normalised_fitness,absolute_fitness,perfect_ratio
+clean,31504,5,86393,1233500,0.93,0.9343,0.0
+recovered,31509,0,213062,1232046,0.8271,0.8297,0.0
+noised,28386,64,375405,1106567,0.6607,0.6589,0.0
