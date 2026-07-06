@@ -1,0 +1,6 @@
+log,activity,mean_waiting_sec,mean_processing_sec,total_waiting_sec,n_events
+recovered,O_Cancelled,519259.78501732467,,11074772694.8495,21328
+recovered,A_Cancelled,1356330.480145328,,10508848560.166,7748
+recovered,A_Validating,283452.1001263356,,10239990569.164,36129
+recovered,W_Validate application,582214.4162945034,213611.74719866176,8569031779.0225,14721
+recovered,A_Accepted,124574.41001537489,,4140355091.271,33237

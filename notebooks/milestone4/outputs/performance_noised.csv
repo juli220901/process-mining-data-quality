@@ -1,0 +1,1187 @@
+activity,mean_waiting_sec,mean_processing_sec,total_waiting_sec,n_events
+Cancelled,679415.3551654115,,9923540677.546,14640
+A_Validating,266840.44617796916,,9573434687.527,36001
+A_Cancelled,2004199.0872413209,,9467836488.128,4731
+W_Validate application,527486.0319127563,879780.7546485307,7745077406.575,14698
+O_Create Offer,83578.41783639562,,3325167353.621,39889
+Accepted,129537.45001559447,,2915628924.951,22583
+A_Create Application,888998.2746340223,,2795899573.724,29232
+A_Incomplete,126561.11846422871,,2696004945.525,21359
+O_Accepted,222803.93552769386,,1769954463.832,7962
+Outbound follow-up call,105740.34202375599,,1410999123.965,13377
+Application cancelled,1626425.9336054423,,1195423061.2,739
+A_Accepted,81571.50197080844,,1187599497.193,14613
+W_Complete application,45910.31179656614,533718.6726107909,812887980.67,17736
+A_Denied,217846.36114588706,,760065954.038,3498
+Open new application,2148674.5871821707,,554358043.493,2202
+O_Returned,24380.528373736437,,525790474.908,21616
+Phone call for missing documents,35982.60694090987,,420780605.56700003,11722
+Verify loan application,23608.498459905826,,335925324.586,14274
+Finalize application file,22703.96767917155,,232397813.164,10258
+A_Pending,14344.439777987185,,228334792.386,15965
+A_Concept,7597.774120378007,,221095226.903,29207
+A_Submitted,10804.2929391092,,203520466.094,18929
+Offer accepted by customer,166182.47523352795,,199252787.805,1205
+Create loan offer,61985.456706734,,184096806.419,2974
+W_Call incomplete files,122959.77075990675,1387175.4260706522,158249224.968,1290
+O_Sent (mail and online),8348.307418933682,,152824115.611,18348
+O_Cancelled,14021.304930162678,,135319613.881,9676
+A_Complete,4025.5555130539747,,116720982.101,29073
+O_Created,2389.015270231541,,95027860.404,39878
+W_Call,65153.94903282123,2286619.986054431,93300455.015,1433
+Application accepted,36813.906683249654,,80659269.543,2199
+W_Handle leads,21466.471410248447,78430.35298011187,69122037.941,3226
+O_Sent,2775.8082868425126,,53775733.941,19434
+W_Assess potential fraud,185291.55211787074,416482.5423863636,48731678.207,264
+Offer withdrawn,33359.760678423234,,48238213.941,1448
+O_Refused,8611.01844178555,,37423486.148,4359
+Offer dispatched (mail & web),13425.162526893522,,36690969.186,2743
+Dial customer number,175284.03878846156,,36459080.068,208
+Application rejected,128208.61490725806,,31795736.496999998,248
+Load application record,118770.21430454546,,26129447.147,220
+Application submitted,17764.183636875438,,25242904.948,1428
+Application drafted,9299.811249656435,,20301487.957999997,2198
+Offer record created,6776.957343644923,,20154671.14,2983
+Identify missing documents,86256.96132919255,,13887370.774,161
+Offer returned by customer,6874.842240993788,,11068496.008,1612
+Fraud risk assessment,68445.81156756757,,10129980.112,148
+Open application dossier,50681.87753076923,,6588644.079,139
+Dial customer number logged,139461.0040909091,,6136284.18,44
+Process incoming lead,1745.2901934181932,,5621579.713,3232
+A_Canclele,2660071.3674999997,,5320142.734999999,2
+Load application record logged,79889.63309090909,,4393929.82,55
+A_Canuelled,2675991.799,,2675991.799,1
+A_CancellCd,2673831.993,,2673831.993,1
+A_Cancelled - Incident No. 361650,2673296.695,,2673296.695,1
+A_Cancelled - Incident No. 267984,2669665.742,,2669665.742,1
+A_Cancelled - Incident No. 716502,2666383.417,,2666383.417,1
+A_CMncelled,2653071.82,,2653071.82,1
+A_Cancelled - Incident No. 307217,2651344.207,,2651344.207,1
+A_Cancleled,2647637.719,,2647637.719,1
+A_Cancelled - Incident No. 29301,2644815.24,,2644815.24,1
+A_Cancelled - Incident No. 647960,2641861.384,,2641861.384,1
+A_Cancelled - Incident No. 764087,2633692.468,,2633692.468,1
+A_CancelHe,2595713.673,,2595713.673,1
+O_Create Offer - Incident No. 566551,2586383.171,,2586383.171,1
+Identify missing documents logged,56624.62771111111,,2548108.247,45
+O_Create Offer - Incident No. 975735,2474901.137,,2474901.137,1
+Open acceptance screen logged,388100.6566666667,,2328603.94,6
+Application finalized,1036.8060279176202,,2265421.171,2189
+O_Sent (online only),2186.0569338394794,,2015544.493,924
+A_AccFpted,1971450.465,,1971450.465,1
+A_Accepted - Incident No. 329138,1843445.282,,1843445.282,1
+O_cAcepte,911345.882,,1822691.764,2
+A_Validating - Incident No. 587714,1792201.502,,1792201.502,1
+WV_alidate applicatio,770159.1865000001,,1540318.3730000001,2
+Open acceptance screen,47168.549125000005,,1509393.5720000002,32
+H_Call incomplete files,1470317.335,,1470317.335,1
+A_Validating - Incident No. 361067,1452758.667,,1452758.667,1
+_WCall after offers,277363.49559999997,,1386817.478,5
+A_VYlidating,1383950.179,,1383950.179,1
+G_Call after offers,1381728.967,,1381728.967,1
+A_Vaildating,676858.8525,,1353717.705,2
+_ACreate Application,1235274.095,,1235274.095,1
+_AValidating,267211.42075,,1068845.683,4
+O_Create Offer - Incident No. 768964,1044953.165,,1044953.165,1
+Start new application,57958.00244444444,,1043244.044,32
+W_Validate applciation,1032332.849,0.0,1032332.849,1
+_AValidatin,1014794.127,,1014794.127,1
+_WCall after offer,337760.54233333335,,1013281.627,3
+O_Accepted - Incident No. 718031,947697.565,,947697.565,1
+O_Create Offer - Incident No. 136635,943473.204,,943473.204,1
+r_Call after offers,927598.471,,927598.471,1
+Open application dossier logged,28529.41925,,912941.416,34
+A_Acclpted,879658.2,,879658.2,1
+A_VZlidating,858599.836,,858599.836,1
+A_Validating - Incident No. 22817,850664.394,,850664.394,1
+A_Validtain,791022.415,,791022.415,1
+O_Create Offer - Incident No. 1029140,780808.496,,780808.496,1
+A_Accpeted,351037.958,,702075.916,2
+O_Accepet,697634.111,,697634.111,1
+O_Accepted - Incident No. 826236,693906.113,,693906.113,1
+W_Call after offers,4204.49962345679,1511514.9802453988,681128.939,163
+_WValidate application,226950.62266666666,,680851.868,3
+A_Accepted - Incident No. 981272,679692.855,,679692.855,1
+A_Validfting,675832.037,,675832.037,1
+O_Acceptkd,673540.219,,673540.219,1
+A_Validating - Incident No. 414701,673167.208,,673167.208,1
+d_Validate application,670669.928,,670669.928,1
+A_Validating - Incident No. 589595,652725.264,,652725.264,1
+A_Denied - Incident No. 68682,629701.867,,629701.867,1
+A_yalidating,619852.604,,619852.604,1
+W_Call inczmplete files,617606.524,0.0,617606.524,1
+WuCall incomplete files,612351.817,,612351.817,1
+W_Call incLmplete files,612154.013,0.0,612154.013,1
+A_Validating - Incident No. 442712,610799.94,,610799.94,1
+O_Create Offer - Incident No. 102484,607520.778,,607520.778,1
+O_Accedted,603573.56,,603573.56,1
+O_Accepted - Incident No. 726346,600503.943,,600503.943,1
+A_Incomplfte,591143.23,,591143.23,1
+O_Returned - Incident No. 790323,585263.528,,585263.528,1
+A_Validaitng,262502.0285,,525004.057,2
+A_Incomplete - Incident No. 589815,524847.585,,524847.585,1
+WwValidate applicatio,524795.92,,524795.92,1
+_OAccepted,515547.865,,515547.865,1
+A_Validating - Incident No. 747022,513252.363,,513252.363,1
+O_Create Offkr,513043.866,,513043.866,1
+O_Create OffTr,512443.369,,512443.369,1
+O_Accepted - Incident No. 825526,511182.559,,511182.559,1
+A_Validatnig,254566.2045,,509132.409,2
+A_Validating - Incident No. 454388,506980.589,,506980.589,1
+A_Validating - Incident No. 774006,505214.898,,505214.898,1
+c_Call after offers,499568.825,,499568.825,1
+A_ValiIating,498210.035,,498210.035,1
+A_Validating - Incident No. 417351,497430.063,,497430.063,1
+A_Validating - Incident No. 697642,493752.32,,493752.32,1
+A_Incomplte,491136.81,,491136.81,1
+A_Cancelled - Incident No. 404378,484578.13,,484578.13,1
+A_Cancelel,471753.136,,471753.136,1
+A_Inocmplete,152017.64099999997,,456052.92299999995,3
+WC_all incomplete files,220159.18550000002,,440318.37100000004,2
+A_Vlaidating,218045.786,,436091.572,2
+A_Incompleet,434392.093,,434392.093,1
+A_Validating - Incident No. 320085,433047.732,,433047.732,1
+b_Validate applicatio,427130.513,,427130.513,1
+O_Create Offer - Incident No. 1040981,419181.96,,419181.96,1
+A_VVlidating,417409.53,,417409.53,1
+O_Create Offer - Incident No. 821643,416514.459,,416514.459,1
+A_Validating - Incident No. 816672,407220.262,,407220.262,1
+WNCall after offers,376952.483,,376952.483,1
+A_IncompletF,363162.582,,363162.582,1
+AI_ncomplete,358293.155,,358293.155,1
+Application pending review,297.81705495420476,,357678.28299999994,1207
+O_Acceptei,357054.159,,357054.159,1
+A_Cancelled - Incident No. 999904,356353.122,,356353.122,1
+W_Validate application - Incident No. 823388,356225.522,0.0,356225.522,1
+O_Accepted - Incident No. 11517,355388.059,,355388.059,1
+A_Cancelled - Incident No. 43127,346389.624,,346389.624,1
+Review submission checklist,26592.82276923077,,345706.696,23
+l_Call after offers,340787.555,,340787.555,1
+A_Create Application - Incident No. 107313,336959.688,,336959.688,1
+A_Validating - Incident No. 242801,336404.114,,336404.114,1
+WuValidate application,335301.841,,335301.841,1
+WfCall after offers,331106.936,,331106.936,1
+WkCall after offers,330264.92,,330264.92,1
+A_Incomlpete,315491.055,,315491.055,1
+O_Create Offer - Incident No. 945067,313756.539,,313756.539,1
+Q_Complete application,303607.916,,303607.916,1
+A_Accepted - Incident No. 171020,303273.012,,303273.012,1
+O_Accepted - Incident No. 337707,281191.057,,281191.057,1
+A_Incomplete - Incident No. 29419,272436.696,,272436.696,1
+A_Incomplet,265296.744,,265296.744,1
+O_Accepted - Incident No. 185913,263374.766,,263374.766,1
+WICall after offer,262392.18,,262392.18,1
+O_Accepted - Incident No. 34535,260657.319,,260657.319,1
+O_Accepted - Incident No. 938533,255024.731,,255024.731,1
+A_Accepted - Incident No. 502005,251254.339,,251254.339,1
+e_Accepted,247382.346,,247382.346,1
+Open offer form logged,20584.5265,,247014.318,12
+A_IncompletC,246588.562,,246588.562,1
+OoAccepted,243654.863,,243654.863,1
+_WComplete application,60658.327750000004,,242633.31100000002,4
+O_Accepted - Incident No. 977721,241659.237,,241659.237,1
+O_Accepted - Incident No. 288352,240183.381,,240183.381,1
+O_Accepted - Incident No. 59965,237719.289,,237719.289,1
+A_Validating - Incident No. 424402,236381.747,,236381.747,1
+W_Validate application - Incident No. 509839,236379.934,0.0,236379.934,1
+A_IncoLplete,233231.793,,233231.793,1
+A_Acecpted,116611.0705,,233222.141,2
+A_Incomplete - Incident No. 727326,230756.655,,230756.655,1
+A_Accepted - Incident No. 977105,224954.477,,224954.477,1
+Open offer form,4351.219448979592,,213209.753,49
+Review submission checklist logged,51991.4375,,207965.75,7
+W_Validate applicanion,188879.721,0.0,188879.721,1
+W_Validate application - Incident No. 275708,187687.986,0.0,187687.986,1
+A_Denied - Incident No. 420543,177432.049,,177432.049,1
+A_Accepted - Incident No. 563065,176666.488,,176666.488,1
+A_Incomclete,175206.293,,175206.293,1
+O_Accepted - Incident No. 784339,171802.297,,171802.297,1
+C_Validate application,166873.787,,166873.787,1
+W_Validate application - Incident No. 130595,166009.37,0.0,166009.37,1
+A_Validating - Incident No. 136047,165347.458,,165347.458,1
+O_Alcepted,82235.0975,,164470.195,2
+A_Incomplete - Incident No. 650970,164327.861,,164327.861,1
+O_Retunred,80789.977,,161579.954,2
+A_Incomplete - Incident No. 203498,161308.692,,161308.692,1
+G_Incomplete,158931.779,,158931.779,1
+W_Validate application - Incident No. 55762,158408.778,0.0,158408.778,1
+A_IncoRplete,157181.742,,157181.742,1
+A_Validating - Incident No. 282269,157105.597,,157105.597,1
+A_Validating - Incident No. 345843,153944.89,,153944.89,1
+O_Acceited,153671.395,,153671.395,1
+A_Incomplete - Incident No. 339348,153397.037,,153397.037,1
+A_AcceQted,148847.176,,148847.176,1
+A_Accepted - Incident No. 311274,146751.659,,146751.659,1
+W_Handle leads - Incident No. 607102,138399.676,0.0,138399.676,1
+W_Handle leads - Incident No. 208933,128445.53,0.0,128445.53,1
+A_Accepted - Incident No. 1047259,118778.131,,118778.131,1
+O_Create Offer - Incident No. 564239,100515.366,,100515.366,1
+W_Validate application - Incident No. 656836,99541.502,0.0,99541.502,1
+WeComplete applicatio,98037.387,,98037.387,1
+A_Dncomplete,94515.009,,94515.009,1
+A_Validatni,93255.992,,93255.992,1
+z_Call incomplete files,92272.926,,92272.926,1
+W_Validate applictaion,91739.844,0.0,91739.844,1
+N_Validate application,90824.966,,90824.966,1
+A_Accepted - Incident No. 846107,89742.513,,89742.513,1
+A_Accepted - Incident No. 886036,88505.51,,88505.51,1
+A_Create Application - Incident No. 866840,88032.769,,88032.769,1
+WXComplete applicatio,87357.576,,87357.576,1
+A_Incompleti,86869.634,,86869.634,1
+W_Validate application - Incident No. 944883,83435.626,0.0,83435.626,1
+O_Accepted - Incident No. 456049,83378.519,,83378.519,1
+OCAccepted,82020.036,,82020.036,1
+f_Create Offer,40974.1705,,81948.341,2
+A_Cancelled - Incident No. 686216,81374.044,,81374.044,1
+A_Accepted - Incident No. 552069,81168.709,,81168.709,1
+O_Returned - Incident No. 962397,80829.362,,80829.362,1
+W_Validate apIlication,78750.11,0.0,78750.11,1
+o_Validating,78648.082,,78648.082,1
+O_Accbpted,78175.463,,78175.463,1
+Open lead record,2359.2579090909094,,77855.51100000001,47
+A_ValiPating,77342.61,,77342.61,1
+A_Accepted - Incident No. 226387,75776.515,,75776.515,1
+O_Returned - Incident No. 24806,73397.036,,73397.036,1
+Open lead record logged,5591.339615384616,,72687.41500000001,14
+M_Accepted,72424.493,,72424.493,1
+O_Accepted - Incident No. 571316,72181.708,,72181.708,1
+h_Call incomplete files,71914.157,,71914.157,1
+O_Accepted - Incident No. 433990,70673.935,,70673.935,1
+O_Accepted - Incident No. 914046,69497.355,,69497.355,1
+O_Accepted - Incident No. 616919,69419.785,,69419.785,1
+O_Acceptde,67617.869,,67617.869,1
+W_Validate application - Incident No. 620890,67147.68,0.0,67147.68,1
+O_Accepted - Incident No. 980236,67046.609,,67046.609,1
+Load fraud indicators logged,67017.253,,67017.253,1
+O_Accepted - Incident No. 674153,66828.49,,66828.49,1
+A_Validating - Incident No. 44629,66205.288,,66205.288,1
+W_Call incomplete files - Incident No. 230893,64944.87,0.0,64944.87,1
+WlValidate application,64295.197,,64295.197,1
+O_Returned - Incident No. 228031,63303.399,,63303.399,1
+O_Accepted - Incident No. 919444,63142.036,,63142.036,1
+A_Incomplete - Incident No. 694248,58527.016,,58527.016,1
+W_Handle leaVs,55507.459,0.0,55507.459,1
+A_Create Application - Incident No. 775785,53392.299,,53392.299,1
+W_Caul incomplete files,52542.119,0.0,52542.119,1
+A_Accepted - Incident No. 452187,52289.82,,52289.82,1
+O_Returned - Incident No. 1009709,52107.595,,52107.595,1
+AGCreate Application,50467.286,,50467.286,1
+O_Accepted - Incident No. 171483,48781.017,,48781.017,1
+x_Call incomplete files,48552.065,,48552.065,1
+W_HandHe lead,46917.048,0.0,46917.048,1
+A_Accepted - Incident No. 168677,43790.904,,43790.904,1
+W_Handle leads - Incident No. 642952,39544.014,0.0,39544.014,1
+A_Validating - Incident No. 745168,33686.299,,33686.299,1
+A_ireate Application,31638.137,,31638.137,1
+WBHandle lead,30624.026,,30624.026,1
+A_Incomplete - Incident No. 197200,27655.219,,27655.219,1
+O_Create Offer - Incident No. 534183,24306.197,,24306.197,1
+O_Create OffVr,23565.627,,23565.627,1
+A_Validating - Incident No. 546708,22526.365,,22526.365,1
+O_Cerate Offer,11212.620499999999,,22425.240999999998,2
+O_Create Offer - Incident No. 548681,22405.383,,22405.383,1
+A_Create Application - Incident No. 321810,21038.333,,21038.333,1
+R_Create Application,20530.477,,20530.477,1
+A_Validatir,20503.103,,20503.103,1
+W_Handle leads - Incident No. 365949,19330.382,0.0,19330.382,1
+A_Cancelled - Incident No. 473774,17150.43,,17150.43,1
+Offer declined,50.46478412698413,,15896.407,315
+_WCall incomplete files,7747.2210000000005,,15494.442000000001,2
+O_Accepted - Incident No. 447993,15103.771,,15103.771,1
+O_Sent (mail and online) - Incident No. 30602,14562.487,,14562.487,1
+O_Create Offer - Incident No. 478594,14055.084,,14055.084,1
+WWCall incomplete files,13554.273,,13554.273,1
+W_Hadnle lead,6373.7595,0.0,12747.519,2
+O_Accepted - Incident No. 534701,12730.234,,12730.234,1
+A_AccepVed,11105.778,,11105.778,1
+A_Yncomplete,11083.481,,11083.481,1
+Offer sent via online channel,73.15395973154362,,10899.94,149
+A_Incomplete - Incident No. 260135,10725.577,,10725.577,1
+A_menied,10668.136,,10668.136,1
+_AIncomplete,10647.997,,10647.997,1
+AUAccepted,10421.531,,10421.531,1
+O_Accbpte,10030.883,,10030.883,1
+A_Vawidating,9449.634,,9449.634,1
+W_Call incomplete files - Incident No. 758061,9365.301,0.0,9365.301,1
+O_Accepted - Incident No. 889462,8957.619,,8957.619,1
+A_Validating - Incident No. 217656,8956.473,,8956.473,1
+O_Accepted - Incident No. 449657,8917.058,,8917.058,1
+A_Denied - Incident No. 517079,8797.704,,8797.704,1
+A_Incomplete - Incident No. 252020,8595.981,,8595.981,1
+W_Call incomplete filds,8240.167,0.0,8240.167,1
+A_Accepted - Incident No. 134054,7328.778,,7328.778,1
+O_Create Offer - Incident No. 986464,7174.04,,7174.04,1
+A_Denied - Incident No. 726554,6613.655,,6613.655,1
+W_Handle leads - Incident No. 171334,6207.279,0.0,6207.279,1
+A_Incmoplete,6158.064,,6158.064,1
+O_Accepted - Incident No. 943156,6137.046,,6137.046,1
+W_Call incomplete files - Incident No. 354425,5944.06,0.0,5944.06,1
+O_Accepted - Incident No. 701995,5740.059,,5740.059,1
+d_Call incomplete files,5583.227,,5583.227,1
+O_cAcepted,5525.517,,5525.517,1
+O_Accepted - Incident No. 160528,5032.154,,5032.154,1
+A_Validating - Incident No. 952509,4974.069,,4974.069,1
+A_Accepted - Incident No. 134464,4776.255,,4776.255,1
+O_Accepted - Incident No. 147056,4760.256,,4760.256,1
+OA_ccepted,4685.626,,4685.626,1
+W_ValidateLapplication,4432.613,0.0,4432.613,1
+A_Incomplete - Incident No. 695728,4390.093,,4390.093,1
+O_Accepted - Incident No. 228635,4301.166,,4301.166,1
+W_Validate application - Incident No. 113350,3967.827,0.0,3967.827,1
+A_Incomplete - Incident No. 880589,3862.567,,3862.567,1
+A_Inccmplete,3826.934,,3826.934,1
+n_Validate application,3683.637,,3683.637,1
+O_Returned - Incident No. 82483,3674.842,,3674.842,1
+Start new application logged,909.8715,,3639.486,7
+WqCall incomplete files,3629.889,,3629.889,1
+k_Call incomplete files,3524.229,,3524.229,1
+W_Validate application - Incident No. 494956,3363.483,0.0,3363.483,1
+A_Accetped,1635.369,,3270.738,2
+W_Validate application - Incident No. 514102,3257.833,0.0,3257.833,1
+A_Accepted - Incident No. 927565,3075.042,,3075.042,1
+O_Create Offer - Incident No. 263348,3006.424,,3006.424,1
+O_Accepted - Incident No. 669990,2880.754,,2880.754,1
+W_Handle leads - Incident No. 943823,2766.372,0.0,2766.372,1
+M_Handle leads,2603.509,,2603.509,1
+AIIncomplet,2400.464,,2400.464,1
+O_Accepted - Incident No. 742500,2394.582,,2394.582,1
+O_AcceptFd,2191.728,,2191.728,1
+A_Denied - Incident No. 653445,2188.11,,2188.11,1
+L_Validate applicatio,2181.279,,2181.279,1
+A_Validating - Incident No. 211650,2080.589,,2080.589,1
+O_Accepted - Incident No. 275002,1973.133,,1973.133,1
+Load fraud indicators,331.399,,1656.995,5
+A_Incomplete - Incident No. 682295,1633.587,,1633.587,1
+A_Create Application - Incident No. 941438,1627.77,,1627.77,1
+W_Handle leads - Incident No. 373924,1509.328,0.0,1509.328,1
+Application under validation,0.5440051871063357,,1468.27,2708
+O_Accepted - Incident No. 17812,1452.204,,1452.204,1
+_WValidate applicatio,1424.856,,1424.856,1
+O_Sent (mail and online) - Incident No. 358881,1115.867,,1115.867,1
+OC_reate Offer,521.9689999999999,,1043.9379999999999,2
+O_Create Offer - Incident No. 922410,979.503,,979.503,1
+O_Create fOfer,485.878,,971.756,2
+O_Creatq Offer,929.02,,929.02,1
+Log call outcome,4.51150243902439,,924.8580000000001,205
+AOIncomplete,907.782,,907.782,1
+Confirm validation outcome,3.5405955555555555,,796.634,225
+A_Incomplete - Incident No. 195902,778.961,,778.961,1
+Run validation rules,3.542764976958525,,768.78,217
+Record callback notes,4.919809210526316,,747.811,152
+A_Accepted - Incident No. 802440,739.108,,739.108,1
+O_Crqate Offer,718.185,,718.185,1
+O_Create Offer - Incident No. 370522,690.007,,690.007,1
+Call applicant,4.476611842105264,,680.445,152
+Review validation result,3.0372283105022833,,665.153,219
+A_Accepted - Incident No. 1010632,663.391,,663.391,1
+Discuss offer details,3.0815943396226415,,653.298,212
+W_Call incomplete files - Incident No. 572677,646.649,0.0,646.649,1
+O_eRturned,321.9395,,643.879,2
+WsComplete application,631.951,,631.951,1
+O_ereate Offer,587.385,,587.385,1
+OvSent (mail and online),584.868,,584.868,1
+A_IncompleT,570.095,,570.095,1
+Check required fields,3.4942012987012987,,538.107,154
+Mark application complete,3.642857142857143,,510.0,140
+O_Returned - Incident No. 140122,505.129,,505.129,1
+O_Crfate Offer,500.812,,500.812,1
+A_Accepetd,123.0235,,492.094,4
+A_Accepted - Incident No. 592709,480.703,,480.703,1
+O_CWeate Offer,440.273,,440.273,1
+A_Pncomplete,439.539,,439.539,1
+AZAccepte,429.095,,429.095,1
+O_Create Offer - Incident No. 274602,428.146,,428.146,1
+O_Create Offer - Incident No. 489163,402.883,,402.883,1
+O_Accepted - Incident No. 177724,399.917,,399.917,1
+O_Create Oefer,394.996,,394.996,1
+Attach supporting documents,2.657170068027211,,390.604,147
+W_Validate application - Incident No. 304134,387.962,0.0,387.962,1
+A_IncompleSe,385.352,,385.352,1
+O_Sent (mail and online) - Incident No. 808447,379.429,,379.429,1
+O_Reutrned,187.356,,374.712,2
+O_Create Offer - Incident No. 287213,356.245,,356.245,1
+A_Accepted - Incident No. 529179,353.221,,353.221,1
+O_Creat eOffer,116.66566666666665,,349.99699999999996,3
+O_Returned - Incident No. 83206,343.472,,343.472,1
+O_Accepted - Incident No. 996693,338.23,,338.23,1
+O_Create Offer - Incident No. 335047,335.611,,335.611,1
+O_Create Offer - Incident No. 290081,322.395,,322.395,1
+O_Create Offer - Incident No. 147476,316.786,,316.786,1
+A_Incomplete - Incident No. 953128,311.453,,311.453,1
+O_Create Offer - Incident No. 451963,309.797,,309.797,1
+O_Create Offer - Incident No. 560451,307.67,,307.67,1
+A_Accepted - Incident No. 661092,306.994,,306.994,1
+A_Indomplet,295.175,,295.175,1
+O_Cancellez,284.807,,284.807,1
+A_Accepet,282.653,,282.653,1
+U_Call after offers,278.098,,278.098,1
+O_Create Offe,277.786,,277.786,1
+O_Accepted - Incident No. 882215,274.401,,274.401,1
+O_Create Offer - Incident No. 366915,272.22,,272.22,1
+O_Create Offer - Incident No. 742942,270.888,,270.888,1
+O_Create Offer - Incident No. 511147,269.883,,269.883,1
+O_Create Offer - Incident No. 21032,268.727,,268.727,1
+O_Create Offer - Incident No. 800197,264.532,,264.532,1
+O_Create Offer - Incident No. 205938,259.071,,259.071,1
+W_Validate applncation,243.496,0.0,243.496,1
+A_vccepte,240.851,,240.851,1
+A_IncompleBe,240.201,,240.201,1
+A_Acoepted,234.785,,234.785,1
+A_IncomAlet,232.576,,232.576,1
+A_Accepted - Incident No. 162854,230.068,,230.068,1
+O_CreateMOffer,221.083,,221.083,1
+O_Returned - Incident No. 420589,220.47,,220.47,1
+O_Create Offer - Incident No. 781974,219.196,,219.196,1
+O_CPeate Offe,209.543,,209.543,1
+O_Create Offer - Incident No. 529619,203.818,,203.818,1
+O_Creaet Offer,193.075,,193.075,1
+A_Incokplete,192.197,,192.197,1
+O_Creale Offer,191.785,,191.785,1
+O_Create Offer - Incident No. 121975,191.608,,191.608,1
+O_Sent (mail and online) - Incident No. 51876,191.223,,191.223,1
+Save offer,3.747725490196079,,191.13400000000001,51
+Enter offer terms,4.1521739130434785,,191.0,46
+Update lead information,4.338454545454545,,190.892,44
+Log call outcome logged,3.180133333333333,,190.808,60
+O_Sent (maAl and online),189.466,,189.466,1
+A_Cnocept,62.480999999999995,,187.44299999999998,3
+O_Create Offer - Incident No. 1029919,184.91,,184.91,1
+Discuss offer details logged,2.7412835820895523,,183.666,67
+A_IncImplet,183.174,,183.174,1
+O_Create Offer - Incident No. 858865,180.661,,180.661,1
+OISent (mail and online),178.71,,178.71,1
+O_CreateO ffer,176.975,,176.975,1
+A_AcceMted,176.483,,176.483,1
+O_Create Offer - Incident No. 155050,174.01,,174.01,1
+O_rCeate Offer,172.346,,172.346,1
+A_Kncomplete,171.164,,171.164,1
+O_SenZ (mail and online),165.945,,165.945,1
+W_Validate applicatiDn,164.413,0.0,164.413,1
+O_Create Offer - Incident No. 150506,159.39,,159.39,1
+O_Create Offer - Incident No. 973235,158.574,,158.574,1
+O_Sent (mail and online) - Incident No. 411373,157.716,,157.716,1
+i_Create Offer,155.68,,155.68,1
+O_Sent (mail ando nline),77.7515,,155.503,2
+O_Returned - Incident No. 1033362,153.548,,153.548,1
+WJValidate applicatio,152.599,,152.599,1
+O_Create Offer - Incident No. 71769,149.615,,149.615,1
+A_Incomplete - Incident No. 128952,148.309,,148.309,1
+Enter applicant details,4.5244375,,144.782,32
+O_Crgate Offer,144.326,,144.326,1
+Submit acceptance,5.296296296296297,,143.0,27
+O_Returnde,142.43,,142.43,1
+A_Cancelled - Incident No. 671158,141.69,,141.69,1
+O_CreaXe Offer,141.546,,141.546,1
+O_Sent (mail and online) - Incident No. 765981,141.508,,141.508,1
+A_Incocplete,140.176,,140.176,1
+O_Create Offer - Incident No. 105608,139.455,,139.455,1
+Qualify lead status,3.2338837209302325,,139.057,43
+O_Create Offer - Incident No. 384753,138.048,,138.048,1
+Run validation rules logged,2.321440677966102,,136.965,59
+O_Sent (mail nad online,135.823,,135.823,1
+O_Create Offer - Incident No. 940717,135.073,,135.073,1
+Confirm terms,3.7714285714285714,,132.0,35
+AA_ccepted,125.568,,125.568,1
+O_Created - Incident No. 584254,124.336,,124.336,1
+Save application draft,3.9749999999999996,,123.225,31
+WV_alidate application,117.893,,117.893,1
+A_Accepted - Incident No. 226636,117.077,,117.077,1
+AlAccepted,114.94,,114.94,1
+Confirm validation outcome logged,2.0967037037037035,,113.222,54
+Record callback notes logged,2.6782380952380955,,112.486,42
+Call applicant logged,2.601714285714286,,109.272,42
+Review validation result logged,2.0000555555555555,,108.003,54
+A_IncUmplete,107.384,,107.384,1
+O_Sent (mail and online) - Incident No. 370385,107.125,,107.125,1
+O_Create Offer - Incident No. 350401,104.954,,104.954,1
+Confirm submission received,5.2,,104.0,20
+A_Accepted - Incident No. 967519,103.807,,103.807,1
+O_Sent (mail and online) - Incident No. 926392,102.768,,102.768,1
+O_Sent (mail and online) - Incident No. 645745,101.808,,101.808,1
+O_Create Offer - Incident No. 327784,101.381,,101.381,1
+Attach supporting documents logged,2.0401458333333333,,97.927,48
+A_Concept - Incident No. 271800,97.357,,97.357,1
+O_deturned,97.268,,97.268,1
+O_Create Offer - Incident No. 202990,94.653,,94.653,1
+A_Concept - Incident No. 897068,94.234,,94.234,1
+O_Cbeate Offer,93.182,,93.182,1
+I_Create Offer,92.918,,92.918,1
+O_Returen,92.361,,92.361,1
+O_Returded,91.078,,91.078,1
+O_Sent (mail and online) - Incident No. 399214,90.2,,90.2,1
+O_Sent (mail and online) - Incident No. 240634,89.109,,89.109,1
+O_Returned - Incident No. 975170,88.004,,88.004,1
+O_Sent (mail and online) - Incident No. 928898,87.752,,87.752,1
+A_Conclpt,86.187,,86.187,1
+A_Roncep,85.932,,85.932,1
+Mark application complete logged,2.125,,85.0,40
+A_Concept - Incident No. 36346,83.516,,83.516,1
+A_Concept - Incident No. 995545,83.306,,83.306,1
+O_Raturned,83.126,,83.126,1
+Calculate offer conditions,1.728,,82.944,48
+O_Returned - Incident No. 524481,81.479,,81.479,1
+O_Returned - Incident No. 749447,81.241,,81.241,1
+A_Concept - Incident No. 27072,79.651,,79.651,1
+O_Sent (mail aod online),79.579,,79.579,1
+O_Create Offer - Incident No. 561515,78.693,,78.693,1
+A_Concept - Incident No. 417586,77.923,,77.923,1
+O_Sent (mail and online) - Incident No. 795933,77.693,,77.693,1
+A_Concpet,74.35,,74.35,1
+A_CoWcept,70.815,,70.815,1
+A_Accepted - Incident No. 826798,70.595,,70.595,1
+A_CoOcept,69.692,,69.692,1
+A_Acceptd,68.603,,68.603,1
+O_Sent (mail and online) - Incident No. 433660,68.496,,68.496,1
+A_CoFcept,67.846,,67.846,1
+A_Concept - Incident No. 76453,67.617,,67.617,1
+O_Sent (mail adn online),67.431,,67.431,1
+A_Concept - Incident No. 781433,66.606,,66.606,1
+O_Sent (mail and online) - Incident No. 87292,66.222,,66.222,1
+O_Sent (mail and online) - Incident No. 409255,65.629,,65.629,1
+_WHandle leads,65.37,,65.37,1
+A_Concept - Incident No. 684868,65.356,,65.356,1
+O_Create Offer - Incident No. 444416,65.035,,65.035,1
+O_Sent (mail and onlinF),64.623,,64.623,1
+A_Concept - Incident No. 598542,64.109,,64.109,1
+O_Create Offer - Incident No. 1037385,63.905,,63.905,1
+O_Create Ofjer,62.926,,62.926,1
+O_Create Offer - Incident No. 786587,61.184,,61.184,1
+A_ConcepY,60.069,,60.069,1
+Check required fields logged,2.4597916666666664,,59.035,24
+WlHandle leads,57.877,,57.877,1
+O_Create Offer - Incident No. 976001,57.844,,57.844,1
+O_Create Offer - Incident No. 790380,57.295,,57.295,1
+A_Concept - Incident No. 994571,56.175,,56.175,1
+OkReturned,54.987,,54.987,1
+O_Sent (mail an donline),53.339,,53.339,1
+O_Returned - Incident No. 194758,53.287,,53.287,1
+_OReturne,26.043,,52.086,2
+A_Concept - Incident No. 667979,49.998,,49.998,1
+A_Concept - Incident No. 160874,49.928,,49.928,1
+A_Concept - Incident No. 950367,49.642,,49.642,1
+O_Sent (mail and online) - Incident No. 01565,49.478,,49.478,1
+Update lead information logged,2.9663749999999998,,47.461999999999996,16
+O_Create Offer - Incident No. 609862,46.039,,46.039,1
+O_Sent (mail and online) - Incident No. 949727,45.942,,45.942,1
+T_Concept,42.66,,42.66,1
+O_Sent (mail and online) - Incident No. 00063,42.305,,42.305,1
+A_Concept - Incident No. 896680,41.384,,41.384,1
+A_Acyepted,40.934,,40.934,1
+O_Sent (maJl and online),40.553,,40.553,1
+Enter offer terms logged,2.4375,,39.0,16
+O_Create Offer - Incident No. 343973,38.78,,38.78,1
+A_Concept - Incident No. 339869,38.373,,38.373,1
+O_Sent (mail and onilne,38.214,,38.214,1
+WzHandle leads,37.264,,37.264,1
+O_Returned - Incident No. 533502,36.313,,36.313,1
+O_Returned - Incident No. 848421,36.283,,36.283,1
+A_Concept - Incident No. 742616,35.678,,35.678,1
+O_Sent (mail and online) - Incident No. 371539,35.59,,35.59,1
+O_Create Offer - Incident No. 180204,34.975,,34.975,1
+Save offer logged,2.2666666666666666,,34.0,15
+O_Returend,15.918499999999998,,31.836999999999996,2
+W_Validate application - Incident No. 734627,30.232,0.0,30.232,1
+O_Create Offer - Incident No. 383811,29.668,,29.668,1
+O_Create Offer - Incident No. 221235,29.534,,29.534,1
+O_Sent (mail and online) - Incident No. 998365,28.607,,28.607,1
+Qualify lead status logged,2.8233,,28.233,10
+OC_reate Offe,27.766,,27.766,1
+Enter applicant details logged,3.40525,,27.242,8
+O_Sent (mail and online) - Incident No. 538178,27.042,,27.042,1
+Confirm terms logged,2.9444444444444446,,26.5,9
+OPReturne,26.282,,26.282,1
+WYCall incomplete file,26.217,,26.217,1
+O_Returned - Incident No. 913175,23.375,,23.375,1
+Calculate offer conditions logged,1.4330625000000001,,22.929000000000002,16
+O_Sent( mail and online),22.783,,22.783,1
+O_Cancnlled,22.495,,22.495,1
+O_Create Offer - Incident No. 838566,22.353,,22.353,1
+O_Sent (mail and online) - Incident No. 319828,22.164,,22.164,1
+O_Creste Offe,20.603,,20.603,1
+O_Create Offer - Incident No. 733408,20.599,,20.599,1
+O_Sent (mail and online) - Incident No. 999878,20.586,,20.586,1
+O_SMnt (mail and online,20.288,,20.288,1
+O_Create Offer - Incident No. 739595,20.264,,20.264,1
+O_ReturnHd,19.965,,19.965,1
+Save application draft logged,2.846857142857143,,19.928,7
+O_Create Offer - Incident No. 941105,19.392,,19.392,1
+O_eRturne,19.336,,19.336,1
+O_Sent (mail and online) - Incident No. 870987,19.16,,19.16,1
+O_Create Offer - Incident No. 275789,18.602,,18.602,1
+O_Sent (mail and online) - Incident No. 1008697,17.984,,17.984,1
+O_Sent (mail and online) - Incident No. 198336,17.846,,17.846,1
+O_Sent (mail and online) - Incident No. 290622,17.635,,17.635,1
+O_Sent (mail and online) - Incident No. 491834,17.621,,17.621,1
+O_Sent (mail and online) - Incident No. 710487,17.468,,17.468,1
+O_Sent (mail and online) - Incident No. 589599,16.946,,16.946,1
+O_Sent (mail and online) - Incident No. 203610,16.616,,16.616,1
+O_Create Offer - Incident No. 44673,16.508,,16.508,1
+Confirm submission received logged,3.3,,16.5,5
+O_Returned - Incident No. 821308,16.445,,16.445,1
+OMSent (mail and online),16.408,,16.408,1
+O_Sent (mail and online) - Incident No. 493637,16.352,,16.352,1
+O_Sent (mail and onlnie),16.141,,16.141,1
+WRCall after offers,16.107,,16.107,1
+A_Incomplete - Incident No. 333445,15.638,,15.638,1
+O_Sent (mail and online) - Incident No. 282491,15.332,,15.332,1
+O_Sent (mail and online) - Incident No. 327563,15.083,,15.083,1
+Score application risk,5.0,,15.0,3
+Submit acceptance logged,1.5,,15.0,10
+O_Sent (amil and online),14.246,,14.246,1
+O_Sent (mail and online) - Incident No. 506656,14.219,,14.219,1
+O_Sent (mail and online) - Incident No. 773603,14.186,,14.186,1
+O_Sent (mail and online) - Incident No. 864854,14.07,,14.07,1
+O_Sent (mail and onldne),13.943999999999999,,13.943999999999999,1
+O_Sent (mail and online) - Incident No. 927042,13.79,,13.79,1
+O_Sent (mail and online) - Incident No. 423768,13.575,,13.575,1
+O_Sent (mail and online) - Incident No. 653488,13.495,,13.495,1
+O_Sent (mail and online) - Incident No. 143636,13.117,,13.117,1
+O_Sent (mail and online) - Incident No. 913413,13.048,,13.048,1
+O_Sent (mail and online) - Incident No. 209110,12.382,,12.382,1
+O_Sent (online only) - Incident No. 701142,12.089,,12.089,1
+O_Sent (mail and online) - Incident No. 532495,11.952,,11.952,1
+O_Sent (mail and online) - Incident No. 267166,11.868,,11.868,1
+O_Returned - Incident No. 668567,11.783,,11.783,1
+OxReturned,11.704,,11.704,1
+O_Returned - Incident No. 31356,11.655,,11.655,1
+O_Sent (mail nnd online),11.524000000000001,,11.524000000000001,1
+O_Sent (mail and online) - Incident No. 155318,11.463,,11.463,1
+O_Sent (mail and online) - Incident No. 93006,11.181,,11.181,1
+O_RetSrned,11.164,,11.164,1
+Submit application form,0.6152777777777777,,11.075,18
+O_Sent (online only) - Incident No. 964622,10.693999999999999,,10.693999999999999,1
+O_Sent (mail and online) - Incident No. 665825,10.641,,10.641,1
+O_Sent (mail and online) - Incident No. 762897,10.065,,10.065,1
+O_Sent (mail and online) - Incident No. 105256,9.74,,9.74,1
+Document fraud assessment,2.375,,9.5,4
+O_Returned - Incident No. 291684,9.242,,9.242,1
+O_Returned - Incident No. 838103,9.196,,9.196,1
+O_Sent (mali and online,9.183,,9.183,1
+O_Sent (mail and online) - Incident No. 274601,9.147,,9.147,1
+A_Incomplete - Incident No. 157536,8.94,,8.94,1
+O_ReturneZ,8.836,,8.836,1
+O_Returned - Incident No. 176346,8.641,,8.641,1
+O_Returned - Incident No. 39860,8.416,,8.416,1
+O_Sent (mail and online) - Incident No. 553129,8.303,,8.303,1
+O_Sent (mail and online) - Incident No. 404964,7.291,,7.291,1
+O_SLnt (mail and online),7.22,,7.22,1
+O_Returned - Incident No. 657372,7.217,,7.217,1
+O_Snet (mail and online,7.201,,7.201,1
+M_Call incomplete files,7.163,,7.163,1
+O_Retujned,7.148,,7.148,1
+O_Cnacelle,3.4535,,6.907,2
+O_Sent (maif and online),6.75,,6.75,1
+Submit application form logged,6.5,,6.5,1
+O_Returned - Incident No. 822318,6.462,,6.462,1
+O_Retumned,6.292,,6.292,1
+O_Returned - Incident No. 638188,6.051,,6.051,1
+O_Returned - Incident No. 445284,5.751,,5.751,1
+WC_omplete application,5.7,,5.7,1
+Incomplete application,0.00338380716934487,,5.475,1621
+O_Created - Incident No. 93438,5.04,,5.04,1
+O_Returned - Incident No. 358561,4.547,,4.547,1
+Score application risk logged,3.5,,3.5,1
+W_Validate aLplication,3.337,0.0,3.337,1
+W_ValidatD application,3.257,0.0,3.257,1
+Document fraud assessment logged,3.0,,3.0,1
+O_Creatde,0.7214999999999999,,2.8859999999999997,4
+O_Cerated,1.2575,,2.515,2
+W_Validate application - Incident No. 119304,2.467,0.0,2.467,1
+WC_all incomplete file,2.411,,2.411,1
+O_Craeted,1.1840000000000002,,2.3680000000000003,2
+O_Creaetd,2.308,,2.308,1
+W_Validate application - Incident No. 153008,2.198,0.0,2.198,1
+O_Crented,1.9929999999999999,,1.9929999999999999,1
+O_Cerate,1.984,,1.984,1
+O_Created - Incident No. 441656,1.975,,1.975,1
+O_Created - Incident No. 211159,1.946,,1.946,1
+O_Creited,1.7309999999999999,,1.7309999999999999,1
+O_Created - Incident No. 236162,1.706,,1.706,1
+A_Validating - Incident No. 397113,1.685,,1.685,1
+O_Created - Incident No. 297016,1.645,,1.645,1
+O_Created - Incident No. 94440,1.629,,1.629,1
+O_Created - Incident No. 610411,1.624,,1.624,1
+O_Created - Incident No. 503487,1.601,,1.601,1
+O_Created - Incident No. 493454,1.587,,1.587,1
+O_Created - Incident No. 354587,1.5390000000000001,,1.5390000000000001,1
+O_Created - Incident No. 842974,1.526,,1.526,1
+O_Created - Incident No. 765810,1.5150000000000001,,1.5150000000000001,1
+O_Created - Incident No. 300547,1.483,,1.483,1
+O_Created - Incident No. 790853,1.483,,1.483,1
+O_rCeated,1.456,,1.456,1
+O_Created - Incident No. 570644,1.452,,1.452,1
+O_Create,1.442,,1.442,1
+O_Created - Incident No. 754343,1.419,,1.419,1
+O_Created - Incident No. 03529,1.407,,1.407,1
+OC_reated,1.389,,1.389,1
+O_Created - Incident No. 90837,1.359,,1.359,1
+O_Dreate,1.3519999999999999,,1.3519999999999999,1
+O_Cweated,1.345,,1.345,1
+O_Created - Incident No. 829115,1.339,,1.339,1
+O_Created - Incident No. 966578,1.335,,1.335,1
+O_Created - Incident No. 395992,1.332,,1.332,1
+OrCreate,1.332,,1.332,1
+A_Submitted - Incident No. 419426,1.32,,1.32,1
+OZCreated,1.307,,1.307,1
+O_Created - Incident No. 522816,1.304,,1.304,1
+O_Created - Incident No. 1028762,1.292,,1.292,1
+O_Created - Incident No. 100752,1.292,,1.292,1
+O_wreated,1.29,,1.29,1
+O_Created - Incident No. 653371,1.279,,1.279,1
+k_Created,1.2770000000000001,,1.2770000000000001,1
+O_Creatvd,1.2770000000000001,,1.2770000000000001,1
+M_Create,1.271,,1.271,1
+O_Created - Incident No. 313516,1.2570000000000001,,1.2570000000000001,1
+A_Submitted - Incident No. 40857,1.23,,1.23,1
+O_Created - Incident No. 108505,1.226,,1.226,1
+A_Submitted - Incident No. 536102,1.212,,1.212,1
+O_Creaqed,1.206,,1.206,1
+A_Submitted - Incident No. 1044454,1.204,,1.204,1
+A_Oubmitte,1.174,,1.174,1
+OnCreated,1.165,,1.165,1
+A_Submitted - Incident No. 1046737,1.15,,1.15,1
+A_Submitted - Incident No. 923360,1.145,,1.145,1
+O_Created - Incident No. 294544,1.141,,1.141,1
+A_Subsitted,0.544,,1.088,2
+OqCreated,1.083,,1.083,1
+A_Submitted - Incident No. 376982,1.079,,1.079,1
+A_Submicted,1.066,,1.066,1
+A_Submitted - Incident No. 758203,1.026,,1.026,1
+A_Submtited,1.025,,1.025,1
+A_Submitqed,1.0,,1.0,1
+O_Created - Incident No. 482127,0.93,,0.93,1
+O_Created - Incident No. 403346,0.893,,0.893,1
+A_Submitted - Incident No. 998155,0.875,,0.875,1
+O_Created - Incident No. 952596,0.86,,0.86,1
+O_Created - Incident No. 103339,0.857,,0.857,1
+A_Submitted - Incident No. 855254,0.828,,0.828,1
+A_Submitted - Incident No. 750884,0.802,,0.802,1
+O_Crbated,0.792,,0.792,1
+A_Validating - Incident No. 471192,0.787,,0.787,1
+A_Submitted - Incident No. 658406,0.784,,0.784,1
+O_Created - Incident No. 570299,0.748,,0.748,1
+O_Created - Incident No. 874666,0.745,,0.745,1
+O_lreated,0.726,,0.726,1
+O_CreBted,0.724,,0.724,1
+A_Validating - Incident No. 491132,0.706,,0.706,1
+O_Created - Incident No. 638043,0.705,,0.705,1
+O_Created - Incident No. 297273,0.7,,0.7,1
+O_Createa,0.689,,0.689,1
+O_Created - Incident No. 398586,0.682,,0.682,1
+A_Submitted - Incident No. 206373,0.68,,0.68,1
+O_Craete,0.678,,0.678,1
+O_Created - Incident No. 865918,0.675,,0.675,1
+O_Creafed,0.662,,0.662,1
+N_Created,0.657,,0.657,1
+O_Created - Incident No. 703219,0.645,,0.645,1
+O_Created - Incident No. 15292,0.638,,0.638,1
+O_Created - Incident No. 807895,0.634,,0.634,1
+O_Created - Incident No. 393431,0.633,,0.633,1
+O_Created - Incident No. 145887,0.631,,0.631,1
+O_Crejted,0.61,,0.61,1
+O_Created - Incident No. 94617,0.605,,0.605,1
+O_Created - Incident No. 95493,0.603,,0.603,1
+O_Created - Incident No. 109948,0.6,,0.6,1
+O_Created - Incident No. 93112,0.597,,0.597,1
+O_Created - Incident No. 728004,0.596,,0.596,1
+O_CIeated,0.589,,0.589,1
+O_Created - Incident No. 931136,0.581,,0.581,1
+O_Created - Incident No. 411339,0.579,,0.579,1
+O_Created - Incident No. 264963,0.573,,0.573,1
+O_Created - Incident No. 404561,0.567,,0.567,1
+O_Cretaed,0.565,,0.565,1
+O_Created - Incident No. 233446,0.56,,0.56,1
+O_Areated,0.548,,0.548,1
+O_CreateC,0.541,,0.541,1
+O_Created - Incident No. 843274,0.538,,0.538,1
+O_Created - Incident No. 911268,0.535,,0.535,1
+O_Created - Incident No. 59411,0.514,,0.514,1
+z_Handle leads,0.431,,0.431,1
+WQHandle leads,0.276,,0.276,1
+WkHandle leads,0.263,,0.263,1
+Z_Handle lead,0.217,,0.217,1
+A_Complee,0.06166666666666667,,0.185,3
+A_Submitted - Incident No. 751350,0.185,,0.185,1
+A_Compleet,0.087,,0.174,2
+A_Complete - Incident No. 651604,0.151,,0.151,1
+A_Concept - Incident No. 201257,0.134,,0.134,1
+A_Vauidating,0.131,,0.131,1
+O_Refused - Incident No. 235768,0.121,,0.121,1
+A_Comlpete,0.04,,0.12,3
+A_CompDete,0.115,,0.115,1
+O_Cancelled - Incident No. 854778,0.115,,0.115,1
+A_SIbmitte,0.109,,0.109,1
+W_Complete application - Incident No. 793045,0.108,0.0,0.108,1
+O_Cancelled - Incident No. 134836,0.107,,0.107,1
+A_Submitttd,0.094,,0.094,1
+A_Complete - Incident No. 910413,0.088,,0.088,1
+O_Cancellyd,0.084,,0.084,1
+A_ValSdating,0.083,,0.083,1
+O_Refsued,0.02766666666666667,,0.083,3
+O_Refused - Incident No. 735184,0.082,,0.082,1
+A_Submitted - Incident No. 1023524,0.082,,0.082,1
+O_Cacnelled,0.078,,0.078,1
+W_Complete application - Incident No. 604234,0.076,0.0,0.076,1
+A_Sebmitted,0.074,,0.074,1
+A_Validating - Incident No. 270651,0.069,,0.069,1
+O_Cancelled - Incident No. 206526,0.068,,0.068,1
+A_Sudmitted,0.063,,0.063,1
+O_Refused - Incident No. 84141,0.062,,0.062,1
+W_Complete application - Incident No. 180634,0.061,0.0,0.061,1
+A_Validating - Incident No. 259876,0.061,,0.061,1
+A_Complete - Incident No. 992967,0.06,,0.06,1
+W_VaGidate application,0.06,0.0,0.06,1
+A_Complete - Incident No. 932026,0.058,,0.058,1
+A_Submitted - Incident No. 620711,0.056,,0.056,1
+A_Completo,0.054,,0.054,1
+A_Submitted - Incident No. 800953,0.054,,0.054,1
+W_Complete application - Incident No. 569219,0.053,0.0,0.053,1
+A_Subbitted,0.052,,0.052,1
+A_Complete - Incident No. 928717,0.052,,0.052,1
+A_Copmlete,0.052,,0.052,1
+A_Submitet,0.05,,0.05,1
+A_Complete - Incident No. 200720,0.048,,0.048,1
+A_CompleCe,0.048,,0.048,1
+A_Complete - Incident No. 560666,0.047,,0.047,1
+AS_ubmitted,0.046,,0.046,1
+b_Submitted,0.046,,0.046,1
+A_Submitted - Incident No. 617754,0.046,,0.046,1
+A_Complete - Incident No. 630954,0.046,,0.046,1
+O_Cancelled - Incident No. 151241,0.045,,0.045,1
+A_Submitted - Incident No. 523872,0.045,,0.045,1
+A_Submipted,0.045,,0.045,1
+A_Submitted - Incident No. 705102,0.045,,0.045,1
+A_Submitted - Incident No. 648051,0.045,,0.045,1
+A_Submitted - Incident No. 620184,0.045,,0.045,1
+A_Sbbmitted,0.045,,0.045,1
+A_ComplBt,0.044,,0.044,1
+A_Submitetd,0.044,,0.044,1
+A_SubCitted,0.044,,0.044,1
+A_Submitted - Incident No. 604329,0.044,,0.044,1
+A_Submitted - Incident No. 15263,0.044,,0.044,1
+A_Complete - Incident No. 361867,0.043,,0.043,1
+O_Refused - Incident No. 828296,0.043,,0.043,1
+A_Pneding,0.0215,,0.043,2
+A_Copmlet,0.043,,0.043,1
+O_Cancelled - Incident No. 606921,0.043,,0.043,1
+A_Complete - Incident No. 17577,0.042,,0.042,1
+A_Submitted - Incident No. 192205,0.042,,0.042,1
+A_Submitted - Incident No. 151346,0.041,,0.041,1
+A_Submitted - Incident No. 13777,0.041,,0.041,1
+O_Refused - Incident No. 494907,0.04,,0.04,1
+A_Complete - Incident No. 945847,0.039,,0.039,1
+A_Submitted - Incident No. 22194,0.039,,0.039,1
+A_CompleK,0.039,,0.039,1
+A_Comppete,0.038,,0.038,1
+A_Complete - Incident No. 786321,0.038,,0.038,1
+A_Submitted - Incident No. 646937,0.038,,0.038,1
+A_Gomplete,0.037,,0.037,1
+O_Cancleled,0.037,,0.037,1
+A_Complefe,0.037,,0.037,1
+O_CUncelled,0.036,,0.036,1
+G_Submitted,0.036,,0.036,1
+W_Validate application - Incident No. 224105,0.035,0.0,0.035,1
+S_Call after offers,0.035,,0.035,1
+A_Compjet,0.034,,0.034,1
+O_CaScelled,0.034,,0.034,1
+O_Refusde,0.017,,0.034,2
+A_Submitted - Incident No. 886309,0.033,,0.033,1
+O_Cancelled - Incident No. 222140,0.032,,0.032,1
+A_Submitted - Incident No. 967423,0.032,,0.032,1
+W_Complete application - Incident No. 394071,0.032,0.0,0.032,1
+O_Refused - Incident No. 436984,0.032,,0.032,1
+O_Refused - Incident No. 1033333,0.032,,0.032,1
+A_Submztted,0.032,,0.032,1
+W_Complete applicatino,0.016,0.0,0.032,2
+O_Refused - Incident No. 887081,0.031,,0.031,1
+W_Complete application - Incident No. 1000350,0.03,0.0,0.03,1
+A_Complete - Incident No. 26053,0.03,,0.03,1
+z_Call after offers,0.03,,0.03,1
+A_Complete - Incident No. 884987,0.029,,0.029,1
+O_Cancelled - Incident No. 73157,0.029,,0.029,1
+O_CaZcelle,0.029,,0.029,1
+O_Reufsed,0.029,,0.029,1
+O_Refsue,0.029,,0.029,1
+A_ComplQte,0.029,,0.029,1
+A_Complete - Incident No. 74682,0.028,,0.028,1
+A_Complete - Incident No. 855718,0.028,,0.028,1
+O_Cancelled - Incident No. 501508,0.028,,0.028,1
+A_CompleXe,0.028,,0.028,1
+O_RefusQd,0.027,,0.027,1
+A_Complete - Incident No. 333185,0.027,,0.027,1
+A_Complete - Incident No. 519332,0.027,,0.027,1
+W_Complete application - Incident No. 88822,0.027,0.0,0.027,1
+A_CompleHe,0.027,,0.027,1
+W_Validate application - Incident No. 451214,0.026,0.0,0.026,1
+A_Compleee,0.026,,0.026,1
+A_CompNete,0.026,,0.026,1
+A_Complete - Incident No. 580351,0.026,,0.026,1
+O_Cancelled - Incident No. 548259,0.026,,0.026,1
+O_Cancelled - Incident No. 776430,0.025,,0.025,1
+O_Cnacelled,0.025,,0.025,1
+W_Complete application - Incident No. 767942,0.025,0.0,0.025,1
+W_Complete application - Incident No. 711274,0.024,0.0,0.024,1
+OKRefused,0.024,,0.024,1
+_AComplet,0.024,,0.024,1
+A_Compltee,0.024,,0.024,1
+W_ComplIte applicatio,0.023,0.0,0.023,1
+W_Completea pplication,0.023,0.0,0.023,1
+O_Cancelled - Incident No. 20628,0.023,,0.023,1
+A_CoRplete,0.022,,0.022,1
+A_Complete - Incident No. 237090,0.022,,0.022,1
+A_Complete - Incident No. 294747,0.022,,0.022,1
+W_Complete application - Incident No. 895972,0.022,0.0,0.022,1
+W_Validate application - Incident No. 227159,0.021,0.0,0.021,1
+O_RefXsed,0.021,,0.021,1
+O_Cancetled,0.021,,0.021,1
+A_CompleIe,0.021,,0.021,1
+W_Complete appilcation,0.021,0.0,0.021,1
+A_Complete - Incident No. 946824,0.021,,0.021,1
+W_Complete application - Incident No. 229907,0.02,0.0,0.02,1
+A_Complete - Incident No. 906043,0.02,,0.02,1
+W_Complete application - Incident No. 426629,0.02,0.0,0.02,1
+A_Concepf,0.019,,0.019,1
+W_Complete apulication,0.019,0.0,0.019,1
+O_Canceleld,0.019,,0.019,1
+W_Complete application - Incident No. 340732,0.018,0.0,0.018,1
+W_Complete application - Incident No. 411558,0.018,0.0,0.018,1
+W_Complete application - Incident No. 572728,0.018,0.0,0.018,1
+O_Cancelled - Incident No. 07694,0.018,,0.018,1
+O_Cancelled - Incident No. 612400,0.017,,0.017,1
+W_Complete application - Incident No. 259941,0.017,0.0,0.017,1
+O_Sent (mail and onlgne),0.017,,0.017,1
+A_ePnding,0.005666666666666667,,0.017,3
+W_Validate application - Incident No. 481227,0.017,0.0,0.017,1
+W_Complete application - Incident No. 93267,0.016,0.0,0.016,1
+W_Complete applicatidn,0.015,0.0,0.015,1
+W_Complete application - Incident No. 281597,0.015,0.0,0.015,1
+A_Concetp,0.005,,0.015,3
+W_Complete application - Incident No. 1007463,0.015,0.0,0.015,1
+W_Complete apPlication,0.014,0.0,0.014,1
+W_Complete application - Incident No. 142856,0.014,0.0,0.014,1
+A_Concept - Incident No. 639509,0.014,,0.014,1
+b_Call incomplete files,0.014,,0.014,1
+W_Complete application - Incident No. 250664,0.014,0.0,0.014,1
+W_oomplete application,0.013,0.0,0.013,1
+WIComplete application,0.013,,0.013,1
+W_Validate application - Incident No. 377723,0.012,0.0,0.012,1
+W_Complete application - Incident No. 01145,0.012,0.0,0.012,1
+W_Complete application - Incident No. 862138,0.012,0.0,0.012,1
+A_Incomplete - Incident No. 989217,0.012,,0.012,1
+A_PendinZ,0.012,,0.012,1
+A_CZmplete,0.012,,0.012,1
+W_Complete application - Incident No. 1026153,0.012,0.0,0.012,1
+W_Call incomplete files - Incident No. 553706,0.012,0.0,0.012,1
+A_Pendign,0.0055,,0.011,2
+A_Concept - Incident No. 749509,0.011,,0.011,1
+W_Complete paplication,0.011,0.0,0.011,1
+A_Pendin,0.011,,0.011,1
+O_Cancelled - Incident No. 809799,0.011,,0.011,1
+W_Validate ayplication,0.011,0.0,0.011,1
+W_Complete application - Incident No. 283088,0.011,0.0,0.011,1
+O_Canmelled,0.011,,0.011,1
+A_Concept - Incident No. 969382,0.011,,0.011,1
+W_CMmplete application,0.011,0.0,0.011,1
+A_Concept - Incident No. 531696,0.011,,0.011,1
+O_Cancelled - Incident No. 766386,0.011,,0.011,1
+OHCancelled,0.011,,0.011,1
+O_Cancelled - Incident No. 271880,0.01,,0.01,1
+O_Cancelled - Incident No. 977987,0.009,,0.009,1
+Y_Cancelled,0.009,,0.009,1
+OrCancelled,0.009,,0.009,1
+O_Cancelled - Incident No. 638285,0.009,,0.009,1
+O_Cancelled - Incident No. 220928,0.008,,0.008,1
+O_Cancelled - Incident No. 485422,0.008,,0.008,1
+W_Call incomplete files - Incident No. 84365,0.008,0.0,0.008,1
+A_Pending - Incident No. 81364,0.008,,0.008,1
+O_nefused,0.007,,0.007,1
+A_Concept - Incident No. 783079,0.007,,0.007,1
+A_Pending - Incident No. 622138,0.007,,0.007,1
+A_Pending - Incident No. 656965,0.007,,0.007,1
+ALPendin,0.006,,0.006,1
+A_dending,0.006,,0.006,1
+A_Pending - Incident No. 402097,0.006,,0.006,1
+A_Peeding,0.006,,0.006,1
+A_Pending - Incident No. 628485,0.006,,0.006,1
+A_Pendina,0.006,,0.006,1
+A_Pending - Incident No. 1033109,0.006,,0.006,1
+O_Sent (mail and online) - Incident No. 468258,0.006,,0.006,1
+A_Penving,0.006,,0.006,1
+A_Pendig,0.005,,0.005,1
+A_Pendijg,0.005,,0.005,1
+A_Concept - Incident No. 390648,0.005,,0.005,1
+A_Pending - Incident No. 135229,0.005,,0.005,1
+A_Pending - Incident No. 994844,0.005,,0.005,1
+A_Pending - Incident No. 997292,0.005,,0.005,1
+_APendin,0.004,,0.004,1
+AP_ending,0.002,,0.004,2
+A_ConcNp,0.004,,0.004,1
+z_Pending,0.004,,0.004,1
+A_ConceV,0.004,,0.004,1
+A_Concept - Incident No. 397330,0.004,,0.004,1
+A_Pending - Incident No. 316864,0.004,,0.004,1
+A_Pending - Incident No. 902324,0.004,,0.004,1
+A_Pending - Incident No. 950715,0.004,,0.004,1
+A_Pending - Incident No. 08215,0.004,,0.004,1
+AuPendin,0.004,,0.004,1
+A_PenQing,0.004,,0.004,1
+A_Concepn,0.004,,0.004,1
+A_Pending - Incident No. 880706,0.003,,0.003,1
+W_Validate applicmtion,0.003,0.0,0.003,1
+W_Validate application - Incident No. 815231,0.003,0.0,0.003,1
+A_Cocnept,0.001,,0.003,3
+O_Sent (online only) - Incident No. 954855,0.003,,0.003,1
+A_Pending - Incident No. 430895,0.003,,0.003,1
+A_Pending - Incident No. 219086,0.003,,0.003,1
+A_Pending - Incident No. 714829,0.003,,0.003,1
+A_Concept - Incident No. 762358,0.003,,0.003,1
+A_Complete - Incident No. 915619,0.003,,0.003,1
+A_Concept - Incident No. 759611,0.003,,0.003,1
+A_Complete - Incident No. 173050,0.003,,0.003,1
+A_Concept - Incident No. 143716,0.003,,0.003,1
+A_Concept - Incident No. 531292,0.003,,0.003,1
+A_CompleDe,0.003,,0.003,1
+A_Pending - Incident No. 1031546,0.003,,0.003,1
+A_Pending - Incident No. 265193,0.003,,0.003,1
+O_Sent (mail and online) - Incident No. 702430,0.002,,0.002,1
+A_Pending - Incident No. 552979,0.002,,0.002,1
+A_Complete - Incident No. 481930,0.002,,0.002,1
+x_Concept,0.002,,0.002,1
+A_Incomplete - Incident No. 225103,0.002,,0.002,1
+A_Pending - Incident No. 1032756,0.002,,0.002,1
+A_Concept - Incident No. 291442,0.002,,0.002,1
+O_Sent (mail and onlkne),0.002,,0.002,1
+A_Concept - Incident No. 918405,0.002,,0.002,1
+W_Validate application - Incident No. 359683,0.002,0.0,0.002,1
+O_Sent (mail and online) - Incident No. 94647,0.001,,0.001,1
+A_Incomplete - Incident No. 959058,0.001,,0.001,1
+O_Sent (mail and online) - Incident No. 932432,0.001,,0.001,1
+W_Validate application - Incident No. 376713,0.001,0.0,0.001,1
+O_Sent (mailUand online),0.001,,0.001,1
+O_Sent (mail and online) - Incident No. 315692,0.001,,0.001,1
+WnAssess potential fraud,0.0,,0.0,1
+A_Valiadtin,0.0,,0.0,3
+A_Acceptew,0.0,,0.0,1
+A_ValidatBng,0.0,,0.0,1
+A_Accupted,0.0,,0.0,1
+A_Valdiating,0.0,,0.0,1
+A_VaYidating,0.0,,0.0,1
+A_Cieate Application,,,0.0,1
+WmComplete application,0.0,,0.0,1
+A_Cerate Application,,,0.0,1
+A_VOlidating,0.0,,0.0,1
+AC_oncept,0.0,,0.0,1
+A_yoncept,0.0,,0.0,1
+WaAssess potential fraud,0.0,,0.0,1
+A_Validating - Incident No. 02116,0.0,,0.0,1
+A_ValidatHn,0.0,,0.0,1
+A_Accepted - Incident No. 804809,0.0,,0.0,1
+_AAccepte,0.0,,0.0,1
+A_Validating - Incident No. 833057,0.0,,0.0,1
+A_Accepted - Incident No. 24806,0.0,,0.0,1
+A_Accepted - Incident No. 230718,0.0,,0.0,1
+A_Validating - Incident No. 851267,0.0,,0.0,1
+A_Accepted - Incident No. 138121,0.0,,0.0,1
+A_Accepted - Incident No. 1041645,0.0,,0.0,1
+A_Accepted - Incident No. 03959,0.0,,0.0,1
+A_AccepteQ,0.0,,0.0,1
+A_Validating - Incident No. 861291,0.0,,0.0,1
+A_Validating - Incident No. 929198,0.0,,0.0,1
+A_Valrdating,0.0,,0.0,1
+A_aVlidating,0.0,,0.0,1
+ANAccepte,0.0,,0.0,1
+AuAccepted,0.0,,0.0,1
+u_Validate applicatio,,,0.0,1
+x_Accepte,0.0,,0.0,1
+A_Accepted - Incident No. 373857,0.0,,0.0,1
+A_Validating - Incident No. 642693,0.0,,0.0,1
+_AAccepted,0.0,,0.0,1
+A_Accepted - Incident No. 415554,0.0,,0.0,1
+A_Validating - Incident No. 141117,0.0,,0.0,1
+A_Accepted - Incident No. 842182,0.0,,0.0,1
+A_Validating - Incident No. 258170,0.0,,0.0,1
+A_Validating - Incident No. 387921,0.0,,0.0,1
+AHAccepted,0.0,,0.0,1
+A_Accepted - Incident No. 802086,0.0,,0.0,1
+A_Accepted - Incident No. 760649,0.0,,0.0,1
+_OCreated,,,0.0,1
+AC_reate Application,,,0.0,1
+A_Accepted - Incident No. 698482,0.0,,0.0,1
+A_Accepted - Incident No. 694266,0.0,,0.0,1
+A_Accepted - Incident No. 684706,0.0,,0.0,1
+A_Accepted - Incident No. 620188,0.0,,0.0,1
+A_Validating - Incident No. 626440,0.0,,0.0,1
+A_Accepted - Incident No. 485581,0.0,,0.0,1
+A_Validating - Incident No. 59179,0.0,,0.0,1
+A_Create Applictaion,,,0.0,1
+A_Iucomplete,0.0,,0.0,1
+A_Create Applicateon,,,0.0,1
+A_Create AGplicatio,,,0.0,1
+A_Create Afplication,,,0.0,1
+O_Returned - Incident No. 82695,,,0.0,1
+A_Create AppPication,,,0.0,1
+A_Create ApplicVtion,,,0.0,1
+A_Create ApplicatYon,,,0.0,1
+A_Create Applicatio,,,0.0,1
+A_Creaet Application,,,0.0,1
+A_Create ApplicatioG,,,0.0,1
+A_Create Application - Incident No. 134187,,,0.0,1
+A_Create Application - Incident No. 162785,,,0.0,1
+A_Create Application - Incident No. 170978,,,0.0,1
+A_Create Application - Incident No. 233134,,,0.0,1
+A_Create Application - Incident No. 234493,,,0.0,1
+A_CreatL Applicatio,,,0.0,1
+A_Creaae Application,,,0.0,1
+A_Create Application - Incident No. 302908,,,0.0,1
+A_Concept - Incident No. 396456,0.0,,0.0,1
+A_Concept - Incident No. 1018763,0.0,,0.0,1
+A_Concept - Incident No. 253242,0.0,,0.0,1
+A_Concept - Incident No. 254808,0.0,,0.0,1
+A_Concept - Incident No. 326016,0.0,,0.0,1
+A_Concept - Incident No. 339179,0.0,,0.0,1
+A_Concept - Incident No. 386977,0.0,,0.0,1
+A_Concept - Incident No. 571890,0.0,,0.0,1
+A_Concevt,0.0,,0.0,1
+A_Concept - Incident No. 636237,0.0,,0.0,1
+A_Concept - Incident No. 806659,0.0,,0.0,1
+A_Concept - Incident No. 842195,0.0,,0.0,1
+A_Concept - Incident No. 891420,0.0,,0.0,1
+A_Concept - Incident No. 90627,0.0,,0.0,1
+A_Concept - Incident No. 984094,0.0,,0.0,1
+A_Create Application - Incident No. 252201,,,0.0,1
+A_Create Application - Incident No. 331015,,,0.0,1
+A_Incomplete - Incident No. 596040,0.0,,0.0,1
+A_Create Application - Incident No. 954788,,,0.0,1
+A_Create Application - Incident No. 757145,,,0.0,1
+A_Create Application - Incident No. 768601,,,0.0,1
+A_Create Application - Incident No. 788724,,,0.0,1
+A_Create Application - Incident No. 807556,0.0,,0.0,1
+A_Create Application - Incident No. 875389,,,0.0,1
+A_Create Application - Incident No. 892883,,,0.0,1
+A_Create Application - Incident No. 964233,,,0.0,1
+A_Create Application - Incident No. 730466,,,0.0,1
+A_Create Applicatiyn,,,0.0,1
+A_Create Applicatvon,,,0.0,1
+A_ConcOpt,0.0,,0.0,1
+A_Create Appmication,,,0.0,1
+A_Create Apqlicatio,,,0.0,1
+A_Create pAplication,,,0.0,1
+A_Create Application - Incident No. 750654,,,0.0,1
+A_Create Application - Incident No. 694082,,,0.0,1
+A_Create Application - Incident No. 350736,,,0.0,1
+A_Create Application - Incident No. 48287,,,0.0,1
+A_Create Application - Incident No. 359739,,,0.0,1
+A_Create Application - Incident No. 384273,,,0.0,1
+A_Create Application - Incident No. 395601,,,0.0,1
+A_Create Application - Incident No. 400387,,,0.0,1
+A_Create Application - Incident No. 414179,,,0.0,1
+A_Create Application - Incident No. 467299,,,0.0,1
+A_Create Application - Incident No. 483498,,,0.0,1
+A_Create Application - Incident No. 689564,,,0.0,1
+A_Create Application - Incident No. 493353,,,0.0,1
+A_Create Application - Incident No. 536723,,,0.0,1
+A_Create Application - Incident No. 560058,,,0.0,1
+A_Create Application - Incident No. 562008,,,0.0,1
+A_Create Application - Incident No. 638697,,,0.0,1
+A_Create Application - Incident No. 659517,,,0.0,1
+AmCreate Application,,,0.0,1
