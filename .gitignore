@@ -221,3 +221,7 @@ __marimo__/
 
 # Process mining event logs (often > GitHub 100 MB limit; keep local copies only)
 data/*.xes
+
+# IDE settings
+.idea/
+.vscode/
